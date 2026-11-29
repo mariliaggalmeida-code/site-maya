@@ -1,0 +1,66 @@
+Sons de animais
+
+Os arquivos de áudio são gravações reais e são reproduzidos localmente.
+Cada reprodução é interrompida após cinco segundos para manter a brincadeira
+curta.
+
+Cachorro: "Barking of a dog.ogg" — Amada44
+Fonte: https://commons.wikimedia.org/wiki/File:Barking_of_a_dog.ogg
+Licença: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+
+Gato: "Cat Meowing" — Mike Koenig
+Fonte: https://soundbible.com/1290-Cat-Meowing.html
+Licença: Attribution 3.0 — https://creativecommons.org/licenses/by/3.0/
+
+Vaca: "Cow Moo" — Mike Koenig
+Fonte: https://soundbible.com/1778-Cow-Moo.html
+Licença: Attribution 3.0 — https://creativecommons.org/licenses/by/3.0/
+
+Sapo: "Frog Croaking" — snottyboy
+Fonte: https://soundbible.com/1336-Frog-Croaking.html
+Licença: Attribution 3.0 — https://creativecommons.org/licenses/by/3.0/
+
+Pintinho: "Chicken" — National Park Service (nps.gov)
+Fonte: https://soundbible.com/871-Chicken.html
+Licença: Domínio público
+
+Pato: "Mallard Duck Quacking" — Mike Koenig
+Fonte: https://soundbible.com/1862-Mallard-Duck-Quacking.html
+Licença: Attribution 3.0 — https://creativecommons.org/licenses/by/3.0/
+
+Som de comemoração do jogo Forminhas
+
+Plateia: "277021 sandermotions applause-2.wav" — Sandermotions.
+Gravação real de plateia aplaudindo em uma sala de concertos.
+Fonte: https://commons.wikimedia.org/wiki/File:277021_sandermotions_applause-2.wav
+Gravação original no Freesound:
+https://freesound.org/people/Sandermotions/sounds/277021/
+Licença: CC0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+Sons dos instrumentos do Cantinho da música
+
+Tambor: "Drum Roll" — Mike Koenig.
+Fonte: https://soundbible.com/716-Drum-Roll.html
+Licença: Attribution 3.0 — https://creativecommons.org/licenses/by/3.0/
+
+Piano: "Piano acústico, acorde C.ogg" — ZappaMidiPF.
+Fonte: https://commons.wikimedia.org/wiki/File:Piano_ac%C3%BAstico,_acorde_C.ogg
+Licença: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+
+Sininho: "Service Bell Help" — Daniel Simion.
+Gravação de um sino de atendimento tocado manualmente.
+Fonte: https://soundbible.com/2218-Service-Bell-Help.html
+Licença: Attribution 3.0 — https://creativecommons.org/licenses/by/3.0/
+
+Trompete: "Trumpet playing short excerpt for comparison with flugelhorn.ogg" — Ovinus Real.
+Fonte: https://commons.wikimedia.org/wiki/File:Trumpet_playing_short_excerpt_for_comparison_with_flugelhorn.ogg
+Licença: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+
+Chocalho: "Maracas.ogg" — wikipedia-ce.
+Fonte: https://commons.wikimedia.org/wiki/File:Maracas.ogg
+Licença: Domínio público.
+
+Guitarra: "Crazy Bizarre Guitar" — Daniel Simon.
+Efeito de guitarra processado; o jogo reproduz um trecho curto.
+Fonte: https://soundbible.com/2153-Crazy-Bizarre-Guitar.html
+Licença: Attribution 3.0 — https://creativecommons.org/licenses/by/3.0/

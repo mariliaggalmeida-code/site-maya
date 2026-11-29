@@ -1,0 +1,3019 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffe5ef">
+<title>Clubinho da Maya</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+
+:root {
+  --rosa: #ff8fb5;
+  --rosa-claro: #ffe5ef;
+  --lilas: #d9c5ff;
+  --azul: #bceaff;
+  --amarelo: #ffe69a;
+  --verde: #c9f1d7;
+  --texto: #65485a;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  color: var(--texto);
+  background:
+    radial-gradient(circle at 10% 10%, #fff 0 5%, transparent 6%),
+    linear-gradient(145deg, #fff3f8, #f5efff, #effaff);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+button {
+  font: inherit;
+  border: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+header {
+  padding: 18px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  background: white;
+  border-radius: 20px;
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  font-size: 32px;
+  box-shadow: 0 5px 15px #dbaecb55;
+}
+
+.logo h1 {
+  font-size: clamp(20px, 4vw, 30px);
+  color: #e879a5;
+  font-weight: 900;
+}
+
+.logo p {
+  font-size: 12px;
+  color: #a18a9d;
+}
+
+.sound-button {
+  background: white;
+  color: #d96e9b;
+  border-radius: 50px;
+  padding: 12px 17px;
+  font-weight: 800;
+  box-shadow: 0 4px 12px #dbaecb44;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  align-items: start;
+  gap: 22px;
+  width: min(1240px, 96%);
+  margin: auto;
+  padding-bottom: 40px;
+}
+
+#home,
+#game-screen {
+  grid-column: 2;
+  min-width: 0;
+}
+
+.mom-message {
+  position: sticky;
+  top: 20px;
+  grid-column: 1;
+  grid-row: 1;
+  margin-top: 15px;
+  padding: 22px 18px;
+  border: 1px solid #f5c5d6;
+  border-radius: 24px;
+  background: linear-gradient(155deg, #fff7fa, #ffe2ed);
+  box-shadow: 0 8px 22px #dcaec133;
+  text-align: center;
+}
+
+.mom-message h2 {
+  margin-bottom: 12px;
+  color: #c45f89;
+  font-size: 19px;
+  font-weight: 900;
+}
+
+.mom-message p {
+  color: #65485a;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.mom-message .mom-signature {
+  margin-top: 12px;
+  color: #b94a70;
+  font-weight: 900;
+}
+
+.reminder-box {
+  margin-top: 18px;
+  padding: 16px 14px;
+  border: 1px solid #f5c5d6;
+  border-radius: 20px;
+  background: #fffafd;
+}
+
+.reminder-box h3 {
+  margin-bottom: 10px;
+  color: #c45f89;
+  font-size: 17px;
+  font-weight: 900;
+}
+
+.reminder-box p {
+  min-height: 125px;
+  display: grid;
+  align-items: center;
+  color: #65485a;
+  font-size: 14px;
+  line-height: 1.6;
+  transition: opacity .25s ease, transform .25s ease;
+}
+
+.reminder-box p.is-changing {
+  opacity: 0;
+  transform: translateY(5px);
+}
+
+.welcome {
+  margin: 15px 0 25px;
+  background: linear-gradient(110deg, #ffdce9, #eee3ff);
+  border-radius: 28px;
+  padding: 28px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  min-height: 155px;
+}
+
+.welcome h2 {
+  color: #bd6590;
+  font-size: clamp(23px, 5vw, 34px);
+  font-weight: 900;
+}
+
+.welcome p {
+  margin-top: 6px;
+  font-size: 16px;
+}
+
+.welcome-animal {
+  font-size: clamp(65px, 13vw, 100px);
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(-4deg); }
+  50% { transform: translateY(-12px) rotate(5deg); }
+}
+
+.section-title {
+  text-align: center;
+  margin: 28px 0 17px;
+  color: #bd759a;
+  font-size: 23px;
+  font-weight: 900;
+}
+
+.games {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.game-card {
+  min-height: 155px;
+  border-radius: 25px;
+  padding: 17px 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  color: var(--texto);
+  box-shadow: 0 6px 15px #bca4b522;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.game-card:active {
+  transform: scale(.94);
+}
+
+.game-card:hover {
+  box-shadow: 0 9px 20px #bca4b544;
+}
+
+.game-card .emoji {
+  font-size: 48px;
+}
+
+.game-card strong {
+  font-size: 17px;
+  font-weight: 900;
+}
+
+.game-card small {
+  font-size: 12px;
+}
+
+.pink { background: #ffe0eb; }
+.purple { background: #e9ddff; }
+.blue { background: #d9f2ff; }
+.yellow { background: #fff0c5; }
+.green { background: #dcf5e3; }
+.peach { background: #ffe7d9; }
+
+.youtube,
+.music-corner {
+  margin-top: 25px;
+  background: white;
+  border-radius: 22px;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  box-shadow: 0 5px 15px #bca4b522;
+}
+
+.youtube h3,
+.music-corner h3 {
+  color: #df7699;
+  font-size: 18px;
+}
+
+.youtube p,
+.music-corner p {
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.youtube-actions {
+  display: grid;
+  flex: 1 1 600px;
+  min-width: 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.media-service-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 60px;
+  padding: 9px 10px;
+  border: 1px solid #f28aa7;
+  border-radius: 16px;
+  background: #ff7c9c;
+  color: #fff;
+  font-weight: 900;
+  text-align: left;
+  transition: background .2s, transform .2s, box-shadow .2s;
+}
+
+.media-service-button:hover {
+  transform: translateY(-2px);
+  background: #ec6689;
+  box-shadow: 0 4px 10px #bca4b533;
+}
+
+.spotify-button {
+  display: inline-flex;
+  align-self: flex-start;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 16px 9px 10px;
+  border: 0;
+  border-radius: 16px;
+  background: #1db954;
+  color: #fff;
+  font-weight: 900;
+  white-space: nowrap;
+  transition: background .2s, transform .2s;
+}
+
+.spotify-button:hover {
+  transform: translateY(-2px);
+  background: #169c45;
+}
+
+.spotify-mark {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border-radius: 50%;
+  background: #13863b;
+  color: #fff;
+  font-size: 25px;
+}
+
+.service-logo {
+  display: grid;
+  flex: 0 0 46px;
+  width: 46px;
+  height: 40px;
+  place-items: center;
+}
+
+.service-logo-youtube {
+  border-radius: 11px;
+  background: #fff;
+  color: #ed1b24;
+  font-size: 19px;
+}
+
+.service-logo-disney {
+  border-radius: 50%;
+  background: #fff;
+  color: #17265b;
+  font-size: 17px;
+}
+
+.service-logo-netflix {
+  border-radius: 8px;
+  background: #fff;
+  color: #e50914;
+  font-family: Arial, sans-serif;
+  font-size: 33px;
+  font-weight: 900;
+}
+
+.service-wordmark {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.service-wordmark small {
+  margin-top: 3px;
+  color: #897a70;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.media-modal[hidden] {
+  display: none;
+}
+
+.media-modal {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+.media-modal-backdrop {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  background: #2a2435cc;
+  cursor: pointer;
+}
+
+.media-modal-dialog {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  width: min(1100px, 100%);
+  max-height: calc(100vh - 32px);
+  overflow-y: auto;
+  padding: 16px;
+  border: 2px solid #e8d4b8;
+  border-radius: 20px;
+  background: #fff9eb;
+  box-shadow: 0 16px 48px #1f1a2b66;
+}
+
+.media-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.media-modal-header h2 {
+  color: #805638;
+  font-size: clamp(20px, 3vw, 26px);
+}
+
+.media-modal-close {
+  display: grid;
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 50%;
+  background: #f5e8d2;
+  color: #6d5542;
+  font-size: 26px;
+}
+
+.media-modal-note {
+  margin: 8px 0 12px;
+  color: #6d5542;
+  font-size: 14px;
+}
+
+.media-modal-frame {
+  display: block;
+  width: 100%;
+  height: min(68vh, 720px);
+  min-height: 220px;
+  border: 1px solid #dfcfb7;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.media-modal-external {
+  align-self: flex-end;
+  margin-top: 12px;
+  color: #8a4c68;
+  font-weight: 800;
+}
+
+.media-modal button:focus-visible,
+.media-modal a:focus-visible {
+  outline: 3px solid #d875a0;
+  outline-offset: 3px;
+}
+
+body.media-modal-open {
+  overflow: hidden;
+}
+
+footer {
+  text-align: center;
+  padding: 25px 10px;
+  color: #a68da0;
+  font-size: 13px;
+}
+
+.audio-credits {
+  display: block;
+  margin-top: 4px;
+  color: inherit;
+  font-size: 11px;
+}
+
+#api-error {
+  color: #b94a70;
+  font-weight: 800;
+  margin-top: 6px;
+}
+
+#game-screen {
+  display: none;
+  background: white;
+  border-radius: 28px;
+  padding: 20px;
+  margin-top: 20px;
+  min-height: 390px;
+  box-shadow: 0 8px 25px #bca4b533;
+}
+
+.game-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.game-top h2 {
+  color: #d875a0;
+  font-size: 23px;
+}
+
+.back-button {
+  background: #ffe5ef;
+  color: #c86691;
+  padding: 10px 17px;
+  border-radius: 30px;
+  font-weight: 900;
+}
+
+.game-content {
+  text-align: center;
+  padding: 12px 0;
+}
+
+.game-content h3 {
+  font-size: 21px;
+  margin-bottom: 18px;
+}
+
+.animal-grid, .instrument-grid, .shape-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 13px;
+}
+
+.play-item {
+  background: #fff0f6;
+  border-radius: 22px;
+  padding: 18px 8px;
+  min-height: 110px;
+  font-size: 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: var(--texto);
+}
+
+.play-item span {
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.instrument-icon {
+  display: block;
+  width: 76px;
+  height: 76px;
+  flex: none;
+}
+
+.play-item:active, .color-choice:active {
+  transform: scale(.92);
+}
+
+.big-emoji {
+  font-size: 85px;
+  margin: 12px;
+}
+
+.matching-celebration {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  gap: 8px;
+  min-height: 190px;
+  margin: 20px auto 10px;
+  padding: 18px 12px;
+  overflow: hidden;
+  border: 2px solid #fff;
+  border-radius: 26px;
+  background: linear-gradient(120deg, #fff0f6, #fff8d7, #e6f8ff, #f1e8ff);
+  box-shadow: 0 7px 18px #cdb8e744;
+}
+
+.matching-celebration strong,
+.matching-celebration-decor {
+  position: relative;
+  z-index: 1;
+}
+
+.matching-celebration strong {
+  color: #d95595;
+  font-size: clamp(38px, 9vw, 68px);
+  font-weight: 900;
+  line-height: 1;
+  text-shadow: 2px 3px #ffd95c, 4px 5px #bda5ff;
+  animation: celebration-pop .65s cubic-bezier(.2, 1.5, .5, 1) both;
+}
+
+.matching-celebration-decor {
+  font-size: clamp(24px, 6vw, 38px);
+  letter-spacing: 8px;
+  animation: celebration-pop .8s ease-out both;
+}
+
+.matching-confetti {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.matching-confetti-piece {
+  position: absolute;
+  top: -16px;
+  left: var(--confetti-left);
+  width: 9px;
+  height: 15px;
+  border-radius: 3px;
+  background: var(--confetti-color);
+  animation: matching-confetti-fall 2.8s var(--confetti-delay) ease-in both;
+}
+
+@keyframes celebration-pop {
+  from { transform: scale(.65); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes matching-confetti-fall {
+  0% { transform: translate3d(0, -10px, 0) rotate(0); opacity: 0; }
+  15% { opacity: 1; }
+  100% { transform: translate3d(var(--confetti-drift), 220px, 0) rotate(540deg); opacity: 0; }
+}
+
+.storybook-library {
+  display: grid;
+  gap: 14px;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.storybook-intro,
+.storybook-hint {
+  color: #806b5c;
+  font-weight: 800;
+}
+
+.storybook-intro {
+  font-size: 17px;
+  margin-bottom: 2px;
+}
+
+.storybook-tabs {
+  display: flex;
+  gap: 9px;
+  overflow-x: auto;
+  padding: 5px 3px 12px;
+  scroll-snap-type: x mandatory;
+  scrollbar-color: #d7bca0 transparent;
+}
+
+.storybook-tab {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 9px 15px;
+  border: 2px solid #e3d0b4;
+  border-radius: 24px;
+  background: #fff9eb;
+  color: #6d5542;
+  font-size: 14px;
+  font-weight: 900;
+  scroll-snap-align: start;
+  transition: background .2s, color .2s, transform .2s;
+}
+
+.storybook-tab[aria-selected="true"] {
+  border-color: #946c49;
+  background: #946c49;
+  color: #fffaf0;
+  box-shadow: 0 4px 10px #79563733;
+}
+
+.storybook-tab:hover {
+  transform: translateY(-2px);
+}
+
+.storybook-tab:focus-visible,
+.storybook-arrow:focus-visible {
+  outline: 3px solid #d875a0;
+  outline-offset: 3px;
+}
+
+.storybook-reader {
+  text-align: left;
+}
+
+.storybook-book {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  min-height: 330px;
+  overflow: hidden;
+  border: 7px solid #9a714d;
+  border-radius: 22px;
+  background: #fff6e2;
+  box-shadow: 0 12px 25px #765c3a2b, inset 0 0 0 2px #d5b78d;
+  transform-origin: center;
+}
+
+.storybook-book.storybook-turn-next {
+  animation: story-page-turn-next .42s ease-out both;
+}
+
+.storybook-book.storybook-turn-previous {
+  animation: story-page-turn-previous .42s ease-out both;
+}
+
+.storybook-art {
+  display: grid;
+  place-items: center;
+  min-height: 300px;
+  padding: 16px;
+  border-right: 2px solid #e1ccaa;
+  background:
+    radial-gradient(circle at 18% 20%, #ffffffb8 0 2px, transparent 3px),
+    radial-gradient(circle at 82% 72%, #ffffffb8 0 2px, transparent 3px),
+    linear-gradient(145deg, #f6e8c9, #e6f0d7 55%, #dcecf4);
+}
+
+.storybook-illustration {
+  display: block;
+  width: 100%;
+  max-height: 320px;
+  border: 2px solid #fffdf6;
+  border-radius: 16px;
+  box-shadow: 0 7px 16px #66543b38;
+  filter: saturate(1.04) contrast(1.03);
+}
+
+.storybook-illustration > :not(.storybook-character) {
+  pointer-events: none;
+}
+
+.storybook-character.legacy-story-character {
+  display: none;
+}
+
+.storybook-character {
+  cursor: pointer;
+  pointer-events: bounding-box;
+  transform-box: fill-box;
+  transform-origin: center;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 3px 3px #47372e55);
+  transition: filter .2s, transform .2s;
+}
+
+.storybook-character:hover,
+.storybook-character:focus-visible {
+  filter: drop-shadow(0 3px 4px #47372e55) drop-shadow(0 0 4px #f4d28b);
+  transform: translateY(-2px);
+  outline: none;
+}
+
+.storybook-character-hop {
+  animation: story-character-hop .62s cubic-bezier(.2, 1.4, .45, 1) both;
+}
+
+.storybook-image-control {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 18px;
+  background: transparent;
+}
+
+.storybook-image-control:focus-visible {
+  outline: 3px solid #d875a0;
+  outline-offset: 3px;
+}
+
+.storybook-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(22px, 4vw, 44px);
+  background:
+    linear-gradient(90deg, #e8d8bb22 0 1px, transparent 1px 100%),
+    repeating-linear-gradient(0deg, transparent 0 31px, #b69a7114 32px 33px),
+    #fff9e9;
+}
+
+.storybook-page-label {
+  margin-bottom: 11px;
+  color: #a17d55;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.storybook-copy h3 {
+  margin: 0 0 12px;
+  color: #805638;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(21px, 3vw, 29px);
+  line-height: 1.2;
+}
+
+.storybook-narration {
+  margin: 0 0 12px;
+  color: #5f4b3b;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(16px, 2.1vw, 19px);
+  line-height: 1.55;
+}
+
+.storybook-dialogues {
+  display: grid;
+  gap: 7px;
+}
+
+.storybook-dialogue-line {
+  margin: 0;
+  padding: 7px 10px;
+  border-left: 3px solid #d59a50;
+  border-radius: 0 10px 10px 0;
+  background: #fff0d6;
+  color: #5f4b3b;
+  font-size: clamp(15px, 2vw, 18px);
+  line-height: 1.4;
+}
+
+.storybook-dialogue-line strong {
+  color: #8a6547;
+  font-family: Arial, sans-serif;
+  font-size: .88em;
+}
+
+.storybook-dialogue-text {
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.story-word {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.story-letter {
+  display: inline-block;
+  animation: story-letter-hop .48s cubic-bezier(.2, 1.4, .45, 1) var(--letter-delay) both;
+}
+
+.storybook-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  padding: 2px 0;
+}
+
+.storybook-arrow {
+  display: grid;
+  width: 50px;
+  height: 50px;
+  padding: 10px;
+  place-items: center;
+  border: 2px solid #f4c9d8;
+  border-radius: 50%;
+  background: #ffeaf1;
+  color: #a54f72;
+  transition: transform .18s, background .18s;
+}
+
+.storybook-arrow:not(:disabled):hover {
+  transform: scale(1.08);
+  background: #ffd8e6;
+}
+
+.storybook-arrow:disabled {
+  cursor: not-allowed;
+  opacity: .42;
+}
+
+.storybook-arrow svg {
+  width: 27px;
+  height: 27px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.8;
+}
+
+.storybook-page-count {
+  min-width: 112px;
+  color: #806b5c;
+  font-size: 15px;
+  font-weight: 900;
+  text-align: center;
+}
+
+.storybook-hint {
+  margin: 0;
+  font-size: 14px;
+}
+
+@keyframes story-page-turn-next {
+  from { opacity: .35; transform: perspective(900px) rotateY(-5deg) translateX(10px); }
+  to { opacity: 1; transform: perspective(900px) rotateY(0) translateX(0); }
+}
+
+@keyframes story-page-turn-previous {
+  from { opacity: .35; transform: perspective(900px) rotateY(5deg) translateX(-10px); }
+  to { opacity: 1; transform: perspective(900px) rotateY(0) translateX(0); }
+}
+
+@keyframes story-letter-hop {
+  0% { opacity: 0; transform: translateY(9px) scale(.92); }
+  65% { opacity: 1; transform: translateY(-4px) scale(1.04); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes story-character-hop {
+  0%, 100% { transform: translateY(0) rotate(0); }
+  40% { transform: translateY(-16px) rotate(-3deg); }
+  70% { transform: translateY(-7px) rotate(2deg); }
+}
+
+.balloon-area {
+  position: relative;
+  min-height: 380px;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 22px;
+  border: 2px solid #e5dcff;
+  background:
+    radial-gradient(circle at 12% 17%, #fff 0 2px, transparent 3px),
+    radial-gradient(circle at 28% 73%, #fff 0 1.5px, transparent 3px),
+    radial-gradient(circle at 48% 22%, #fff 0 2px, transparent 3px),
+    radial-gradient(circle at 68% 68%, #fff 0 1.5px, transparent 3px),
+    radial-gradient(circle at 87% 28%, #fff 0 2px, transparent 3px),
+    radial-gradient(circle at 91% 83%, #fff 0 1.5px, transparent 3px),
+    linear-gradient(145deg, #ded7ff, #f1eaff 55%, #dff4ff);
+}
+
+.balloon {
+  position: absolute;
+  left: var(--balloon-left);
+  bottom: -130px;
+  z-index: 1;
+  width: 60px;
+  height: 118px;
+  padding: 0;
+  background: transparent;
+  animation: balloon-fly var(--flight-duration) var(--flight-delay) linear infinite;
+}
+
+.balloon:focus-visible {
+  outline: 3px solid #65485a;
+  outline-offset: 3px;
+  border-radius: 28px;
+}
+
+.balloon:hover,
+.balloon:focus-visible {
+  animation-play-state: paused;
+}
+
+.balloon-body {
+  position: absolute;
+  top: 3px;
+  left: 5px;
+  width: 50px;
+  height: 68px;
+  border: 1px solid #ffffffaa;
+  border-radius: 48% 52% 48% 52% / 38% 40% 60% 62%;
+  background:
+    radial-gradient(ellipse at 31% 24%, #ffffffdd 0 7%, transparent 18%),
+    var(--balloon-color);
+  box-shadow: inset -8px -7px 0 #00000012, 0 6px 12px #695a8533;
+}
+
+.balloon-body::after {
+  position: absolute;
+  bottom: -8px;
+  left: 19px;
+  width: 10px;
+  height: 12px;
+  background: var(--balloon-color);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  content: "";
+}
+
+.balloon-string {
+  position: absolute;
+  top: 78px;
+  left: 29px;
+  width: 10px;
+  height: 31px;
+  border-left: 1.5px solid #806c91;
+  border-bottom: 1.5px solid #806c91;
+  border-radius: 0 0 0 10px;
+  transform: rotate(-8deg);
+}
+
+.balloon-popped .balloon-body {
+  animation: balloon-pop .2s ease-out forwards;
+}
+
+.balloon-popped .balloon-string {
+  opacity: 0;
+}
+
+.balloon-burst {
+  position: absolute;
+  z-index: 2;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
+.balloon-confetti {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 7px;
+  height: 11px;
+  border-radius: 2px;
+  background: var(--confetti-color);
+  animation: confetti-burst .7s ease-out forwards;
+}
+
+@keyframes balloon-fly {
+  0% { transform: translate3d(0, 0, 0) rotate(-6deg); }
+  50% { transform: translate3d(var(--balloon-drift), -260px, 0) rotate(6deg); }
+  100% { transform: translate3d(0, -520px, 0) rotate(-5deg); }
+}
+
+@keyframes balloon-pop {
+  to { transform: scale(.15); opacity: 0; }
+}
+
+@keyframes confetti-burst {
+  from { transform: translate(-50%, -50%) scale(.5) rotate(0); opacity: 1; }
+  to {
+    transform: translate(calc(-50% + var(--confetti-x)), calc(-50% + var(--confetti-y))) rotate(var(--confetti-turn));
+    opacity: 0;
+  }
+}
+
+.palette {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.color-choice {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 3px solid white;
+  box-shadow: 0 2px 8px #aaa5;
+}
+
+.color-choice[aria-pressed="true"] {
+  outline: 3px solid var(--texto);
+  outline-offset: 3px;
+}
+
+.paint-shapes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 14px;
+}
+
+.paint-shape {
+  background: #f7eaf2;
+  width: 100%;
+  min-height: 145px;
+  padding: 10px;
+  border-radius: 22px;
+  display: grid;
+  place-items: center;
+}
+
+.paint-svg {
+  width: 100%;
+  height: 130px;
+}
+
+.clear-paint-button {
+  margin-top: 16px;
+  padding: 11px 20px;
+  border-radius: 24px;
+  background: #ffe5ef;
+  color: #c86691;
+  font-weight: 900;
+}
+
+.clear-paint-button:hover {
+  background: #ffd5e5;
+}
+
+.paint-area {
+  stroke: var(--texto);
+  stroke-width: 3;
+  stroke-linejoin: round;
+  cursor: pointer;
+  transition: fill .15s, filter .15s;
+}
+
+.paint-area:hover,
+.paint-area:focus-visible {
+  filter: drop-shadow(0 0 4px var(--rosa));
+  outline: none;
+}
+
+.paint-area:focus-visible {
+  stroke: #d875a0;
+  stroke-width: 5;
+}
+
+.feedback {
+  color: #cf75a0;
+  font-size: 19px;
+  font-weight: 900;
+  margin: 15px;
+  min-height: 28px;
+}
+
+@media (max-width: 600px) {
+  header { padding: 14px 4%; }
+  .games { grid-template-columns: repeat(2, 1fr); gap: 11px; }
+  .game-card { min-height: 135px; }
+  .welcome { padding: 20px; }
+  .youtube,
+  .music-corner { align-items: flex-start; flex-direction: column; }
+  .youtube-actions { flex: 1 1 auto; width: 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
+  .media-service-button { flex-direction: column; gap: 4px; padding: 8px 4px; font-size: 12px; }
+  .service-logo { flex-basis: 32px; width: 38px; height: 32px; }
+  .service-wordmark { align-items: center; text-align: center; }
+  .service-wordmark small { display: none; }
+  .media-modal-dialog { padding: 12px; }
+  .media-modal-frame { height: 62vh; min-height: 180px; }
+  #game-screen { padding: 15px; }
+  .storybook-book { border-width: 5px; }
+  .storybook-art { min-height: 210px; padding: 12px; }
+  .storybook-copy { padding: 21px; }
+  .storybook-tabs { gap: 7px; }
+  .storybook-tab { padding: 8px 12px; font-size: 13px; }
+  .storybook-controls { gap: 15px; }
+}
+
+@media (max-width: 900px) {
+  .youtube,
+  .music-corner { align-items: stretch; flex-direction: column; }
+  .youtube-actions { flex: 1 1 auto; width: 100%; }
+}
+
+@media (max-width: 850px) {
+  main {
+    display: block;
+    width: min(1000px, 92%);
+  }
+  .mom-message {
+    position: static;
+    margin: 15px 0 20px;
+  }
+}
+
+@media (max-width: 700px) {
+  .storybook-book { grid-template-columns: 1fr; }
+  .storybook-art {
+    min-height: 220px;
+    border-right: 0;
+    border-bottom: 2px solid #e1ccaa;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+
+  .balloon:not(.balloon-popped) {
+    animation-name: none;
+    bottom: 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <div class="logo-icon">🐰</div>
+    <div>
+      <h1>Clubinho da Maya</h1>
+      <p>Um mundinho de diversão!</p>
+    </div>
+  </div>
+  <button class="sound-button" id="soundButton">🔊 Som</button>
+</header>
+
+<main>
+  <aside class="mom-message" aria-labelledby="mom-message-title">
+    <h2 id="mom-message-title">💌 Mensagem da mamãe</h2>
+    <p>Filha, esse site foi feito especialmente para você se divertir e curtir cada momento. A mamãe fez com muito carinho e cuidado, pensado especialmente para você. Eu te amo muito! ❤️</p>
+    <p class="mom-signature">— Mamãe</p>
+    <section class="reminder-box" aria-labelledby="reminder-title">
+      <h3 id="reminder-title">✨ Pra você lembrar</h3>
+      <p id="reminder-message" aria-live="polite" aria-atomic="true">Você é muito inteligente, criativa e capaz de aprender coisas incríveis todos os dias!</p>
+    </section>
+  </aside>
+
+  <section id="home">
+    <div class="welcome">
+      <div>
+        <h2>Oi, pequena! 💗</h2>
+        <p>Vamos brincar e aprender juntinhas?</p>
+      </div>
+      <div class="welcome-animal">🐻</div>
+    </div>
+
+    <h2 class="section-title">Escolha uma brincadeira!</h2>
+
+    <div class="games">
+      <button class="game-card pink" onclick="openGame('animais')">
+        <div class="emoji">🐶</div>
+        <strong>Animais</strong>
+        <small>Conheça os bichinhos</small>
+      </button>
+
+      <button class="game-card purple" onclick="openGame('pintar')">
+        <div class="emoji">🎨</div>
+        <strong>Colorir</strong>
+        <small>Vamos pintar?</small>
+      </button>
+
+      <button class="game-card blue" onclick="openGame('baloes')">
+        <div class="emoji">🎈</div>
+        <strong>Balões</strong>
+        <small>Estoure os balões</small>
+      </button>
+
+      <button class="game-card yellow" onclick="openGame('encaixar')">
+        <div class="emoji">🧩</div>
+        <strong>Forminhas</strong>
+        <small>Encontre os iguais</small>
+      </button>
+
+      <button class="game-card green" onclick="openGame('musica')">
+        <div class="emoji">🎵</div>
+        <strong>Sons</strong>
+        <small>Faça sons divertidos</small>
+      </button>
+
+      <button class="game-card peach" onclick="openGame('historias')">
+        <div class="emoji">📚</div>
+        <strong>Histórias</strong>
+        <small>Leia um livrinho</small>
+      </button>
+    </div>
+
+    <section class="youtube" aria-label="Serviços de vídeo">
+      <div>
+        <h3>📺 Cantinho dos vídeos</h3>
+        <p>Escolha um serviço para abrir aqui. Acompanhe a Maya durante o uso.</p>
+      </div>
+      <div class="youtube-actions">
+        <button class="media-service-button" type="button" onclick="openMediaPopup('youtubeKids', this)">
+          <span class="service-logo service-logo-youtube" aria-hidden="true">▶</span>
+          <span class="service-wordmark">YouTube Kids<small>Vídeos infantis</small></span>
+        </button>
+        <button class="media-service-button" type="button" onclick="openMediaPopup('disneyPlus', this)">
+          <span class="service-logo service-logo-disney" aria-hidden="true">D+</span>
+          <span class="service-wordmark">Disney+<small>Filmes e séries</small></span>
+        </button>
+        <button class="media-service-button" type="button" onclick="openMediaPopup('netflix', this)">
+          <span class="service-logo service-logo-netflix" aria-hidden="true">N</span>
+          <span class="service-wordmark">Netflix<small>Filmes e séries</small></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="music-corner" aria-label="Cantinho da música">
+      <div>
+        <h3>🎶 Cantinho da música</h3>
+        <p>Escolha músicas para ouvir com a Maya. Acompanhe o conteúdo escolhido.</p>
+      </div>
+      <button class="spotify-button" type="button" onclick="openMediaPopup('spotify', this)">
+        <span class="spotify-mark" aria-hidden="true">♫</span>
+        <span>Abrir Spotify</span>
+      </button>
+    </section>
+  </section>
+
+  <section id="game-screen">
+    <div class="game-top">
+      <h2 id="game-title">Vamos brincar!</h2>
+      <button class="back-button" onclick="goHome()">← Voltar</button>
+    </div>
+    <div class="game-content" id="game-content"></div>
+  </section>
+</main>
+
+<div id="media-popup" class="media-modal" hidden>
+  <div class="media-modal-backdrop" aria-hidden="true" onclick="closeMediaPopup()"></div>
+  <section class="media-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="media-popup-title" aria-describedby="media-popup-note">
+    <div class="media-modal-header">
+      <h2 id="media-popup-title"></h2>
+      <button id="media-popup-close" class="media-modal-close" type="button" aria-label="Fechar janela" onclick="closeMediaPopup()">×</button>
+    </div>
+    <p id="media-popup-note" class="media-modal-note">Se o serviço não abrir aqui, tente em uma nova aba.</p>
+    <iframe id="media-popup-frame" class="media-modal-frame" title="" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; fullscreen; picture-in-picture"></iframe>
+    <a id="media-popup-external" class="media-modal-external" href="#" target="_blank" rel="noopener noreferrer">Abrir em nova aba</a>
+  </section>
+</div>
+
+<footer>
+  Feito com carinho para a Maya 💗
+  <a class="audio-credits" href="/audio/credits.txt" target="_blank" rel="noopener noreferrer">Créditos dos sons</a>
+  <p id="api-error" role="alert" hidden></p>
+</footer>
+
+<script>
+let audioContext;
+let soundEnabled = true;
+let musicTimer = null;
+let gameProgress = {};
+let activeStoryIndex = 0;
+let activeStoryPage = 0;
+let currentAnimalAudio = null;
+let animalSoundTimeout = null;
+let currentCrowdAudio = null;
+let currentInstrumentAudio = null;
+let instrumentAudioTimeout = null;
+let mediaPopupTrigger = null;
+
+const mediaServices = {
+  youtubeKids: { title: 'YouTube Kids', url: 'https://www.youtubekids.com/' },
+  disneyPlus: { title: 'Disney+', url: 'https://www.disneyplus.com/' },
+  netflix: { title: 'Netflix', url: 'https://www.netflix.com/' },
+  spotify: { title: 'Spotify', url: 'https://open.spotify.com/' }
+};
+
+async function apiRequest(route, options) {
+  const response = await fetch(route, {
+    ...options,
+    headers: {
+      'Content-Type': 'application/json',
+      ...(options && options.headers)
+    }
+  });
+  const result = await response.json();
+  if (!response.ok) {
+    throw new Error(result.erro || 'Não foi possível comunicar com o servidor.');
+  }
+  return result;
+}
+
+function showApiError(error) {
+  const status = document.getElementById('api-error');
+  status.textContent = 'Falha na comunicação com o servidor: ' + error.message;
+  status.hidden = false;
+  console.error(error);
+}
+
+async function loadBackendData() {
+  try {
+    const [configuracoes, progresso] = await Promise.all([
+      apiRequest('/api/configuracoes'),
+      apiRequest('/api/progresso')
+    ]);
+    soundEnabled = configuracoes.som;
+    gameProgress = progresso;
+    document.getElementById('soundButton').textContent = soundEnabled ? '🔊 Som' : '🔇 Som';
+  } catch (error) {
+    showApiError(error);
+  }
+}
+
+function saveGameProgress(game, points) {
+  apiRequest('/api/progresso', {
+    method: 'POST',
+    body: JSON.stringify({ jogo: game, pontos: points })
+  }).then(result => {
+    gameProgress[game] = result.progresso;
+  }).catch(showApiError);
+}
+
+loadBackendData();
+
+function getAudio() {
+  if (!audioContext) {
+    audioContext = new (window.AudioContext || window.webkitAudioContext)();
+  }
+  if (audioContext.state === 'suspended') audioContext.resume();
+  return audioContext;
+}
+
+function tone(frequency = 440, duration = 0.15, type = 'sine') {
+  if (!soundEnabled) return;
+  try {
+    const ctx = getAudio();
+    const oscillator = ctx.createOscillator();
+    const gain = ctx.createGain();
+    oscillator.type = type;
+    oscillator.frequency.value = frequency;
+    gain.gain.setValueAtTime(0.08, ctx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + duration);
+    oscillator.connect(gain);
+    gain.connect(ctx.destination);
+    oscillator.start();
+    oscillator.stop(ctx.currentTime + duration);
+  } catch (e) {}
+}
+
+function playPageFlipSound() {
+  if (!soundEnabled) return;
+  const ctx = getAudio();
+  const duration = .22;
+  const noise = ctx.createBuffer(1, Math.floor(ctx.sampleRate * duration), ctx.sampleRate);
+  const samples = noise.getChannelData(0);
+  for (let index = 0; index < samples.length; index++) {
+    const fade = 1 - index / samples.length;
+    samples[index] = (Math.random() * 2 - 1) * fade * fade;
+  }
+  const source = ctx.createBufferSource();
+  const filter = ctx.createBiquadFilter();
+  const gain = ctx.createGain();
+  filter.type = 'lowpass';
+  filter.frequency.setValueAtTime(1900, ctx.currentTime);
+  filter.frequency.exponentialRampToValueAtTime(650, ctx.currentTime + duration);
+  gain.gain.setValueAtTime(.0001, ctx.currentTime);
+  gain.gain.exponentialRampToValueAtTime(.12, ctx.currentTime + .02);
+  gain.gain.exponentialRampToValueAtTime(.0001, ctx.currentTime + duration);
+  source.buffer = noise;
+  source.connect(filter);
+  filter.connect(gain);
+  gain.connect(ctx.destination);
+  source.start();
+  source.stop(ctx.currentTime + duration);
+}
+
+function speak(text) {
+  if (!soundEnabled || !('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const voice = new SpeechSynthesisUtterance(text);
+  voice.lang = 'pt-BR';
+  voice.rate = 0.85;
+  voice.pitch = 1.2;
+  speechSynthesis.speak(voice);
+}
+
+document.getElementById('soundButton').addEventListener('click', () => {
+  soundEnabled = !soundEnabled;
+  document.getElementById('soundButton').textContent = soundEnabled ? '🔊 Som' : '🔇 Som';
+  apiRequest('/api/configuracoes', {
+    method: 'PUT',
+    body: JSON.stringify({ som: soundEnabled })
+  }).catch(showApiError);
+  if (soundEnabled) {
+    tone(523, .2);
+  } else if ('speechSynthesis' in window) {
+    speechSynthesis.cancel();
+  }
+  if (!soundEnabled) {
+    stopAnimalSound();
+    stopCrowdApplause();
+    stopInstrumentSound();
+  }
+});
+
+function goHome() {
+  stopAnimalSound();
+  stopCrowdApplause();
+  stopInstrumentSound();
+  document.getElementById('home').style.display = 'block';
+  document.getElementById('game-screen').style.display = 'none';
+  document.getElementById('game-content').innerHTML = '';
+  if ('speechSynthesis' in window) speechSynthesis.cancel();
+}
+
+function showGame(title, html, playEntrySound = true) {
+  document.getElementById('home').style.display = 'none';
+  document.getElementById('game-screen').style.display = 'block';
+  document.getElementById('game-title').textContent = title;
+  document.getElementById('game-content').innerHTML = html;
+  if (playEntrySound) tone(523, .12);
+}
+
+function openMediaPopup(serviceId, trigger) {
+  const service = mediaServices[serviceId];
+  if (!service) throw new Error(`Unknown media service: ${serviceId}`);
+
+  const popup = document.getElementById('media-popup');
+  const frame = document.getElementById('media-popup-frame');
+  document.getElementById('media-popup-title').textContent = service.title;
+  document.getElementById('media-popup-external').href = service.url;
+  frame.title = service.title;
+  frame.src = service.url;
+  mediaPopupTrigger = trigger;
+  popup.hidden = false;
+  document.body.classList.add('media-modal-open');
+  document.addEventListener('keydown', handleMediaPopupKeydown);
+  document.getElementById('media-popup-close').focus();
+}
+
+function closeMediaPopup() {
+  const popup = document.getElementById('media-popup');
+  if (popup.hidden) return;
+
+  popup.hidden = true;
+  document.getElementById('media-popup-frame').removeAttribute('src');
+  document.body.classList.remove('media-modal-open');
+  document.removeEventListener('keydown', handleMediaPopupKeydown);
+
+  const trigger = mediaPopupTrigger;
+  mediaPopupTrigger = null;
+  if (trigger && trigger.isConnected) trigger.focus();
+}
+
+function handleMediaPopupKeydown(event) {
+  if (event.key === 'Escape') {
+    event.preventDefault();
+    closeMediaPopup();
+    return;
+  }
+  if (event.key !== 'Tab') return;
+
+  const focusable = [
+    document.getElementById('media-popup-close'),
+    document.getElementById('media-popup-frame'),
+    document.getElementById('media-popup-external')
+  ];
+  const first = focusable[0];
+  const last = focusable[focusable.length - 1];
+  if (event.shiftKey && document.activeElement === first) {
+    event.preventDefault();
+    last.focus();
+  } else if (!event.shiftKey && document.activeElement === last) {
+    event.preventDefault();
+    first.focus();
+  }
+}
+
+function openGame(game) {
+  if (game === 'animais') animalsGame();
+  if (game === 'pintar') paintingGame();
+  if (game === 'baloes') balloonsGame();
+  if (game === 'encaixar') matchingGame();
+  if (game === 'musica') musicGame();
+  if (game === 'historias') storiesGame();
+}
+
+function animalsGame() {
+  const animals = [
+    ['🐶', 'Cachorrinho', '/audio/animals/dog.ogg'],
+    ['🐱', 'Gatinho', '/audio/animals/cat.mp3'],
+    ['🐮', 'Vaquinha', '/audio/animals/cow.mp3'],
+    ['🐸', 'Sapinho', '/audio/animals/frog.mp3'],
+    ['🐤', 'Pintinho', '/audio/animals/chick.mp3'],
+    ['🦆', 'Patinho', '/audio/animals/duck.mp3']
+  ];
+
+  const html = `
+    <h3>Quem são os nossos amiguinhos?</h3>
+    <div class="animal-grid">
+      ${animals.map((a, i) => `
+        <button class="play-item" onclick="animalSound(${i})" aria-label="Ouvir o som: ${a[1]}">
+          ${a[0]}<span>${a[1]}</span>
+        </button>
+      `).join('')}
+    </div>
+    <p class="feedback" id="feedback">Toque em um bichinho!</p>
+  `;
+  showGame('🐾 Mundo dos animais', html);
+  window.currentAnimals = animals;
+}
+
+function animalSound(index) {
+  const a = window.currentAnimals[index];
+  const feedback = document.getElementById('feedback');
+  stopAnimalSound();
+
+  if (!soundEnabled) {
+    feedback.textContent = 'Ative o som para ouvir o bichinho!';
+    return;
+  }
+
+  const audio = new Audio(a[2]);
+  currentAnimalAudio = audio;
+  feedback.textContent = 'Ouça o ' + a[1].toLowerCase() + '!';
+  animalSoundTimeout = setTimeout(stopAnimalSound, 5000);
+  audio.addEventListener('ended', stopAnimalSound, { once: true });
+
+  const playback = audio.play();
+  if (playback) {
+    playback.catch(error => {
+      if (currentAnimalAudio !== audio) return;
+      stopAnimalSound();
+      feedback.textContent = 'Não foi possível reproduzir este som.';
+      console.error(error);
+    });
+  }
+}
+
+function stopAnimalSound() {
+  if (animalSoundTimeout) {
+    clearTimeout(animalSoundTimeout);
+    animalSoundTimeout = null;
+  }
+  if (currentAnimalAudio) {
+    currentAnimalAudio.pause();
+    currentAnimalAudio.currentTime = 0;
+    currentAnimalAudio = null;
+  }
+}
+
+function paintingGame() {
+  const colors = [
+    { name: 'Rosa', value: '#ff8fb5' },
+    { name: 'Lilás', value: '#bba1ff' },
+    { name: 'Azul', value: '#83d9ff' },
+    { name: 'Amarelo', value: '#ffe17c' },
+    { name: 'Verde', value: '#9de6b2' },
+    { name: 'Laranja', value: '#ffb28e' }
+  ];
+  const area = (label, path) => `
+    <path
+      class="paint-area"
+      data-region="${label}"
+      d="${path}"
+      fill="#ffffff"
+      tabindex="0"
+      role="button"
+      aria-label="Pintar ${label}"
+      onclick="paintRegion(this)"
+      onkeydown="paintRegionKey(event, this)"
+    />
+  `;
+  const drawings = [
+    {
+      name: 'Estrela',
+      regions: [area('a estrela', 'M60 7 73 43 112 44 82 66 93 105 60 82 27 105 38 66 8 44 47 43Z')]
+    },
+    {
+      name: 'Coração',
+      regions: [area('o coração', 'M60 104 17 64C-2 45 12 19 34 20c12 0 21 8 26 19 5-11 14-19 26-19 22-1 36 25 17 44Z')]
+    },
+    {
+      name: 'Flor',
+      regions: [
+        area('a pétala de cima', 'M60 15a14 14 0 1 1 0 28a14 14 0 1 1 0-28Z'),
+        area('a pétala superior direita', 'M76 30a14 14 0 1 1 0 28a14 14 0 1 1 0-28Z'),
+        area('a pétala inferior direita', 'M72 54a14 14 0 1 1 0 28a14 14 0 1 1 0-28Z'),
+        area('a pétala de baixo', 'M52 67a14 14 0 1 1 0 28a14 14 0 1 1 0-28Z'),
+        area('a pétala inferior esquerda', 'M36 53a14 14 0 1 1 0 28a14 14 0 1 1 0-28Z'),
+        area('a pétala superior esquerda', 'M40 29a14 14 0 1 1 0 28a14 14 0 1 1 0-28Z'),
+        area('o miolo da flor', 'M48 43a12 12 0 1 1 24 0a12 12 0 1 1-24 0Z')
+      ]
+    },
+    {
+      name: 'Nuvem',
+      regions: [area('a nuvem', 'M31 88C17 88 10 79 11 68c1-11 10-18 22-17 3-14 15-23 29-22 14 1 24 10 26 23 14-5 25 4 25 16 0 12-8 20-20 20Z')]
+    },
+    {
+      name: 'Peixinho',
+      regions: [
+        area('o corpo do peixinho', 'M12 60C34 31 73 32 94 60 73 88 34 89 12 60Z'),
+        area('a cauda do peixinho', 'M91 60 113 42 113 78Z'),
+        area('a barbatana de cima', 'M48 39 61 17 76 40Z'),
+        area('a barbatana de baixo', 'M48 81 63 103 77 80Z'),
+        area('a barbatana lateral', 'M57 60 74 48 78 72Z')
+      ]
+    },
+    {
+      name: 'Borboleta',
+      regions: [
+        area('a asa superior esquerda', 'M57 52C44 23 20 18 15 37 10 54 28 68 56 63Z'),
+        area('a asa inferior esquerda', 'M56 64C36 61 21 74 28 91 35 105 50 91 58 74Z'),
+        area('a asa superior direita', 'M63 52C76 23 100 18 105 37 110 54 92 68 64 63Z'),
+        area('a asa inferior direita', 'M64 64C84 61 99 74 92 91 85 105 70 91 62 74Z'),
+        area('o corpo da borboleta', 'M60 42C53 54 53 73 60 83 67 73 67 54 60 42Z')
+      ]
+    },
+    {
+      name: 'Barco',
+      regions: [
+        area('a vela esquerda do barco', 'M55 29 25 68 55 68Z'),
+        area('a vela direita do barco', 'M65 29 95 68 65 68Z'),
+        area('o mastro do barco', 'M58 22h4v54h-4Z'),
+        area('o casco do barco', 'M10 78h100L94 99H26Z')
+      ]
+    },
+    {
+      name: 'Avião de papel',
+      regions: [
+        area('a asa esquerda do avião de papel', 'M10 53 110 12 60 65Z'),
+        area('a asa direita do avião de papel', 'M60 65 110 12 73 108Z'),
+        area('a dobra do avião de papel', 'M60 65 73 108 53 71Z')
+      ]
+    },
+    {
+      name: 'Bola',
+      regions: [area('a bola', 'M60 10a50 50 0 1 1 0 100 50 50 0 1 1 0-100Z')]
+    }
+  ];
+
+  showGame('🎨 Hora de colorir', `
+    <h3>Escolha uma cor e toque nos espaços do desenho!</h3>
+    <div class="palette">
+      ${colors.map((color, i) => `
+        <button
+          class="color-choice"
+          data-color="${color.value}"
+          style="background:${color.value}"
+          onclick="chooseColor('${color.value}', '${color.name}')"
+          aria-label="Escolher cor ${color.name.toLowerCase()}"
+          aria-pressed="${i === 0}"
+        ></button>
+      `).join('')}
+    </div>
+    <div class="paint-shapes">
+      ${drawings.map(drawing => `
+        <div class="paint-shape">
+          <svg class="paint-svg" viewBox="0 0 120 120" role="group" aria-label="${drawing.name} para colorir">
+            ${drawing.regions.join('')}
+          </svg>
+        </div>
+      `).join('')}
+    </div>
+    <button class="clear-paint-button" id="clear-paint-button" onclick="clearPaintings()" hidden>Limpar desenhos</button>
+    <p class="feedback" id="paint-feedback" aria-live="polite">Escolha uma cor e toque em um espaço!</p>
+  `);
+  window.paintColor = colors[0].value;
+  window.paintColorName = colors[0].name;
+}
+
+function chooseColor(color, name) {
+  window.paintColor = color;
+  window.paintColorName = name;
+  document.querySelectorAll('.color-choice').forEach(button => {
+    button.setAttribute('aria-pressed', String(button.dataset.color === color));
+  });
+  document.getElementById('paint-feedback').textContent = `Cor ${name.toLowerCase()} escolhida. Agora toque em um espaço!`;
+  tone(600, .1);
+}
+
+function paintRegionKey(event, element) {
+  if (event.key === 'Enter' || event.key === ' ') {
+    event.preventDefault();
+    paintRegion(element);
+  }
+}
+
+function paintRegion(element) {
+  const region = element.dataset.region;
+  const colorName = window.paintColorName.toLowerCase();
+  element.setAttribute('fill', window.paintColor);
+  element.dataset.painted = 'true';
+  element.setAttribute('aria-label', `${region}, pintado de ${colorName}`);
+  const allPainted = [...document.querySelectorAll('.paint-area')].every(area => area.dataset.painted === 'true');
+  const feedback = document.getElementById('paint-feedback');
+  if (allPainted) {
+    document.getElementById('clear-paint-button').hidden = false;
+    feedback.textContent = 'Parabéns! Você coloriu todos os desenhos!';
+  } else {
+    feedback.textContent = `Plim! Você pintou ${region} de ${colorName}!`;
+  }
+  tone(880, .12);
+  setTimeout(() => tone(1175, .08), 60);
+}
+
+function clearPaintings() {
+  document.querySelectorAll('.paint-area').forEach(area => {
+    area.setAttribute('fill', '#ffffff');
+    area.removeAttribute('data-painted');
+    area.setAttribute('aria-label', `Pintar ${area.dataset.region}`);
+  });
+  document.getElementById('clear-paint-button').hidden = true;
+  document.getElementById('paint-feedback').textContent = 'Desenhos limpos! Escolha uma cor e toque em um espaço.';
+  tone(523, .12);
+}
+
+function balloonsGame() {
+  showGame('🎈 Estoura-balões', `
+    <h3>Toque nos balões!</h3>
+    <div class="balloon-area" id="balloon-area"></div>
+    <p class="feedback" id="balloon-score">Vamos brincar!</p>
+  `);
+  window.balloonScore = 0;
+  createBalloons();
+}
+
+function createBalloons() {
+  const area = document.getElementById('balloon-area');
+  if (!area) return;
+  const balloons = [
+    { color: '#f36f9a', name: 'rosa', left: 3, duration: '8.3s', delay: '-2.2s', drift: '22px' },
+    { color: '#9875e8', name: 'lilás', left: 18, duration: '9.1s', delay: '-4.5s', drift: '-28px' },
+    { color: '#49a9ee', name: 'azul', left: 33, duration: '7.8s', delay: '-1.3s', drift: '16px' },
+    { color: '#f5bc3d', name: 'amarelo', left: 48, duration: '9.6s', delay: '-5.6s', drift: '-24px' },
+    { color: '#57c98b', name: 'verde', left: 63, duration: '8.7s', delay: '-3.4s', drift: '30px' },
+    { color: '#ff8a55', name: 'laranja', left: 78, duration: '10s', delay: '-6.8s', drift: '-15px' }
+  ];
+  area.innerHTML = balloons.map(balloon => `
+    <button
+      class="balloon"
+      style="--balloon-color:${balloon.color};--balloon-left:${balloon.left}%;--flight-duration:${balloon.duration};--flight-delay:${balloon.delay};--balloon-drift:${balloon.drift}"
+      data-color-name="${balloon.name}"
+      onclick="popBalloon(this)"
+      aria-label="Estourar balão ${balloon.name}"
+    >
+      <span class="balloon-body" aria-hidden="true"></span>
+      <span class="balloon-string" aria-hidden="true"></span>
+    </button>
+  `).join('');
+}
+
+function popBalloon(button) {
+  if (button.disabled) return;
+  const area = document.getElementById('balloon-area');
+  const areaBounds = area.getBoundingClientRect();
+  const balloonBounds = button.getBoundingClientRect();
+  const burst = document.createElement('span');
+  const confettiColors = ['#ff6f9c', '#9875e8', '#49a9ee', '#f5bc3d', '#57c98b', '#ff8a55'];
+  burst.className = 'balloon-burst';
+  burst.setAttribute('aria-hidden', 'true');
+  burst.style.left = `${balloonBounds.left - areaBounds.left + balloonBounds.width / 2}px`;
+  burst.style.top = `${balloonBounds.top - areaBounds.top + balloonBounds.height / 3}px`;
+  burst.innerHTML = Array.from({ length: 14 }, (_, i) => {
+    const angle = Math.PI * 2 * i / 14;
+    const distance = 28 + (i % 3) * 10;
+    const x = Math.cos(angle) * distance;
+    const y = Math.sin(angle) * distance;
+    return `<span class="balloon-confetti" style="--confetti-color:${confettiColors[i % confettiColors.length]};--confetti-x:${x.toFixed(1)}px;--confetti-y:${y.toFixed(1)}px;--confetti-turn:${i * 47}deg"></span>`;
+  }).join('');
+  area.appendChild(burst);
+  button.classList.add('balloon-popped');
+  button.disabled = true;
+  button.setAttribute('aria-label', `Balão ${button.dataset.colorName} estourado`);
+  window.balloonScore++;
+  saveGameProgress('baloes', 1);
+  document.getElementById('balloon-score').textContent = 'Você estourou ' + window.balloonScore + ' balõezinhos!';
+  tone(165, .13, 'triangle');
+  setTimeout(() => tone(75, .1, 'triangle'), 35);
+  setTimeout(() => {
+    button.remove();
+    burst.remove();
+  }, 750);
+  if (window.balloonScore % 6 === 0) {
+    setTimeout(createBalloons, 850);
+  }
+}
+
+function matchingGame() {
+  const pairs = [
+    ['⭐','Estrela'], ['❤️','Coração'], ['🌸','Flor'], ['☀️','Sol']
+  ];
+  window.matchingChoice = null;
+  window.matchingDone = [];
+
+  showGame('🧩 Encontre os iguais', `
+    <h3>Encontre os desenhos iguais!</h3>
+    <div class="shape-grid" id="shape-grid"></div>
+    <p class="feedback" id="match-feedback">Toque em dois desenhos!</p>
+  `);
+
+  const shuffled = [...pairs, ...pairs].sort(() => Math.random() - .5);
+  window.matchingPairs = shuffled;
+  renderMatching();
+}
+
+function renderMatching() {
+  const grid = document.getElementById('shape-grid');
+  if (!grid) return;
+  grid.innerHTML = window.matchingPairs.map((p,i) => `
+    <button class="play-item" onclick="chooseMatch(${i})">
+      ${window.matchingDone.includes(i) || window.matchingChoice === i ? p[0] : '❔'}
+    </button>
+  `).join('');
+}
+
+function chooseMatch(index) {
+  if (window.matchingDone.includes(index) || window.matchingChoice === index) return;
+
+  if (window.matchingChoice === null) {
+    window.matchingChoice = index;
+    renderMatching();
+    return;
+  }
+
+  const first = window.matchingChoice;
+  const second = index;
+  const pairs = window.matchingPairs;
+  const feedback = document.getElementById('match-feedback');
+
+  if (pairs[first][0] === pairs[second][0]) {
+    window.matchingDone.push(first, second);
+    saveGameProgress('encaixar', 1);
+    feedback.textContent = 'Muito bem! Você encontrou!';
+    if (window.matchingDone.length < pairs.length) tone(800, .2);
+  } else {
+    feedback.textContent = 'Vamos tentar de novo!';
+    tone(250, .15);
+  }
+
+  window.matchingChoice = null;
+  renderMatching();
+
+  if (window.matchingDone.length === pairs.length) {
+    feedback.hidden = true;
+    showMatchingCelebration();
+    playCrowdApplause();
+  }
+}
+
+function playCrowdApplause() {
+  if (!soundEnabled) return;
+  stopCrowdApplause();
+  const audio = new Audio('/audio/crowd/applause.wav');
+  audio.volume = .72;
+  currentCrowdAudio = audio;
+  audio.addEventListener('ended', () => {
+    if (currentCrowdAudio === audio) currentCrowdAudio = null;
+  }, { once: true });
+  const playback = audio.play();
+  if (playback) {
+    playback.catch(error => {
+      if (currentCrowdAudio !== audio) return;
+      stopCrowdApplause();
+      const celebration = document.querySelector('.matching-celebration');
+      if (celebration) {
+        const message = document.createElement('p');
+        message.className = 'feedback';
+        message.textContent = 'Não foi possível reproduzir o som da plateia.';
+        celebration.appendChild(message);
+      }
+      console.error(error);
+    });
+  }
+}
+
+function stopCrowdApplause() {
+  if (!currentCrowdAudio) return;
+  currentCrowdAudio.pause();
+  currentCrowdAudio.currentTime = 0;
+  currentCrowdAudio = null;
+}
+
+function showMatchingCelebration() {
+  const colors = ['#ff6f9c', '#9875e8', '#49a9ee', '#f5bc3d', '#57c98b', '#ff8a55'];
+  const celebration = document.createElement('div');
+  celebration.className = 'matching-celebration';
+  celebration.setAttribute('role', 'status');
+  celebration.setAttribute('aria-live', 'polite');
+  const confetti = Array.from({ length: 28 }, (_, i) => `
+    <span
+      class="matching-confetti-piece"
+      style="--confetti-left:${(i * 37) % 101}%;--confetti-color:${colors[i % colors.length]};--confetti-delay:${(i % 7) * .12}s;--confetti-drift:${((i % 5) - 2) * 12}px"
+    ></span>
+  `).join('');
+  celebration.innerHTML = `
+    <div class="matching-confetti" aria-hidden="true">${confetti}</div>
+    <div class="matching-celebration-decor" aria-hidden="true">🌈 ⭐ 🎉 💖 ✨</div>
+    <strong>PARABÉNS!</strong>
+    <div class="matching-celebration-decor" aria-hidden="true">🎊 🌟 🎈 🦋 🎉</div>
+  `;
+  document.getElementById('game-content').appendChild(celebration);
+}
+
+function musicGame() {
+  stopInstrumentSound();
+  const shakerIcon = `
+    <svg class="instrument-icon shaker-icon" viewBox="0 0 96 96" aria-hidden="true">
+      <g transform="rotate(-32 34 48)">
+        <path d="M34 53 39 88" fill="none" stroke="#99643d" stroke-width="8" stroke-linecap="round"/>
+        <path d="M34 9C20 9 14 21 17 35c2 11 10 20 17 23 8-3 15-12 18-23 3-14-4-26-18-26Z" fill="#ffb947" stroke="#65485a" stroke-width="3"/>
+        <path d="M17 33q17 10 35 0" fill="none" stroke="#e76883" stroke-width="5"/>
+        <circle cx="27" cy="21" r="3" fill="#fff3c4"/>
+      </g>
+      <g transform="rotate(32 63 48)">
+        <path d="M62 57 57 89" fill="none" stroke="#99643d" stroke-width="8" stroke-linecap="round"/>
+        <path d="M62 13C48 13 42 25 45 39c2 11 10 20 17 23 8-3 15-12 18-23 3-14-4-26-18-26Z" fill="#78c9f4" stroke="#65485a" stroke-width="3"/>
+        <path d="M45 37q17 10 35 0" fill="none" stroke="#9875e8" stroke-width="5"/>
+        <circle cx="55" cy="25" r="3" fill="#eaf9ff"/>
+      </g>
+    </svg>
+  `;
+  const instruments = [
+    { name: 'Tambor', icon: '🥁', audio: '/audio/instruments/drum-roll.mp3', duration: 2000 },
+    { name: 'Piano', icon: '🎹', audio: '/audio/instruments/piano.ogg', duration: 2500 },
+    { name: 'Sininho', icon: '🔔', audio: '/audio/instruments/service-bell.mp3', duration: 1600 },
+    { name: 'Trompete', icon: '🎺', audio: '/audio/instruments/trumpet.ogg', duration: 2800 },
+    { name: 'Chocalho', icon: shakerIcon, audio: '/audio/instruments/maracas.ogg', duration: 1800 },
+    { name: 'Guitarra', feminine: true, icon: '🎸', audio: '/audio/instruments/crazy-guitar.mp3', duration: 2500 }
+  ];
+
+  window.instruments = instruments;
+  showGame('🎵 Cantinho da música', `
+    <h3>Toque nos instrumentos!</h3>
+    <div class="instrument-grid">
+      ${instruments.map((instrument, index) => `
+        <button class="play-item" onclick="playInstrument(${index})" aria-label="Ouvir ${instrument.name.toLowerCase()}">
+          ${instrument.icon}<span>${instrument.name}</span>
+        </button>
+      `).join('')}
+    </div>
+    <p class="feedback" id="instrument-feedback" aria-live="polite">Faça sua própria música!</p>
+  `);
+}
+
+function playInstrument(index) {
+  const instrument = window.instruments[index];
+  const feedback = document.getElementById('instrument-feedback');
+  const article = instrument.feminine ? 'a' : 'o';
+  const possessiveArticle = instrument.feminine ? 'da' : 'do';
+  if (!soundEnabled) {
+    feedback.textContent = 'Ative o som para ouvir os instrumentos!';
+    return;
+  }
+  stopInstrumentSound();
+  const audio = new Audio(instrument.audio);
+  currentInstrumentAudio = audio;
+  feedback.textContent = `Ouça ${article} ${instrument.name.toLowerCase()}!`;
+  instrumentAudioTimeout = setTimeout(stopInstrumentSound, instrument.duration);
+  audio.addEventListener('ended', () => {
+    if (currentInstrumentAudio === audio) stopInstrumentSound();
+  }, { once: true });
+  const playback = audio.play();
+  if (playback) {
+    playback.catch(error => {
+      if (currentInstrumentAudio !== audio) return;
+      stopInstrumentSound();
+      feedback.textContent = `Não foi possível reproduzir o som ${possessiveArticle} ${instrument.name.toLowerCase()}.`;
+      console.error(error);
+    });
+  }
+}
+
+function stopInstrumentSound() {
+  if (instrumentAudioTimeout) {
+    clearTimeout(instrumentAudioTimeout);
+    instrumentAudioTimeout = null;
+  }
+  if (currentInstrumentAudio) {
+    currentInstrumentAudio.pause();
+    currentInstrumentAudio.currentTime = 0;
+    currentInstrumentAudio = null;
+  }
+}
+
+function storyCharacter(label, artwork) {
+  return `
+    <g class="storybook-character legacy-story-character" tabindex="-1" aria-hidden="true"
+      aria-label="Toque para fazer ${label} se mexer"
+      onclick="animateStoryCharacter(this)"
+      onkeydown="handleStoryCharacterKey(event, this)">
+      ${artwork}
+    </g>
+  `;
+}
+
+const storyIllustrations = {
+  chapeuzinho: `
+    <svg class="storybook-illustration" viewBox="0 0 520 300" role="group" aria-label="Desenho da floresta de Chapeuzinho Vermelho">
+      <rect width="520" height="300" rx="20" fill="#eaf2d8"/>
+      <circle cx="430" cy="55" r="27" fill="#ffe18b"/>
+      <path d="M0 190Q110 135 220 190T520 175V300H0Z" fill="#b8d39b"/>
+      <path d="M0 238Q120 205 240 240T520 218V300H0Z" fill="#8fb979"/>
+      <path d="M205 300Q250 250 235 220T280 180" fill="none" stroke="#e8d09d" stroke-width="31" stroke-linecap="round"/>
+      <g fill="#6a9861">
+        <circle cx="56" cy="92" r="35"/><circle cx="91" cy="82" r="29"/><circle cx="70" cy="62" r="28"/>
+        <circle cx="465" cy="114" r="36"/><circle cx="432" cy="95" r="29"/><circle cx="478" cy="76" r="27"/>
+      </g>
+      <path d="M70 97v94M459 115v83" stroke="#8b6044" stroke-width="14" stroke-linecap="round"/>
+      <g fill="#fff3d4">
+        <circle cx="139" cy="226" r="5"/><circle cx="150" cy="232" r="4"/><circle cx="388" cy="221" r="5"/>
+        <circle cx="405" cy="236" r="4"/><circle cx="333" cy="205" r="4"/>
+      </g>
+      ${storyCharacter('Chapeuzinho', `
+        <ellipse cx="225" cy="258" rx="42" ry="11" fill="#65884f" opacity=".28"/>
+        <path d="M190 254Q193 200 215 190Q242 192 257 254Z" fill="#d94d5b" stroke="#70494a" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M213 205Q211 177 228 177Q244 178 245 207" fill="#f3c7a6" stroke="#70494a" stroke-width="3"/>
+        <circle cx="230" cy="179" r="22" fill="#ffd7b8" stroke="#70494a" stroke-width="3"/>
+        <path d="M207 177Q206 143 232 147Q257 150 251 177L239 168L230 174L218 168Z" fill="#cf3e50" stroke="#70494a" stroke-width="4" stroke-linejoin="round"/>
+        <circle cx="223" cy="181" r="2" fill="#573e3a"/><circle cx="239" cy="181" r="2" fill="#573e3a"/>
+        <circle cx="216" cy="188" r="4" fill="#f394a1" opacity=".72"/><circle cx="244" cy="188" r="4" fill="#f394a1" opacity=".72"/>
+        <path d="M224 191Q231 197 238 190" fill="none" stroke="#9e5451" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M193 221Q172 234 183 244" fill="none" stroke="#ffd7b8" stroke-width="8" stroke-linecap="round"/>
+        <path d="M251 220Q271 227 277 239" fill="none" stroke="#ffd7b8" stroke-width="8" stroke-linecap="round"/>
+        <rect x="266" y="235" width="30" height="22" rx="4" fill="#d59a50" stroke="#70494a" stroke-width="3"/>
+        <path d="M271 235Q280 219 291 235" fill="none" stroke="#70494a" stroke-width="3"/>
+      `)}
+      ${storyCharacter('o lobo', `
+        <ellipse cx="371" cy="236" rx="49" ry="27" fill="#8d8ca6" stroke="#5d5b70" stroke-width="4"/>
+        <path d="M397 226Q395 183 421 181Q449 183 450 215L433 238Z" fill="#9d9bb3" stroke="#5d5b70" stroke-width="4"/>
+        <path d="M405 191L401 164L423 183M431 184L448 164L445 197" fill="#8d8ca6" stroke="#5d5b70" stroke-width="4" stroke-linejoin="round"/>
+        <ellipse cx="431" cy="216" rx="20" ry="13" fill="#e8d9cb"/>
+        <circle cx="419" cy="204" r="3" fill="#383747"/><circle cx="438" cy="204" r="3" fill="#383747"/>
+        <circle cx="410" cy="213" r="3.5" fill="#e9a1a5" opacity=".75"/><circle cx="449" cy="213" r="3.5" fill="#e9a1a5" opacity=".75"/>
+        <path d="M425 218Q432 224 439 217" fill="none" stroke="#5d5b70" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M322 230Q302 215 312 202" fill="none" stroke="#8d8ca6" stroke-width="9" stroke-linecap="round"/>
+      `)}
+    </svg>
+  `,
+  porquinhos: `
+    <svg class="storybook-illustration" viewBox="0 0 520 300" role="group" aria-label="Desenho dos três porquinhos e suas casas">
+      <rect width="520" height="300" rx="20" fill="#e8f4f4"/>
+      <circle cx="84" cy="52" r="24" fill="#ffe397"/>
+      <path d="M0 207Q120 170 260 207T520 190V300H0Z" fill="#a9cd91"/>
+      <path d="M35 165L91 111L148 165V222H35Z" fill="#e9c66e" stroke="#765b43" stroke-width="4"/>
+      <path d="M27 166L91 102L156 166" fill="none" stroke="#c98d4e" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M181 164L241 112L301 164V225H181Z" fill="#d9a875" stroke="#765b43" stroke-width="4"/>
+      <path d="M174 165L241 105L308 165M194 140L293 207M218 122L198 214M267 124L282 214" fill="none" stroke="#a56c4b" stroke-width="7" stroke-linecap="round"/>
+      <path d="M339 166L405 106L474 166V229H339Z" fill="#d99082" stroke="#765b43" stroke-width="4"/>
+      <path d="M329 167L405 96L484 167" fill="#b65353" stroke="#765b43" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M351 183H462M351 202H462M351 220H462M378 171V228M407 171V228M437 171V228" stroke="#f3c7aa" stroke-width="4"/>
+      ${storyCharacter('o primeiro porquinho', `
+        <ellipse cx="91" cy="247" rx="30" ry="22" fill="#f4a8ae" stroke="#734f51" stroke-width="3"/>
+        <circle cx="91" cy="227" r="24" fill="#ffc2c4" stroke="#734f51" stroke-width="3"/>
+        <ellipse cx="91" cy="234" rx="12" ry="8" fill="#f08e99"/><circle cx="86" cy="234" r="2"/><circle cx="96" cy="234" r="2"/>
+        <circle cx="82" cy="220" r="2.5"/><circle cx="100" cy="220" r="2.5"/>
+        <circle cx="76" cy="229" r="3.5" fill="#ef8297" opacity=".75"/><circle cx="106" cy="229" r="3.5" fill="#ef8297" opacity=".75"/>
+        <path d="M78 207L77 198L88 205M96 205L108 198L105 210" fill="#ffc2c4" stroke="#734f51" stroke-width="3"/>
+      `)}
+      ${storyCharacter('o segundo porquinho', `
+        <ellipse cx="242" cy="248" rx="30" ry="22" fill="#f4a8ae" stroke="#734f51" stroke-width="3"/>
+        <circle cx="242" cy="228" r="24" fill="#ffc2c4" stroke="#734f51" stroke-width="3"/>
+        <ellipse cx="242" cy="235" rx="12" ry="8" fill="#f08e99"/><circle cx="237" cy="235" r="2"/><circle cx="247" cy="235" r="2"/>
+        <circle cx="233" cy="221" r="2.5"/><circle cx="251" cy="221" r="2.5"/>
+        <circle cx="227" cy="230" r="3.5" fill="#ef8297" opacity=".75"/><circle cx="257" cy="230" r="3.5" fill="#ef8297" opacity=".75"/>
+        <path d="M228 209L225 199L237 207M247 207L259 199L256 211" fill="#ffc2c4" stroke="#734f51" stroke-width="3"/>
+      `)}
+      ${storyCharacter('o terceiro porquinho', `
+        <ellipse cx="409" cy="250" rx="30" ry="22" fill="#f4a8ae" stroke="#734f51" stroke-width="3"/>
+        <circle cx="409" cy="230" r="24" fill="#ffc2c4" stroke="#734f51" stroke-width="3"/>
+        <ellipse cx="409" cy="237" rx="12" ry="8" fill="#f08e99"/><circle cx="404" cy="237" r="2"/><circle cx="414" cy="237" r="2"/>
+        <circle cx="400" cy="223" r="2.5"/><circle cx="418" cy="223" r="2.5"/>
+        <circle cx="394" cy="232" r="3.5" fill="#ef8297" opacity=".75"/><circle cx="424" cy="232" r="3.5" fill="#ef8297" opacity=".75"/>
+        <path d="M395 211L392 201L404 209M414 209L426 201L423 213" fill="#ffc2c4" stroke="#734f51" stroke-width="3"/>
+      `)}
+    </svg>
+  `,
+  cinderela: `
+    <svg class="storybook-illustration" viewBox="0 0 520 300" role="group" aria-label="Desenho de Cinderela diante do castelo">
+      <rect width="520" height="300" rx="20" fill="#dce8f8"/>
+      <circle cx="430" cy="55" r="29" fill="#fff0b3"/>
+      <g fill="#fffaf0"><circle cx="367" cy="45" r="3"/><circle cx="474" cy="110" r="4"/><circle cx="336" cy="91" r="3"/></g>
+      <path d="M0 229H520V300H0Z" fill="#a9c88d"/>
+      <path d="M317 228V116H349V86H381V116H411V72H444V116H475V228Z" fill="#b0a7d6" stroke="#706480" stroke-width="4"/>
+      <path d="M328 143H345V168H328ZM367 143H384V168H367ZM420 135H438V164H420ZM452 143H468V168H452Z" fill="#f8eab4"/>
+      <path d="M392 228V178Q412 147 432 178V228" fill="#8176a2" stroke="#706480" stroke-width="4"/>
+      <path d="M147 249Q157 205 206 205Q257 205 269 249Z" fill="#6b9bce" stroke="#524e6d" stroke-width="4"/>
+      <path d="M155 239Q207 218 263 239" fill="none" stroke="#bfe0f0" stroke-width="5"/>
+      <g fill="#f7cf71"><circle cx="177" cy="231" r="4"/><circle cx="235" cy="232" r="4"/></g>
+      ${storyCharacter('Cinderela', `
+        <circle cx="208" cy="174" r="24" fill="#ffd8b6" stroke="#705967" stroke-width="3"/>
+        <path d="M185 174Q179 144 209 146Q237 148 230 176L221 165L207 171L194 162Z" fill="#8b5a41" stroke="#705967" stroke-width="3"/>
+        <circle cx="200" cy="177" r="2.5" fill="#423a48"/><circle cx="216" cy="177" r="2.5" fill="#423a48"/>
+        <circle cx="192" cy="184" r="4" fill="#f39aa4" opacity=".72"/><circle cx="224" cy="184" r="4" fill="#f39aa4" opacity=".72"/>
+        <path d="M201 187Q209 193 216 187" fill="none" stroke="#bd6f76" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M191 202Q208 194 225 202L245 251H170Z" fill="#75a9de" stroke="#524e6d" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M173 243Q207 227 242 243" fill="none" stroke="#d7efff" stroke-width="5"/>
+        <path d="M190 208L171 224M224 208L245 224" stroke="#ffd8b6" stroke-width="8" stroke-linecap="round"/>
+      `)}
+      <path d="M84 248Q67 225 84 207Q101 225 91 247Z" fill="#f2a94f" stroke="#8a603e" stroke-width="3"/>
+      <path d="M78 208Q84 194 96 205" fill="none" stroke="#638c59" stroke-width="4"/>
+      <path d="M286 258Q303 247 316 258" fill="none" stroke="#f2e7c7" stroke-width="7" stroke-linecap="round"/>
+    </svg>
+  `,
+  rapunzel: `
+    <svg class="storybook-illustration" viewBox="0 0 520 300" role="group" aria-label="Desenho de Rapunzel na torre">
+      <rect width="520" height="300" rx="20" fill="#f2e8fa"/>
+      <circle cx="81" cy="56" r="26" fill="#ffe9a8"/>
+      <path d="M0 234Q130 204 257 237T520 219V300H0Z" fill="#acd397"/>
+      <path d="M118 241V82H264V241Z" fill="#b99bd1" stroke="#785c87" stroke-width="5"/>
+      <path d="M100 84L191 34L281 84Z" fill="#8d6a9c" stroke="#785c87" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M150 103H232V181H150Z" fill="#e9d8f3" stroke="#785c87" stroke-width="5"/>
+      <path d="M171 104V180M211 104V180" stroke="#785c87" stroke-width="4"/>
+      <path d="M183 181Q174 213 193 230Q210 246 189 266Q173 280 201 293" fill="none" stroke="#d5a448" stroke-width="13" stroke-linecap="round"/>
+      <path d="M0 264Q91 249 168 270M330 270Q429 246 520 268" fill="none" stroke="#77a969" stroke-width="6" stroke-linecap="round"/>
+      ${storyCharacter('Rapunzel', `
+        <circle cx="192" cy="128" r="20" fill="#ffd6b5" stroke="#6b526f" stroke-width="3"/>
+        <path d="M173 129Q170 103 195 104Q219 106 212 131L205 121L194 126L181 119Z" fill="#d5a448" stroke="#6b526f" stroke-width="3"/>
+        <circle cx="186" cy="130" r="2" fill="#43384d"/><circle cx="199" cy="130" r="2" fill="#43384d"/>
+        <circle cx="179" cy="136" r="3.5" fill="#f39aa4" opacity=".72"/><circle cx="205" cy="136" r="3.5" fill="#f39aa4" opacity=".72"/>
+        <path d="M186 138Q193 144 200 138" fill="none" stroke="#b97879" stroke-width="2"/>
+        <path d="M178 151L207 151L220 180H166Z" fill="#85b9a2" stroke="#6b526f" stroke-width="3"/>
+        <path d="M181 156Q165 160 158 171M205 156Q221 160 229 170" fill="none" stroke="#ffd6b5" stroke-width="7" stroke-linecap="round"/>
+      `)}
+      ${storyCharacter('um passarinho', `
+        <path d="M369 126Q392 105 416 122Q432 135 412 148Q390 159 369 140Z" fill="#e79d68" stroke="#735363" stroke-width="3"/>
+        <path d="M385 129Q398 115 412 131Q402 144 385 140Z" fill="#ffd77b"/>
+        <circle cx="408" cy="128" r="2.5" fill="#483b48"/>
+        <circle cx="399" cy="137" r="3" fill="#f39aa4" opacity=".72"/>
+        <path d="M416 134L430 139L416 143Z" fill="#e4af52"/>
+        <path d="M381 148L374 158M399 149L401 159" stroke="#735363" stroke-width="3" stroke-linecap="round"/>
+      `)}
+      <g fill="#fff9e8"><circle cx="337" cy="77" r="3"/><circle cx="439" cy="59" r="4"/><circle cx="300" cy="122" r="3"/></g>
+    </svg>
+  `,
+  joaoMaria: `
+    <svg class="storybook-illustration" viewBox="0 0 520 300" role="group" aria-label="Desenho de João e Maria diante da casa de doces">
+      <rect width="520" height="300" rx="20" fill="#e8f1db"/>
+      <circle cx="442" cy="54" r="25" fill="#ffe59a"/>
+      <path d="M0 200Q100 163 217 201T520 190V300H0Z" fill="#a4c985"/>
+      <g fill="#719669">
+        <circle cx="49" cy="103" r="39"/><circle cx="88" cy="83" r="35"/><circle cx="480" cy="117" r="38"/>
+        <circle cx="440" cy="91" r="31"/>
+      </g>
+      <path d="M58 120V208M469 123V208" stroke="#896348" stroke-width="15" stroke-linecap="round"/>
+      <path d="M174 185L267 105L361 185V246H174Z" fill="#f3c79c" stroke="#785b4b" stroke-width="4"/>
+      <path d="M158 184L267 88L378 184" fill="#d76d75" stroke="#785b4b" stroke-width="5" stroke-linejoin="round"/>
+      <g fill="#fff3c9" stroke="#a96c5a" stroke-width="2">
+        <circle cx="214" cy="137" r="10"/><circle cx="240" cy="115" r="10"/><circle cx="267" cy="105" r="10"/>
+        <circle cx="294" cy="116" r="10"/><circle cx="322" cy="141" r="10"/>
+      </g>
+      <path d="M245 246V202Q267 178 289 202V246Z" fill="#8e7059" stroke="#785b4b" stroke-width="4"/>
+      ${storyCharacter('João', `
+        <ellipse cx="119" cy="248" rx="26" ry="10" fill="#65884f" opacity=".28"/>
+        <circle cx="119" cy="205" r="20" fill="#ffd6b5" stroke="#67515a" stroke-width="3"/>
+        <path d="M99 201Q99 178 120 181Q139 183 138 201Z" fill="#805740" stroke="#67515a" stroke-width="3"/>
+        <circle cx="113" cy="207" r="2.5" fill="#433b43"/><circle cx="126" cy="207" r="2.5" fill="#433b43"/>
+        <circle cx="106" cy="214" r="3.5" fill="#f39aa4" opacity=".72"/><circle cx="133" cy="214" r="3.5" fill="#f39aa4" opacity=".72"/>
+        <path d="M112 216Q119 222 127 216" fill="none" stroke="#b97879" stroke-width="2"/>
+        <path d="M100 229L138 229L147 269H91Z" fill="#6294bc" stroke="#67515a" stroke-width="3"/>
+        <path d="M103 234L88 248M135 234L150 247" stroke="#ffd6b5" stroke-width="7" stroke-linecap="round"/>
+      `)}
+      ${storyCharacter('Maria', `
+        <ellipse cx="399" cy="249" rx="26" ry="10" fill="#65884f" opacity=".28"/>
+        <circle cx="399" cy="205" r="20" fill="#ffd6b5" stroke="#67515a" stroke-width="3"/>
+        <path d="M379 202Q376 176 401 181Q424 184 419 208L414 219L410 192L387 193Z" fill="#8b553f" stroke="#67515a" stroke-width="3"/>
+        <circle cx="393" cy="207" r="2.5" fill="#433b43"/><circle cx="406" cy="207" r="2.5" fill="#433b43"/>
+        <circle cx="386" cy="214" r="3.5" fill="#f39aa4" opacity=".72"/><circle cx="413" cy="214" r="3.5" fill="#f39aa4" opacity=".72"/>
+        <path d="M392 216Q399 222 407 216" fill="none" stroke="#b97879" stroke-width="2"/>
+        <path d="M380 229L418 229L428 269H370Z" fill="#d77b91" stroke="#67515a" stroke-width="3"/>
+        <path d="M383 234L367 248M415 234L431 247" stroke="#ffd6b5" stroke-width="7" stroke-linecap="round"/>
+      `)}
+    </svg>
+  `,
+  patinho: `
+    <svg class="storybook-illustration" viewBox="0 0 520 300" role="group" aria-label="Desenho do patinho feio no lago">
+      <rect width="520" height="300" rx="20" fill="#eaf4e5"/>
+      <circle cx="425" cy="53" r="27" fill="#ffe79b"/>
+      <path d="M0 172Q100 139 190 174T370 166T520 173V300H0Z" fill="#9dc786"/>
+      <path d="M0 215Q113 180 246 219T520 211V300H0Z" fill="#89c8db"/>
+      <path d="M0 256Q104 235 205 256T420 250T520 254V300H0Z" fill="#72b5cb"/>
+      <g fill="#f5f1cf"><ellipse cx="79" cy="226" rx="31" ry="8"/><ellipse cx="441" cy="245" rx="36" ry="9"/></g>
+      <g fill="#559978">
+        <path d="M77 220Q83 193 101 207Q112 218 102 227Z"/><path d="M408 239Q417 211 437 225Q448 238 436 247Z"/>
+      </g>
+      ${storyCharacter('o patinho', `
+        <ellipse cx="190" cy="223" rx="47" ry="30" fill="#f4d276" stroke="#76604b" stroke-width="4"/>
+        <circle cx="213" cy="187" r="26" fill="#f5dc8c" stroke="#76604b" stroke-width="4"/>
+        <path d="M232 190L260 199L232 207Z" fill="#e7964f" stroke="#76604b" stroke-width="3" stroke-linejoin="round"/>
+        <circle cx="220" cy="183" r="3.5" fill="#433d45"/>
+        <circle cx="207" cy="194" r="4" fill="#f39aa4" opacity=".72"/><circle cx="229" cy="194" r="4" fill="#f39aa4" opacity=".72"/>
+        <path d="M157 220Q180 194 205 219Q180 240 157 220Z" fill="#e9c865" stroke="#76604b" stroke-width="3"/>
+        <path d="M172 250L168 261M202 250L205 261" stroke="#d88a4e" stroke-width="4" stroke-linecap="round"/>
+      `)}
+      ${storyCharacter('um cisne', `
+        <ellipse cx="365" cy="222" rx="51" ry="23" fill="#fffaf0" stroke="#76604b" stroke-width="4"/>
+        <path d="M333 222Q334 181 360 172Q378 166 383 180Q385 194 368 199L365 220" fill="none" stroke="#fffaf0" stroke-width="16" stroke-linecap="round"/>
+        <path d="M377 176L400 181L379 187Z" fill="#e6a14e" stroke="#76604b" stroke-width="2"/>
+        <circle cx="370" cy="175" r="2.5" fill="#433d45"/>
+        <circle cx="363" cy="182" r="3" fill="#f3a5a8" opacity=".72"/>
+        <path d="M344 217Q365 198 390 218Q368 236 344 217Z" fill="#eef0ef" stroke="#c4c4bf" stroke-width="2"/>
+      `)}
+      <path d="M115 189Q132 180 147 189M288 257Q308 248 329 257" fill="none" stroke="#d7f0e2" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+  `,
+  lebreTartaruga: `
+    <svg class="storybook-illustration" viewBox="0 0 520 300" role="group" aria-label="Desenho da corrida entre a lebre e a tartaruga">
+      <rect width="520" height="300" rx="20" fill="#e8f2de"/>
+      <circle cx="91" cy="54" r="25" fill="#ffe79c"/>
+      <path d="M0 184Q130 140 257 184T520 173V300H0Z" fill="#a8cc8d"/>
+      <path d="M0 232Q140 211 272 237T520 225V300H0Z" fill="#83b672"/>
+      <path d="M35 263Q178 227 326 254T520 243" fill="none" stroke="#e6cf9e" stroke-width="22" stroke-linecap="round"/>
+      <path d="M444 91V245" stroke="#8a6547" stroke-width="6"/>
+      <path d="M449 94H493L481 117H449Z" fill="#e87b78" stroke="#765843" stroke-width="3"/>
+      <g fill="#67945e"><circle cx="40" cy="133" r="32"/><circle cx="78" cy="116" r="30"/><circle cx="488" cy="159" r="33"/></g>
+      ${storyCharacter('a lebre', `
+        <ellipse cx="186" cy="217" rx="38" ry="23" fill="#d8b59b" stroke="#71594e" stroke-width="4"/>
+        <circle cx="217" cy="188" r="23" fill="#e6c5a9" stroke="#71594e" stroke-width="4"/>
+        <path d="M207 169Q192 118 202 124Q218 136 221 166M222 167Q222 119 231 127Q243 141 234 171" fill="#d8b59b" stroke="#71594e" stroke-width="4" stroke-linejoin="round"/>
+        <circle cx="224" cy="186" r="3" fill="#423b3c"/><ellipse cx="238" cy="195" rx="6" ry="4" fill="#ce8f88"/>
+        <circle cx="211" cy="197" r="3.5" fill="#f39aa4" opacity=".72"/><circle cx="230" cy="199" r="3.5" fill="#f39aa4" opacity=".72"/>
+        <path d="M159 224L145 242M187 233L183 247M206 226L219 242" stroke="#71594e" stroke-width="5" stroke-linecap="round"/>
+        <path d="M154 209Q140 200 150 191" fill="none" stroke="#e6c5a9" stroke-width="8" stroke-linecap="round"/>
+      `)}
+      ${storyCharacter('a tartaruga', `
+        <ellipse cx="337" cy="241" rx="39" ry="20" fill="#77aa68" stroke="#536f4c" stroke-width="4"/>
+        <path d="M303 234Q305 204 337 204Q370 205 372 234Z" fill="#8cba78" stroke="#536f4c" stroke-width="4"/>
+        <path d="M309 225L327 211L344 226L361 211" fill="none" stroke="#5e8a58" stroke-width="4"/>
+        <circle cx="373" cy="232" r="17" fill="#9bc985" stroke="#536f4c" stroke-width="4"/>
+        <circle cx="378" cy="228" r="2.5" fill="#344539"/>
+        <circle cx="365" cy="238" r="3" fill="#f39aa4" opacity=".72"/><circle cx="384" cy="238" r="3" fill="#f39aa4" opacity=".72"/>
+        <path d="M313 254L309 266M341 255L344 266M366 250L374 261" stroke="#536f4c" stroke-width="5" stroke-linecap="round"/>
+      `)}
+    </svg>
+  `
+};
+
+function pageCharacter(label, artwork) {
+  return `
+    <g class="storybook-character" tabindex="0" role="button"
+      aria-label="Toque para movimentar ${escapeStoryText(label)}"
+      onclick="animateStoryCharacter(this)"
+      onkeydown="handleStoryCharacterKey(event, this)">
+      ${artwork}
+    </g>
+  `;
+}
+
+const storyIllustrationDefs = `
+  <defs>
+    <linearGradient id="storySkin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe4ce"/>
+      <stop offset=".58" stop-color="#e9b897"/>
+      <stop offset="1" stop-color="#c98f71"/>
+    </linearGradient>
+    <linearGradient id="storyRedCloth" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#df675f"/><stop offset="1" stop-color="#8f3035"/>
+    </linearGradient>
+    <linearGradient id="storyBlueCloth" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8eb8d4"/><stop offset="1" stop-color="#456c91"/>
+    </linearGradient>
+    <linearGradient id="storyGreenCloth" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a8c9a0"/><stop offset="1" stop-color="#51775e"/>
+    </linearGradient>
+    <linearGradient id="storyLilacCloth" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#d5b9d8"/><stop offset="1" stop-color="#806891"/>
+    </linearGradient>
+    <linearGradient id="storyGoldCloth" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e9cc83"/><stop offset="1" stop-color="#9d7641"/>
+    </linearGradient>
+    <linearGradient id="storyBrownCloth" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#c59068"/><stop offset="1" stop-color="#765340"/>
+    </linearGradient>
+    <linearGradient id="storyWolfFur" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#b6b5b1"/><stop offset="1" stop-color="#666b70"/>
+    </linearGradient>
+    <linearGradient id="storyPigSkin" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f8c9bd"/><stop offset="1" stop-color="#c98378"/>
+    </linearGradient>
+    <linearGradient id="storyDuckFeather" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffe89a"/><stop offset="1" stop-color="#d59d48"/>
+    </linearGradient>
+    <linearGradient id="storySwanFeather" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fffefb"/><stop offset="1" stop-color="#cbd6d8"/>
+    </linearGradient>
+    <linearGradient id="storyShell" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a7b879"/><stop offset="1" stop-color="#566b4a"/>
+    </linearGradient>
+    <linearGradient id="storySky" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#d9e8ef"/><stop offset="1" stop-color="#f2e7d2"/>
+    </linearGradient>
+    <linearGradient id="storyGrass" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#aec69a"/><stop offset="1" stop-color="#6e8d67"/>
+    </linearGradient>
+    <linearGradient id="storyWater" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#b6d6df"/><stop offset="1" stop-color="#6f9eae"/>
+    </linearGradient>
+    <linearGradient id="storyWall" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f4e5cf"/><stop offset="1" stop-color="#c5a890"/>
+    </linearGradient>
+  </defs>
+`;
+
+const storyIllustrationBackgrounds = {
+  forest: '<rect width="520" height="300" fill="url(#storySky)"/><path d="M0 166Q108 115 205 164T520 147V300H0Z" fill="#9caf91"/><path d="M0 220Q125 181 246 216T520 202V300H0Z" fill="url(#storyGrass)"/><path d="M247 300Q262 246 274 210Q286 176 305 151" fill="none" stroke="#d7c6a5" stroke-width="27"/><g fill="#75876d" stroke="#65785e" stroke-width="4"><path d="M43 198V80M470 202V65" stroke="#785c46" stroke-width="12"/><circle cx="43" cy="72" r="44"/><circle cx="470" cy="57" r="51"/><circle cx="80" cy="95" r="31"/><circle cx="433" cy="90" r="34"/></g><circle cx="343" cy="58" r="19" fill="#eacb87"/>',
+  cottage: '<rect width="520" height="300" fill="url(#storySky)"/><path d="M0 186Q115 143 242 183T520 164V300H0Z" fill="#a9bb95"/><path d="M0 223Q130 197 520 215V300H0Z" fill="url(#storyGrass)"/><g transform="translate(359 149)"><path d="M-5 76V-4L52-54L110-4V76Z" fill="#e5c9a8" stroke="#705544" stroke-width="4"/><path d="M-12-3L52-66L117-3" fill="none" stroke="#9b5b4e" stroke-width="11"/><rect x="38" y="24" width="28" height="52" rx="3" fill="#725343"/><rect x="2" y="9" width="23" height="24" fill="#bfd7de" stroke="#705544" stroke-width="3"/><rect x="79" y="9" width="23" height="24" fill="#bfd7de" stroke="#705544" stroke-width="3"/></g><circle cx="95" cy="70" r="20" fill="#eacb87"/>',
+  garden: '<rect width="520" height="300" fill="url(#storySky)"/><path d="M0 160Q95 104 200 157T392 147T520 132V300H0Z" fill="#aabd9c"/><path d="M0 218Q140 181 270 211T520 196V300H0Z" fill="url(#storyGrass)"/><g fill="#75886c"><circle cx="48" cy="192" r="34"/><circle cx="91" cy="186" r="42"/><circle cx="450" cy="190" r="39"/><circle cx="487" cy="197" r="31"/></g><path d="M196 300Q244 255 290 300" fill="#cdbb9c"/><circle cx="359" cy="58" r="20" fill="#eacb87"/>',
+  meadow: '<rect width="520" height="300" fill="url(#storySky)"/><path d="M0 170Q104 118 211 163T520 145V300H0Z" fill="#9cab87"/><path d="M0 211Q112 183 238 207T520 189V300H0Z" fill="url(#storyGrass)"/><path d="M0 269Q142 241 260 271T520 250" fill="none" stroke="#d2c19e" stroke-width="20"/><g fill="#f3e7d0"><circle cx="57" cy="230" r="4"/><circle cx="116" cy="257" r="4"/><circle cx="455" cy="226" r="4"/><circle cx="398" cy="250" r="4"/></g><circle cx="377" cy="59" r="20" fill="#eacb87"/>',
+  ballroom: '<rect width="520" height="300" fill="url(#storyWall)"/><path d="M0 0H520V35H0Z" fill="#b88773"/><path d="M0 220H520V300H0Z" fill="#9e7664"/><path d="M0 225H520M0 254H520M0 280H520" stroke="#c69a7f" stroke-width="3"/><g fill="#b7cbd0" stroke="#9b7564" stroke-width="7"><path d="M46 156V75Q46 42 79 42T112 75V156Z"/><path d="M203 156V75Q203 42 236 42T269 75V156Z"/><path d="M360 156V75Q360 42 393 42T426 75V156Z"/></g><path d="M0 174H520" stroke="#d5bba0" stroke-width="8"/><circle cx="260" cy="42" r="7" fill="#d0a85e"/><path d="M260 42V67M243 67H277M248 67L240 81M272 67L280 81" stroke="#d0a85e" stroke-width="3"/>',
+  bedroom: '<rect width="520" height="300" fill="url(#storyWall)"/><path d="M0 211H520V300H0Z" fill="#a87e63"/><path d="M0 219H520M0 252H520M0 282H520" stroke="#c39879" stroke-width="3"/><rect x="48" y="48" width="125" height="120" rx="4" fill="#b9d1d2" stroke="#8c6b54" stroke-width="8"/><path d="M111 49V167M49 108H171" stroke="#8c6b54" stroke-width="5"/><path d="M299 197V138Q299 104 337 104H462V220H299Z" fill="#9e7770" stroke="#76584e" stroke-width="4"/><path d="M310 148H450" stroke="#e2c6af" stroke-width="12"/><circle cx="413" cy="64" r="24" fill="#e4bd76"/>',
+  tower: '<rect width="520" height="300" fill="url(#storySky)"/><path d="M0 190Q118 143 238 183T520 165V300H0Z" fill="#a8b994"/><path d="M0 235Q158 202 520 222V300H0Z" fill="url(#storyGrass)"/><g transform="translate(367 72)"><path d="M5 222V24H132V222Z" fill="#c5b39a" stroke="#897b69" stroke-width="5"/><path d="M-7 29L71-33L145 29Z" fill="#8d665a" stroke="#70564d" stroke-width="4"/><path d="M42 87Q71 57 99 87V131H42Z" fill="#8faaa9" stroke="#897b69" stroke-width="5"/><path d="M62 222V163Q70 146 80 163V222Z" fill="#806b59"/></g><circle cx="96" cy="57" r="20" fill="#eacb87"/>',
+  village: '<rect width="520" height="300" fill="url(#storySky)"/><path d="M0 174Q108 128 238 170T520 153V300H0Z" fill="#9daf90"/><path d="M0 223Q170 187 520 207V300H0Z" fill="url(#storyGrass)"/><g transform="translate(52 147)"><path d="M0 52V-7L48-49L96-7V52Z" fill="#dfc29b" stroke="#765b47" stroke-width="3"/><path d="M-6-7L48-58L102-7" fill="none" stroke="#98614f" stroke-width="8"/><rect x="37" y="15" width="22" height="37" fill="#765541"/></g><g transform="translate(349 162)"><path d="M0 45V-3L42-39L83-3V45Z" fill="#d8b995" stroke="#765b47" stroke-width="3"/><path d="M-5-3L42-47L89-3" fill="none" stroke="#84634d" stroke-width="8"/><rect x="31" y="13" width="20" height="32" fill="#765541"/></g>',
+  candywood: '<rect width="520" height="300" fill="#e7dce0"/><path d="M0 167Q126 119 231 162T520 150V300H0Z" fill="#b0b9a2"/><path d="M0 222Q134 183 520 211V300H0Z" fill="#879d82"/><g><path d="M57 206V108M457 206V91" stroke="#8b6a58" stroke-width="12"/><circle cx="57" cy="88" r="42" fill="#c5b5c2"/><circle cx="457" cy="72" r="48" fill="#a6b8ad"/><path d="M159 157V81" stroke="#9e735b" stroke-width="8"/><circle cx="159" cy="72" r="26" fill="#d9b7a3"/><path d="M152 71Q159 45 166 71Q180 80 159 88Q138 80 152 71Z" fill="#f4e3bf"/></g><circle cx="335" cy="57" r="17" fill="#efcf91"/>',
+  lake: '<rect width="520" height="300" fill="url(#storySky)"/><path d="M0 152Q112 106 207 151T520 137V211H0Z" fill="#a8b99a"/><path d="M0 188Q154 174 520 194V300H0Z" fill="url(#storyWater)"/><path d="M0 184Q112 168 224 185T520 180" fill="none" stroke="#d3e2df" stroke-width="8"/><path d="M0 225Q108 211 202 226M277 245Q374 231 520 247M63 275Q159 264 244 278" fill="none" stroke="#c9dfe0" stroke-width="3" opacity=".8"/><g fill="#748a6d"><circle cx="53" cy="161" r="29"/><circle cx="91" cy="158" r="38"/><circle cx="456" cy="157" r="36"/></g><circle cx="348" cy="57" r="19" fill="#eacb87"/>',
+  winter: '<rect width="520" height="300" fill="#d8e5e9"/><circle cx="377" cy="61" r="22" fill="#f0d9a8"/><path d="M0 162Q127 111 247 164T520 143V300H0Z" fill="#a9bbc1"/><path d="M0 219Q142 187 273 215T520 197V300H0Z" fill="#f4f1e8"/><path d="M0 266Q145 236 280 266T520 247V300H0Z" fill="#e1e7e5"/><g stroke="#796b5f" stroke-width="8" fill="none"><path d="M78 227V96M78 137L48 109M78 157L108 120M452 213V72M452 117L420 92M452 140L485 104"/></g><g fill="#d7e3e3"><circle cx="178" cy="69" r="4"/><circle cx="296" cy="94" r="4"/><circle cx="333" cy="132" r="4"/><circle cx="221" cy="151" r="4"/></g>'
+};
+
+const storyHumanLooks = {
+  red: { hair: '#49362d', outfit: 'url(#storyRedCloth)', headwear: 'hood', dress: true },
+  granny: { hair: '#aaa6a0', outfit: 'url(#storyBlueCloth)', headwear: 'bun', dress: true },
+  cinderella: { hair: '#74513b', outfit: 'url(#storyBlueCloth)', headwear: 'tiara', dress: true },
+  fairy: { hair: '#9a6745', outfit: 'url(#storyLilacCloth)', headwear: 'flower', dress: true },
+  prince: { hair: '#49362d', outfit: 'url(#storyGoldCloth)', headwear: 'crown', dress: false },
+  rapunzel: { hair: '#c99543', outfit: 'url(#storyGreenCloth)', headwear: 'long', dress: true },
+  traveler: { hair: '#594236', outfit: 'url(#storyBrownCloth)', headwear: 'none', dress: false },
+  joao: { hair: '#594236', outfit: 'url(#storyBlueCloth)', headwear: 'none', dress: false },
+  maria: { hair: '#76513d', outfit: 'url(#storyRedCloth)', headwear: 'ribbon', dress: true },
+  lady: { hair: '#9a8370', outfit: 'url(#storyLilacCloth)', headwear: 'none', dress: true }
+};
+
+const storyHumanArms = {
+  stand: '<path d="M-14-62Q-24-48-20-32M14-62Q24-48 20-32"/>',
+  walk: '<path d="M-14-62Q-25-49-19-35M14-62Q25-52 22-42"/>',
+  carry: '<path d="M-14-62Q-25-50-14-37M14-62Q27-52 30-39"/>',
+  wave: '<path d="M-14-62Q-25-48-20-32M14-62Q29-78 24-91"/>',
+  point: '<path d="M-14-62Q-25-49-19-35M14-62Q28-55 38-61"/>',
+  dance: '<path d="M-14-62Q-31-75-36-85M14-62Q31-75 36-85"/>',
+  read: '<path d="M-14-62Q-24-50-12-43M14-62Q24-50 12-43"/>'
+};
+
+function storyFigureScale(character) {
+  return (character.scale || 1) * 1.15;
+}
+
+function storyHuman(character) {
+  const look = storyHumanLooks[character.style];
+  if (!look) throw new Error(`Unknown story character style: ${character.style}`);
+  const dress = look.dress
+    ? '<path d="M-15-57Q0-64 15-57L29-16Q0-9-29-16Z" fill="' + look.outfit + '" stroke="#614c43" stroke-width="1.5"/>'
+    : `<path d="M-14-61Q0-67 14-61L20-31H-20Z" fill="${look.outfit}" stroke="#614c43" stroke-width="1.5"/>
+       <path d="M-14-31H14L11-8H2L0-24L-5-8H-14Z" fill="#554a43" stroke="#443c37" stroke-width="1.5"/>`;
+  const longHair = look.headwear === 'long'
+    ? `<path d="M-15-101Q-26-119 0-122Q24-118 17-97L25-48Q12-40 5-57L-9-47L-21-66Z" fill="${look.hair}" stroke="#594438" stroke-width="2"/>`
+    : '';
+  const headwear = {
+    hood: '<path d="M-21-91Q-28-120-3-126Q23-124 22-92L13-101Q0-108-13-99Z" fill="url(#storyRedCloth)" stroke="#743a39" stroke-width="2"/>',
+    bun: '<circle cx="0" cy="-116" r="10" fill="#aaa6a0" stroke="#6b625d" stroke-width="2"/>',
+    tiara: '<path d="M-12-111L-8-121L0-114L8-121L12-110Z" fill="url(#storyGoldCloth)" stroke="#84663d" stroke-width="1.5"/>',
+    flower: '<path d="M-5-113Q0-125 5-113Q17-117 10-108Q16-98 5-102Q0-91-5-102Q-17-98-10-108Q-16-117-5-113Z" fill="#d9a1a8" stroke="#8f6870" stroke-width="1.5"/>',
+    crown: '<path d="M-12-110L-10-120L-2-113L4-122L10-112L13-119L14-107Z" fill="url(#storyGoldCloth)" stroke="#80633e" stroke-width="1.5"/>',
+    ribbon: '<path d="M7-112Q20-120 19-108Q18-99 8-105L14-96L5-101Z" fill="#b34f55" stroke="#713f43" stroke-width="1.5"/>'
+  }[look.headwear] || '';
+  const arms = storyHumanArms[character.pose] || storyHumanArms.stand;
+  const legs = look.dress
+    ? '<path d="M-12-16L-10 0M12-16L10 0" stroke="url(#storySkin)" stroke-width="6"/><path d="M-16 0H-7M7 0H16" stroke="#493d37" stroke-width="5"/>'
+    : '<path d="M-12-9L-13 0M12-9L13 0" stroke="url(#storySkin)" stroke-width="6"/><path d="M-19 0H-8M8 0H19" stroke="#493d37" stroke-width="5"/>';
+  return pageCharacter(character.name, `
+    <g transform="translate(${character.x} ${character.y}) scale(${storyFigureScale(character)})">
+      <ellipse cx="0" cy="0" rx="22" ry="4" fill="#3c4239" opacity=".22"/>
+      ${longHair}
+      ${legs}
+      <path d="M-5-70L-5-61M5-70L5-61" stroke="url(#storySkin)" stroke-width="8"/>
+      ${arms}
+      <path d="M-14-62Q0-69 14-62" stroke="url(#storySkin)" stroke-width="8" fill="none"/>
+      ${dress}
+      <path d="M-8-56L0-48L8-56" fill="none" stroke="#f3e8d6" stroke-width="2"/>
+      <ellipse cx="0" cy="-92" rx="17" ry="21" fill="url(#storySkin)" stroke="#8b6552" stroke-width="1.5"/>
+      <path d="M-16-95Q-18-117 0-119Q19-117 17-94L11-103Q0-108-7-101Z" fill="${look.hair}" stroke="#594438" stroke-width="2"/>
+      ${headwear}
+      <path d="M-10-95Q-7-97-4-95M4-95Q7-97 10-95" fill="none" stroke="#594438" stroke-width="1.4"/>
+      <ellipse cx="-6" cy="-91" rx="2.3" ry="3" fill="#fffdf8"/><ellipse cx="6" cy="-91" rx="2.3" ry="3" fill="#fffdf8"/>
+      <circle cx="-5.5" cy="-91" r="1.15" fill="#342e2b"/><circle cx="6.5" cy="-91" r="1.15" fill="#342e2b"/>
+      <path d="M0-88L-1-83L2-82" fill="none" stroke="#ad795f" stroke-width="1.2"/>
+      <path d="M-5-77Q0-74 5-77" fill="none" stroke="#914f4b" stroke-width="1.6"/>
+      ${look.headwear === 'hood' ? '<path d="M-18-91Q0-103 18-91" fill="none" stroke="#7c3033" stroke-width="3"/>' : ''}
+      ${look.headwear === 'long' ? '<path d="M-15-70Q-18-53-10-42" fill="none" stroke="#edcf87" stroke-width="2"/>' : ''}
+    </g>
+  `);
+}
+
+function storyPig(character) {
+  return pageCharacter(character.name, `
+    <g transform="translate(${character.x} ${character.y}) scale(${storyFigureScale(character)})">
+      <ellipse cx="0" cy="0" rx="28" ry="5" fill="#3c4239" opacity=".2"/>
+      <path d="M-18-28L-20-4M-5-27L-4-3M12-27L13-3M24-25L25-3" stroke="#b87770" stroke-width="7"/>
+      <ellipse cx="0" cy="-31" rx="34" ry="22" fill="url(#storyPigSkin)" stroke="#805751" stroke-width="2"/>
+      <path d="M-15-45Q-22-68-10-70Q-2-67-2-51M12-49Q15-72 26-65Q31-58 21-45" fill="#e7aaa0" stroke="#805751" stroke-width="2"/>
+      <ellipse cx="3" cy="-53" rx="25" ry="23" fill="url(#storyPigSkin)" stroke="#805751" stroke-width="2"/>
+      <ellipse cx="4" cy="-46" rx="14" ry="9" fill="#d99288" stroke="#805751" stroke-width="1.5"/>
+      <ellipse cx="0" cy="-46" rx="2" ry="3" fill="#704640"/><ellipse cx="8" cy="-46" rx="2" ry="3" fill="#704640"/>
+      <ellipse cx="-4" cy="-57" rx="2.4" ry="3" fill="#fffdf8"/><ellipse cx="11" cy="-57" rx="2.4" ry="3" fill="#fffdf8"/>
+      <circle cx="-3.5" cy="-57" r="1.2" fill="#302b28"/><circle cx="11.5" cy="-57" r="1.2" fill="#302b28"/>
+      <path d="M0-37Q5-34 10-38" fill="none" stroke="#805751" stroke-width="1.5"/>
+      <path d="M-31-34Q-44-44-37-52Q-30-56-31-47Q-30-41-24-45" fill="none" stroke="#b87770" stroke-width="3"/>
+      <path d="M-18-21Q0-13 18-21" fill="none" stroke="#f0d7c8" stroke-width="2"/>
+    </g>
+  `);
+}
+
+function storyWolf(character) {
+  return pageCharacter(character.name, `
+    <g transform="translate(${character.x} ${character.y}) scale(${storyFigureScale(character)})">
+      <ellipse cx="0" cy="0" rx="38" ry="5" fill="#3c4239" opacity=".2"/>
+      <path d="M-28-31L-33-4M-7-29L-9-3M18-28L22-3M34-31L38-4" stroke="#777b7e" stroke-width="8"/>
+      <ellipse cx="2" cy="-36" rx="42" ry="23" fill="url(#storyWolfFur)" stroke="#55595d" stroke-width="2"/>
+      <path d="M-35-42Q-49-53-45-64Q-40-72-34-58Q-25-52-18-45" fill="url(#storyWolfFur)" stroke="#55595d" stroke-width="2"/>
+      <path d="M13-51Q13-78 27-80L34-56M38-56Q48-78 57-68L52-48" fill="#898d90" stroke="#55595d" stroke-width="2"/>
+      <ellipse cx="34" cy="-48" rx="25" ry="24" fill="url(#storyWolfFur)" stroke="#55595d" stroke-width="2"/>
+      <path d="M42-40Q62-43 64-32Q59-23 40-30Z" fill="#d6c6b6" stroke="#655d58" stroke-width="1.5"/>
+      <ellipse cx="61" cy="-34" rx="5" ry="3.5" fill="#3d3432"/>
+      <ellipse cx="27" cy="-51" rx="3.5" ry="4" fill="#f3eee5"/><circle cx="28" cy="-51" r="1.8" fill="#28292b"/>
+      <path d="M22-59Q27-62 32-59" fill="none" stroke="#46484b" stroke-width="1.6"/>
+      <path d="M47-29Q53-25 58-29" fill="none" stroke="#5b4b46" stroke-width="1.6"/>
+      <path d="M-10-51Q0-60 12-53" fill="none" stroke="#d0d0ca" stroke-width="3" opacity=".7"/>
+    </g>
+  `);
+}
+
+function storyDuck(character) {
+  return pageCharacter(character.name, `
+    <g transform="translate(${character.x} ${character.y}) scale(${storyFigureScale(character)})">
+      <ellipse cx="0" cy="0" rx="32" ry="5" fill="#3c4239" opacity=".18"/>
+      <path d="M-18-15L-20-2M7-15L10-2" stroke="#c88845" stroke-width="3"/>
+      <path d="M-24-31Q-17-56 12-47Q34-39 28-20Q15-8-11-17Z" fill="url(#storyDuckFeather)" stroke="#8b704b" stroke-width="2"/>
+      <path d="M-14-30Q-3-47 15-30Q4-20-12-22Z" fill="#d4ae63" stroke="#9d814f" stroke-width="1.5"/>
+      <circle cx="14" cy="-51" r="17" fill="url(#storyDuckFeather)" stroke="#8b704b" stroke-width="2"/>
+      <path d="M27-50L43-46L28-40Z" fill="#d78a42" stroke="#8b623e" stroke-width="1.5"/>
+      <ellipse cx="18" cy="-54" rx="3" ry="3.5" fill="#fffdf8"/><circle cx="19" cy="-54" r="1.5" fill="#292b29"/>
+      <path d="M-26-28Q-35-34-37-29" fill="none" stroke="#e6c876" stroke-width="4"/>
+    </g>
+  `);
+}
+
+function storySwan(character) {
+  return pageCharacter(character.name, `
+    <g transform="translate(${character.x} ${character.y}) scale(${storyFigureScale(character)})">
+      <ellipse cx="0" cy="0" rx="38" ry="5" fill="#3c4239" opacity=".18"/>
+      <ellipse cx="0" cy="-23" rx="38" ry="19" fill="url(#storySwanFeather)" stroke="#8a8b86" stroke-width="2"/>
+      <path d="M-18-20Q-11-45 5-42Q20-40 14-30Q10-24 2-23" fill="none" stroke="url(#storySwanFeather)" stroke-width="13" stroke-linecap="round"/>
+      <path d="M3-40Q8-62 24-63Q36-63 35-51Q33-42 23-39" fill="none" stroke="url(#storySwanFeather)" stroke-width="10" stroke-linecap="round"/>
+      <path d="M31-53L47-50L33-45Z" fill="#d99a4e" stroke="#866344" stroke-width="1.2"/>
+      <ellipse cx="28" cy="-57" rx="2.5" ry="3" fill="#fffdf8"/><circle cx="29" cy="-57" r="1.2" fill="#292b29"/>
+      <path d="M-23-23Q-5-39 20-22Q0-10-23-23Z" fill="#eef0ef" stroke="#c5c6c2" stroke-width="1.5"/>
+    </g>
+  `);
+}
+
+function storyHare(character) {
+  return pageCharacter(character.name, `
+    <g transform="translate(${character.x} ${character.y}) scale(${storyFigureScale(character)})">
+      <ellipse cx="0" cy="0" rx="32" ry="5" fill="#3c4239" opacity=".18"/>
+      <path d="M-21-24L-25-3M1-24L0-3M20-22L25-3" stroke="#997a63" stroke-width="7"/>
+      <ellipse cx="-2" cy="-28" rx="33" ry="21" fill="#b49379" stroke="#69564a" stroke-width="2"/>
+      <path d="M-12-45Q-29-75-20-83Q-10-86-3-48M0-48Q-3-82 7-88Q18-82 11-43" fill="#b49379" stroke="#69564a" stroke-width="2"/>
+      <ellipse cx="14" cy="-50" rx="22" ry="21" fill="#c6a58c" stroke="#69564a" stroke-width="2"/>
+      <ellipse cx="33" cy="-43" rx="8" ry="5" fill="#d6b49b" stroke="#69564a" stroke-width="1.5"/>
+      <ellipse cx="17" cy="-54" rx="3" ry="3.5" fill="#fffdf8"/><circle cx="18" cy="-54" r="1.5" fill="#2f2a28"/>
+      <ellipse cx="38" cy="-44" rx="2.5" ry="2" fill="#a96c6c"/>
+      <path d="M-29-31Q-42-40-34-48" fill="none" stroke="#b49379" stroke-width="7"/>
+    </g>
+  `);
+}
+
+function storyTurtle(character) {
+  return pageCharacter(character.name, `
+    <g transform="translate(${character.x} ${character.y}) scale(${storyFigureScale(character)})">
+      <ellipse cx="0" cy="0" rx="36" ry="5" fill="#3c4239" opacity=".18"/>
+      <path d="M-27-17L-31-3M-10-16L-11-2M14-16L15-2M29-16L31-2" stroke="#77936d" stroke-width="8"/>
+      <ellipse cx="0" cy="-25" rx="37" ry="22" fill="url(#storyShell)" stroke="#4e6148" stroke-width="2"/>
+      <path d="M-26-27Q-20-54 2-53Q25-52 28-27Z" fill="url(#storyShell)" stroke="#4e6148" stroke-width="2"/>
+      <path d="M-17-37L-4-48L10-37L22-46M-4-48L-2-29M10-37L15-27" fill="none" stroke="#d1d1a2" stroke-width="1.6"/>
+      <circle cx="39" cy="-26" r="17" fill="#91ab7e" stroke="#4e6148" stroke-width="2"/>
+      <ellipse cx="45" cy="-29" rx="2.6" ry="3" fill="#fffdf8"/><circle cx="46" cy="-29" r="1.3" fill="#292b29"/>
+      <path d="M42-19Q47-16 51-19" fill="none" stroke="#5d6e52" stroke-width="1.4"/>
+    </g>
+  `);
+}
+
+function storyBird(character) {
+  return pageCharacter(character.name, `
+    <g transform="translate(${character.x} ${character.y}) scale(${storyFigureScale(character)})">
+      <ellipse cx="0" cy="0" rx="20" ry="3" fill="#3c4239" opacity=".18"/>
+      <ellipse cx="0" cy="-18" rx="22" ry="14" fill="#b78a5b" stroke="#72583f" stroke-width="1.5"/>
+      <path d="M-7-20Q4-38 17-19Q7-10-7-14Z" fill="#d4ad75" stroke="#72583f" stroke-width="1.2"/>
+      <circle cx="15" cy="-31" r="11" fill="#b78a5b" stroke="#72583f" stroke-width="1.5"/>
+      <path d="M24-31L36-28L25-24Z" fill="#d7964e"/>
+      <circle cx="18" cy="-33" r="2" fill="#302b28"/>
+      <path d="M-8-6L-11 0M6-6L8 0" stroke="#72583f" stroke-width="2"/>
+    </g>
+  `);
+}
+
+function renderStoryCharacter(character) {
+  const renderers = {
+    human: storyHuman,
+    pig: storyPig,
+    wolf: storyWolf,
+    duck: storyDuck,
+    swan: storySwan,
+    hare: storyHare,
+    turtle: storyTurtle,
+    bird: storyBird
+  };
+  const renderer = renderers[character.type];
+  if (!renderer) throw new Error(`Unknown story illustration character: ${character.type}`);
+  return renderer(character);
+}
+
+const storyPageProps = {
+  flowers: '<g fill="#f3e7d0" stroke="#71815b" stroke-width="2"><path d="M75 260V230M96 266V238M462 263V230" fill="none"/><circle cx="75" cy="226" r="7" fill="#d77d79"/><circle cx="96" cy="234" r="7" fill="#e2bb67"/><circle cx="462" cy="226" r="7" fill="#b58caf"/></g>',
+  basket: '<g transform="translate(287 248)" stroke="#76583e" stroke-width="2"><path d="M-20-10H20L16 17H-16Z" fill="#bc8b50"/><path d="M-11-10Q-8-29 0-29Q9-29 12-10" fill="none"/><path d="M-15-2H17M-14 6H16" stroke="#e5c27e"/></g>',
+  footprints: '<g fill="#705b4a" opacity=".55"><ellipse cx="275" cy="257" rx="4" ry="7" transform="rotate(-25 275 257)"/><ellipse cx="298" cy="269" rx="4" ry="7" transform="rotate(20 298 269)"/><ellipse cx="319" cy="260" rx="4" ry="7"/></g>',
+  cottage: '<g transform="translate(426 164)"><path d="M-4 44V-7L42-48L88-7V44Z" fill="#e5c9a8" stroke="#705544" stroke-width="3"/><path d="M-10-6L42-57L94-6" fill="none" stroke="#9b5b4e" stroke-width="8"/><rect x="31" y="12" width="22" height="32" rx="2" fill="#725343"/><rect x="4" y="2" width="16" height="17" fill="#bfd7de" stroke="#705544" stroke-width="2"/></g>',
+  door: '<g transform="translate(436 215)"><path d="M0 42V-22Q22-47 44-22V42" fill="#765541" stroke="#4e3b31" stroke-width="3"/><circle cx="35" cy="10" r="2.5" fill="#e1c384"/></g>',
+  picnic: '<g transform="translate(330 258)"><path d="M-57-22H58V-14H-57Z" fill="#a8794e"/><path d="M-45-14L-51 26M46-14L52 26" stroke="#75543c" stroke-width="5"/><path d="M-48-24Q-36-42-24-24M-3-24Q10-44 23-24" fill="#d57b54" stroke="#7c5544" stroke-width="2"/></g>',
+  strawHouse: '<g transform="translate(420 185)"><path d="M-2 48V-7L42-45L87-7V48Z" fill="#d8bf82" stroke="#765c43" stroke-width="3"/><path d="M-8-6L42-54L94-6" fill="none" stroke="#b79a5e" stroke-width="10" stroke-linecap="round"/><path d="M12 2L22 12M35-8L48 7M59 3L69 14" stroke="#f0dda8" stroke-width="3"/></g>',
+  woodHouse: '<g transform="translate(420 185)"><path d="M-2 48V-7L42-45L87-7V48Z" fill="#b8855f" stroke="#684e3b" stroke-width="3"/><path d="M-8-6L42-54L94-6" fill="none" stroke="#83593e" stroke-width="9"/><path d="M3 9H80M5 26H80M20-25V45M51-25V45" stroke="#d4a47b" stroke-width="3"/></g>',
+  brickHouse: '<g transform="translate(420 185)"><path d="M-2 48V-7L42-45L87-7V48Z" fill="#c5806f" stroke="#704b43" stroke-width="3"/><path d="M-8-6L42-54L94-6" fill="#9d5149" stroke="#704b43" stroke-width="4"/><path d="M2 5H83M2 22H83M21-16V5M54-16V5M40 22V47" stroke="#e8c4a4" stroke-width="2.5"/></g>',
+  tools: '<g transform="translate(426 257)" stroke="#73563f" stroke-width="4" stroke-linecap="round"><path d="M-20-24L10 12M-27-28L-17-36L-10-29L-18-21M18-30L18 15M10-30H26"/></g>',
+  fairyLight: '<g fill="#f4d781" stroke="#c18c48" stroke-width="1.2"><path d="M432 83L437 96L450 101L437 106L432 119L427 106L414 101L427 96Z"/><circle cx="395" cy="112" r="4"/><circle cx="460" cy="137" r="3"/></g>',
+  slipper: '<g transform="translate(305 255) rotate(-12)"><path d="M-28 0Q-12-2-4-18Q5-26 13-9Q22 1 36 2Q42 8 34 13H-24Q-34 11-28 0Z" fill="#b8d5e4" stroke="#637d8b" stroke-width="2.5"/><path d="M-12 1Q4 5 22 2" fill="none" stroke="#eff9fb" stroke-width="3"/></g>',
+  towerWindow: '<g transform="translate(405 140)"><path d="M-32 40V-28Q0-68 32-28V40Z" fill="#8da8b4" stroke="#594b52" stroke-width="3"/><path d="M0-54V38M-28 0H28" stroke="#e8d8c4" stroke-width="4"/></g>',
+  braid: '<path d="M275 105Q292 127 278 151Q302 174 282 198Q306 222 293 249" fill="none" stroke="#c58b3a" stroke-width="12" stroke-linecap="round"/><path d="M275 111L288 122M279 156L293 168M284 202L298 215" stroke="#efd59b" stroke-width="3"/>',
+  book: '<g transform="translate(410 236)"><path d="M-34-22Q-10-31 0-18Q10-31 34-22V20Q10 10 0 23Q-10 10-34 20Z" fill="#eee2c9" stroke="#705d4b" stroke-width="2"/><path d="M0-18V23M-26-12L-7-8M7-8L27-12" stroke="#aa8b65" stroke-width="1.5"/></g>',
+  village: '<g transform="translate(420 194)"><path d="M-74 44V5L-43-23L-12 5V44Z" fill="#d5b58c" stroke="#705544" stroke-width="2.5"/><path d="M-79 5L-43-29L-7 5" fill="none" stroke="#8b554a" stroke-width="6"/><path d="M18 44V-1L48-28L78-1V44Z" fill="#c9d1c0" stroke="#705544" stroke-width="2.5"/><path d="M12-1L48-34L84-1" fill="none" stroke="#6e7667" stroke-width="6"/></g>',
+  candyHouse: '<g transform="translate(423 178)"><path d="M-45 45V-10L0-48L46-10V45Z" fill="#efd5b8" stroke="#785c4d" stroke-width="3"/><path d="M-52-8L0-59L53-8" fill="#bd7772" stroke="#785c4d" stroke-width="3"/><circle cx="-28" cy="-9" r="8" fill="#e8b56e"/><circle cx="-2" cy="-32" r="8" fill="#e8b56e"/><circle cx="26" cy="-9" r="8" fill="#e8b56e"/><path d="M-7 45V12Q0 0 8 12V45" fill="#8e7059"/></g>',
+  map: '<g transform="translate(410 232) rotate(-8)"><path d="M-47-24L-15-33L14-23L47-32V25L15 34L-15 24L-47 34Z" fill="#e9d8ad" stroke="#856d4c" stroke-width="2"/><path d="M-15-33V24M14-23V34M-35 8L-19-4L-4 3L9-13L26-5" fill="none" stroke="#7a9368" stroke-width="2.5"/><circle cx="27" cy="-5" r="4" fill="#c87561"/></g>',
+  picnicBasket: '<g transform="translate(405 257)" stroke="#76583e" stroke-width="2"><path d="M-23-10H23L18 18H-18Z" fill="#bc8b50"/><path d="M-12-10Q-9-31 0-31Q10-31 13-10" fill="none"/><path d="M-19 0H20M-18 8H19" stroke="#e5c27e"/></g>',
+  nest: '<g transform="translate(152 263)"><path d="M-45 0Q-29-24-12-7Q5-26 19-5Q33-22 46 0Q28 22 0 20Q-29 18-45 0Z" fill="#a7764e" stroke="#6b503d" stroke-width="3"/><ellipse cx="0" cy="-9" rx="27" ry="15" fill="#ead7b4" stroke="#96724f" stroke-width="2"/></g>',
+  snow: '<g fill="#fffdf7" stroke="#b9d1dc" stroke-width="1"><path d="M82 84V102M74 93H90M76 87L88 99M88 87L76 99"/><path d="M458 114V132M450 123H466M452 117L464 129M464 117L452 129"/><circle cx="355" cy="82" r="3"/></g>',
+  waterRipples: '<g fill="none" stroke="#f1fbff" stroke-width="2" opacity=".8"><path d="M58 254Q81 245 104 254T150 254"/><path d="M363 269Q386 260 409 269T455 269"/><path d="M237 243Q254 237 271 243"/></g>',
+  startLine: '<g transform="translate(100 242)"><path d="M0 0V-102" stroke="#665142" stroke-width="4"/><path d="M3-100H72V-65H3Z" fill="#fffdf7" stroke="#665142" stroke-width="2"/><path d="M3-100H38V-82H3ZM38-82H72V-65H38Z" fill="#45413d"/></g>',
+  sleepingTree: '<g transform="translate(398 154)"><path d="M-4 101V-4" stroke="#765b43" stroke-width="17"/><path d="M-48 14Q-58-5-36-13Q-30-40 0-26Q20-50 40-27Q64-21 52 4Q64 25 36 31H-31Q-54 29-48 14Z" fill="#78926b" stroke="#52684d" stroke-width="3"/><path d="M-16-38Q-8-45 0-38M13-37Q20-44 27-36" fill="none" stroke="#f1e7d0" stroke-width="2"/></g>',
+  finishFlag: '<g transform="translate(458 176)"><path d="M0 98V-80" stroke="#705542" stroke-width="5"/><path d="M4-78H63L47-53H4Z" fill="#b95851" stroke="#704c40" stroke-width="2"/><path d="M4-78H33L19-53H4Z" fill="#f8e9d2"/></g>',
+  trophy: '<g transform="translate(420 234)" fill="#d4ae64" stroke="#80623e" stroke-width="2.5"><path d="M-20-31H20V-12Q20 9 0 12Q-20 9-20-12Z"/><path d="M-20-24H-34Q-34-4-18-3M20-24H34Q34-4 18-3M0 12V29M-14 30H14" fill="none"/></g>'
+};
+
+const storyIllustrationPages = {
+  chapeuzinho: [
+    { label: 'Chapeuzinho caminha pela floresta com a cesta', setting: 'forest', props: ['basket', 'flowers'], characters: [{ type: 'human', name: 'Chapeuzinho', style: 'red', pose: 'walk', x: 208, y: 282, scale: .92 }] },
+    { label: 'Chapeuzinho encontra o lobo na trilha', setting: 'forest', props: ['footprints'], characters: [{ type: 'human', name: 'Chapeuzinho', style: 'red', pose: 'carry', x: 183, y: 282, scale: .9 }, { type: 'wolf', name: 'o lobo', x: 385, y: 282, scale: .83 }] },
+    { label: 'O lobo chega primeiro à casa da vovó', setting: 'cottage', props: ['basket'], characters: [{ type: 'wolf', name: 'o lobo', x: 341, y: 282, scale: .88 }, { type: 'human', name: 'Chapeuzinho', style: 'red', pose: 'walk', x: 180, y: 282, scale: .86 }] },
+    { label: 'A vovó conversa com o lobo à porta', setting: 'cottage', props: ['door'], characters: [{ type: 'human', name: 'a vovó', style: 'granny', pose: 'wave', x: 365, y: 282, scale: .9 }, { type: 'wolf', name: 'o lobo', x: 255, y: 282, scale: .78 }] },
+    { label: 'Todos compartilham um lanche no jardim', setting: 'garden', props: ['picnic', 'picnicBasket'], characters: [{ type: 'human', name: 'Chapeuzinho', style: 'red', pose: 'carry', x: 160, y: 282, scale: .8 }, { type: 'human', name: 'a vovó', style: 'granny', pose: 'stand', x: 300, y: 282, scale: .8 }, { type: 'wolf', name: 'o lobo', x: 436, y: 282, scale: .7 }] }
+  ],
+  porquinhos: [
+    { label: 'Os três porquinhos planejam suas casas', setting: 'meadow', props: ['tools'], characters: [{ type: 'pig', name: 'primeiro porquinho', x: 125, y: 281, scale: .75 }, { type: 'pig', name: 'segundo porquinho', x: 260, y: 281, scale: .75 }, { type: 'pig', name: 'terceiro porquinho', x: 395, y: 281, scale: .75 }] },
+    { label: 'O primeiro porquinho constrói uma casa de palha', setting: 'meadow', props: ['strawHouse'], characters: [{ type: 'pig', name: 'primeiro porquinho', x: 235, y: 281, scale: .85 }] },
+    { label: 'O segundo porquinho trabalha na casa de madeira', setting: 'meadow', props: ['woodHouse', 'tools'], characters: [{ type: 'pig', name: 'segundo porquinho', x: 231, y: 281, scale: .85 }] },
+    { label: 'O lobo sopra enquanto os porquinhos correm', setting: 'meadow', props: ['brickHouse'], characters: [{ type: 'pig', name: 'primeiro porquinho', x: 105, y: 281, scale: .67 }, { type: 'pig', name: 'segundo porquinho', x: 198, y: 281, scale: .67 }, { type: 'pig', name: 'terceiro porquinho', x: 286, y: 281, scale: .67 }, { type: 'wolf', name: 'o lobo', x: 448, y: 281, scale: .75 }] },
+    { label: 'Os amigos constroem juntos uma nova cabana', setting: 'meadow', props: ['brickHouse', 'tools'], characters: [{ type: 'pig', name: 'primeiro porquinho', x: 125, y: 281, scale: .67 }, { type: 'pig', name: 'segundo porquinho', x: 240, y: 281, scale: .67 }, { type: 'pig', name: 'terceiro porquinho', x: 354, y: 281, scale: .67 }, { type: 'wolf', name: 'o lobo', x: 464, y: 281, scale: .68 }] }
+  ],
+  cinderela: [
+    { label: 'Cinderela cuida das flores do jardim', setting: 'garden', props: ['flowers'], characters: [{ type: 'human', name: 'Cinderela', style: 'cinderella', pose: 'read', x: 245, y: 282, scale: .95 }] },
+    { label: 'A fada madrinha chega com sua varinha', setting: 'bedroom', props: ['fairyLight'], characters: [{ type: 'human', name: 'Cinderela', style: 'cinderella', pose: 'wave', x: 197, y: 282, scale: .88 }, { type: 'human', name: 'a fada madrinha', style: 'fairy', pose: 'wave', x: 376, y: 282, scale: .86 }] },
+    { label: 'Cinderela dança no baile do castelo', setting: 'ballroom', props: ['fairyLight'], characters: [{ type: 'human', name: 'Cinderela', style: 'cinderella', pose: 'dance', x: 225, y: 282, scale: .92 }, { type: 'human', name: 'o príncipe', style: 'prince', pose: 'dance', x: 380, y: 282, scale: .92 }] },
+    { label: 'O sapatinho de Cinderela fica na escadaria', setting: 'ballroom', props: ['slipper'], characters: [{ type: 'human', name: 'Cinderela', style: 'cinderella', pose: 'walk', x: 211, y: 282, scale: .9 }, { type: 'human', name: 'o príncipe', style: 'prince', pose: 'point', x: 402, y: 282, scale: .86 }] },
+    { label: 'Cinderela e o príncipe celebram com os amigos', setting: 'ballroom', props: ['fairyLight', 'flowers'], characters: [{ type: 'human', name: 'Cinderela', style: 'cinderella', pose: 'dance', x: 226, y: 282, scale: .9 }, { type: 'human', name: 'o príncipe', style: 'prince', pose: 'dance', x: 378, y: 282, scale: .9 }] }
+  ],
+  rapunzel: [
+    { label: 'Rapunzel canta na torre entre as árvores', setting: 'tower', props: ['towerWindow'], characters: [{ type: 'human', name: 'Rapunzel', style: 'rapunzel', pose: 'wave', x: 256, y: 282, scale: .9 }] },
+    { label: 'Um passarinho visita Rapunzel na janela', setting: 'tower', props: ['towerWindow'], characters: [{ type: 'human', name: 'Rapunzel', style: 'rapunzel', pose: 'wave', x: 250, y: 282, scale: .85 }, { type: 'bird', name: 'um passarinho', x: 411, y: 235, scale: 1 }] },
+    { label: 'Um viajante escuta a canção da torre', setting: 'forest', props: ['towerWindow'], characters: [{ type: 'human', name: 'Rapunzel', style: 'rapunzel', pose: 'wave', x: 286, y: 282, scale: .82 }, { type: 'human', name: 'um viajante', style: 'traveler', pose: 'point', x: 125, y: 282, scale: .87 }] },
+    { label: 'A longa trança de Rapunzel desce da torre', setting: 'tower', props: ['braid'], characters: [{ type: 'human', name: 'Rapunzel', style: 'rapunzel', pose: 'carry', x: 244, y: 282, scale: .88 }, { type: 'bird', name: 'um passarinho', x: 419, y: 241, scale: .9 }] },
+    { label: 'Rapunzel visita a vila e escolhe novos caminhos', setting: 'village', props: ['flowers'], characters: [{ type: 'human', name: 'Rapunzel', style: 'rapunzel', pose: 'walk', x: 226, y: 282, scale: .88 }, { type: 'human', name: 'um viajante', style: 'traveler', pose: 'wave', x: 380, y: 282, scale: .84 }] }
+  ],
+  joaoMaria: [
+    { label: 'João e Maria caminham juntos pela floresta', setting: 'forest', props: ['footprints'], characters: [{ type: 'human', name: 'João', style: 'joao', pose: 'walk', x: 205, y: 282, scale: .84 }, { type: 'human', name: 'Maria', style: 'maria', pose: 'walk', x: 330, y: 282, scale: .84 }] },
+    { label: 'As crianças encontram a casa de doces', setting: 'candywood', props: ['candyHouse'], characters: [{ type: 'human', name: 'João', style: 'joao', pose: 'point', x: 175, y: 282, scale: .82 }, { type: 'human', name: 'Maria', style: 'maria', pose: 'point', x: 292, y: 282, scale: .82 }] },
+    { label: 'Uma senhora simpática recebe as crianças', setting: 'bedroom', props: ['candyHouse'], characters: [{ type: 'human', name: 'João', style: 'joao', pose: 'stand', x: 135, y: 282, scale: .76 }, { type: 'human', name: 'Maria', style: 'maria', pose: 'stand', x: 245, y: 282, scale: .76 }, { type: 'human', name: 'a senhora', style: 'lady', pose: 'wave', x: 390, y: 282, scale: .84 }] },
+    { label: 'João e Maria procuram um mapa entre os livros', setting: 'bedroom', props: ['book', 'map'], characters: [{ type: 'human', name: 'João', style: 'joao', pose: 'read', x: 193, y: 282, scale: .82 }, { type: 'human', name: 'Maria', style: 'maria', pose: 'read', x: 347, y: 282, scale: .82 }] },
+    { label: 'As crianças voltam para casa e fazem um piquenique', setting: 'garden', props: ['picnic', 'picnicBasket'], characters: [{ type: 'human', name: 'João', style: 'joao', pose: 'wave', x: 150, y: 282, scale: .76 }, { type: 'human', name: 'Maria', style: 'maria', pose: 'wave', x: 280, y: 282, scale: .76 }, { type: 'human', name: 'a senhora', style: 'lady', pose: 'stand', x: 420, y: 282, scale: .76 }] }
+  ],
+  patinho: [
+    { label: 'Um patinho nasce perto do ninho', setting: 'lake', props: ['nest'], characters: [{ type: 'duck', name: 'o patinho', x: 194, y: 277, scale: 1.05 }] },
+    { label: 'O patinho nada sozinho pelo lago', setting: 'lake', props: ['waterRipples'], characters: [{ type: 'duck', name: 'o patinho', x: 272, y: 277, scale: 1.15 }] },
+    { label: 'O patinho atravessa o inverno com coragem', setting: 'winter', props: ['snow'], characters: [{ type: 'duck', name: 'o patinho', x: 278, y: 277, scale: 1.08 }] },
+    { label: 'O patinho encontra cisnes na primavera', setting: 'lake', props: ['waterRipples', 'flowers'], characters: [{ type: 'duck', name: 'o patinho', x: 180, y: 277, scale: 1 }, { type: 'swan', name: 'um cisne', x: 385, y: 277, scale: .86 }] },
+    { label: 'O patinho cresceu e encontrou sua família de cisnes', setting: 'lake', props: ['waterRipples'], characters: [{ type: 'swan', name: 'o jovem cisne', x: 180, y: 277, scale: .92 }, { type: 'swan', name: 'sua família de cisnes', x: 360, y: 277, scale: .78 }] }
+  ],
+  lebreTartaruga: [
+    { label: 'A lebre se gaba diante da tartaruga', setting: 'meadow', props: ['flowers'], characters: [{ type: 'hare', name: 'a lebre', x: 190, y: 279, scale: 1 }, { type: 'turtle', name: 'a tartaruga', x: 377, y: 279, scale: .9 }] },
+    { label: 'A lebre e a tartaruga se preparam para a corrida', setting: 'meadow', props: ['startLine'], characters: [{ type: 'hare', name: 'a lebre', x: 174, y: 279, scale: .95 }, { type: 'turtle', name: 'a tartaruga', x: 323, y: 279, scale: .9 }] },
+    { label: 'A lebre descansa enquanto a tartaruga continua', setting: 'meadow', props: ['sleepingTree'], characters: [{ type: 'hare', name: 'a lebre descansando', x: 387, y: 276, scale: .88 }, { type: 'turtle', name: 'a tartaruga', x: 195, y: 279, scale: .88 }] },
+    { label: 'A tartaruga se aproxima da linha de chegada', setting: 'meadow', props: ['finishFlag'], characters: [{ type: 'turtle', name: 'a tartaruga', x: 368, y: 279, scale: .92 }, { type: 'hare', name: 'a lebre', x: 164, y: 279, scale: .82 }] },
+    { label: 'A tartaruga vence e recebe os parabéns da lebre', setting: 'garden', props: ['finishFlag', 'trophy'], characters: [{ type: 'turtle', name: 'a tartaruga', x: 275, y: 279, scale: .95 }, { type: 'hare', name: 'a lebre', x: 390, y: 279, scale: .88 }] }
+  ]
+};
+
+const storyLocalImagePages = {
+  chapeuzinho: [
+    'chapeuzinho vermelho.jfif',
+    'chapeuzinho vermelho.jfif',
+    'lobo.jfif',
+    'vovozinha.jfif',
+    'vovozinha.jfif'
+  ],
+  porquinhos: [
+    'os 3 porquinhos.jfif',
+    'os 3 porquinhos.jfif',
+    'os 3 porquinhos.jfif',
+    'os 3 porquinhos.jfif',
+    'os 3 porquinhos.jfif'
+  ],
+  cinderela: [
+    'cinderela.jfif',
+    'fada madrinha.jfif',
+    'cinderela.jfif',
+    'cinderela.jfif',
+    'cinderela.jfif'
+  ],
+  rapunzel: [
+    'torre.jfif',
+    'rapunzel.jfif',
+    'rapunzel.jfif',
+    'torre.jfif',
+    'rapunzel.jfif'
+  ],
+  joaoMaria: [
+    'joa e maria.jfif',
+    'joa e maria.jfif',
+    'bruxa.jfif',
+    'joa e maria.jfif',
+    'joa e maria.jfif'
+  ],
+  patinho: [
+    'patinho feio.jfif',
+    'patinho feio.jfif',
+    'patinho feio.jfif',
+    'cisne.jfif',
+    'cisne.jfif'
+  ],
+  lebreTartaruga: [
+    'a tartaruga e a lebre.jfif',
+    'a tartaruga e a lebre.jfif',
+    'a tartaruga e a lebre.jfif',
+    'a tartaruga e a lebre.jfif',
+    'a tartaruga e a lebre.jfif'
+  ]
+};
+
+function renderStoryIllustration(storyId, pageIndex) {
+  const scenes = storyIllustrationPages[storyId];
+  const scene = scenes && scenes[pageIndex];
+  if (!scene) throw new Error(`Missing illustration for story ${storyId}, page ${pageIndex + 1}`);
+  const imageFile = storyLocalImagePages[storyId] && storyLocalImagePages[storyId][pageIndex];
+  if (!imageFile) throw new Error(`Missing local image for story ${storyId}, page ${pageIndex + 1}`);
+  const characterNames = scene.characters.map(character => character.name).join(' e ');
+  return `
+    <button
+      type="button"
+      class="storybook-character storybook-image-control"
+      aria-label="Toque para movimentar ${escapeStoryText(characterNames)}"
+      onclick="animateStoryCharacter(this)"
+      onkeydown="handleStoryCharacterKey(event, this)"
+    >
+      <img
+        class="storybook-illustration"
+        src="imagens%20maya/${encodeURIComponent(imageFile)}"
+        alt="${escapeStoryText(scene.label)}"
+        decoding="async"
+      >
+    </button>
+  `;
+}
+
+const storyBooks = [
+  {
+    id: 'chapeuzinho',
+    title: 'Chapeuzinho Vermelho',
+    icon: '🧺',
+    pages: [
+      { heading: 'O capuz vermelho', text: 'Chapeuzinho colocou o capuz e arrumou uma cesta de frutas. Mamãe explicou o caminho até a casa da vovó.', dialogue: [{ speaker: 'Mamãe', text: 'Vovó vai adorar as frutas!' }, { speaker: 'Chapeuzinho', text: 'Vou pelo caminho seguro!' }] },
+      { heading: 'Pela floresta', text: 'Na trilha, Chapeuzinho ouviu os passarinhos. Um lobo apareceu e caminhou ao lado dela por um instante.', dialogue: [{ speaker: 'Lobo', text: 'Que cesta bonita!' }, { speaker: 'Chapeuzinho', text: 'Obrigada! Agora vou seguir meu caminho.' }] },
+      { heading: 'Um encontro curioso', text: 'O lobo chegou à casa primeiro. A vovó notou que aquela voz era diferente e chamou a vizinha para ajudar.', dialogue: [{ speaker: 'Vovó', text: 'Essa voz não parece a do lobo?' }, { speaker: 'Vizinha', text: 'Vou ficar pertinho para ajudar.' }] },
+      { heading: 'Na casa da vovó', text: 'A vizinha chegou, e todos conversaram com calma. O lobo percebeu que tinha assustado a vovó.', dialogue: [{ speaker: 'Lobo', text: 'Desculpe por assustar você.' }, { speaker: 'Vovó', text: 'Vamos conversar com respeito.' }] },
+      { heading: 'Um lanche feliz', text: 'Chapeuzinho dividiu as frutas com a vovó e a vizinha. O lobo aprendeu a bater antes de entrar.', dialogue: [{ speaker: 'Chapeuzinho', text: 'Vamos lanchar juntos?' }, { speaker: 'Lobo', text: 'Sim! Vou pedir licença.' }] }
+    ]
+  },
+  {
+    id: 'porquinhos',
+    title: 'Os três porquinhos',
+    icon: '🐷',
+    pages: [
+      { heading: 'Três irmãos', text: 'Três porquinhos queriam morar pertinho uns dos outros. Cada um escolheu o que usar para fazer sua casinha.', dialogue: [{ speaker: 'Primeiro porquinho', text: 'Vamos construir juntinhos?' }, { speaker: 'Irmãos', text: 'E depois vamos brincar!' }] },
+      { heading: 'Casa de palha', text: 'O primeiro porquinho fez uma casa de palha. Ela ficou pronta rapidinho, e ele foi cantar.', dialogue: [{ speaker: 'Primeiro porquinho', text: 'Minha casinha está pronta!' }, { speaker: 'Segundo porquinho', text: 'Que bom! Vamos brincar?' }] },
+      { heading: 'Madeira e tijolos', text: 'O segundo escolheu madeira. O terceiro usou tijolos, trabalhando com cuidado e paciência.', dialogue: [{ speaker: 'Segundo porquinho', text: 'Minha casa está quase pronta!' }, { speaker: 'Terceiro porquinho', text: 'Vamos ajudar uns aos outros.' }] },
+      { heading: 'Um sopro forte', text: 'Um vento soprou bem forte. A casa de palha balançou, e os irmãos correram para a casa firme.', dialogue: [{ speaker: 'Lobo', text: 'Fuuuu! Que ventania!' }, { speaker: 'Terceiro porquinho', text: 'Entrem aqui, irmãos!' }] },
+      { heading: 'Juntos é melhor', text: 'Todos ficaram seguros. O lobo pediu desculpas, e os amigos construíram uma cabana juntinhos.', dialogue: [{ speaker: 'Lobo', text: 'Posso ajudar na cabana?' }, { speaker: 'Porquinhos', text: 'Pode! Em equipe é mais fácil.' }] }
+    ]
+  },
+  {
+    id: 'cinderela',
+    title: 'Cinderela',
+    icon: '👠',
+    pages: [
+      { heading: 'Um grande convite', text: 'Cinderela cuidava das flores quando chegou um convite para o baile. Seus olhos brilharam de alegria.', dialogue: [{ speaker: 'Cinderela', text: 'Eu queria muito ir!' }, { speaker: 'Passarinhos', text: 'Vamos ajudar você!' }] },
+      { heading: 'A fada madrinha', text: 'A fada madrinha chegou com um sorriso. Com um toque de magia, fez um vestido e uma carruagem.', dialogue: [{ speaker: 'Fada madrinha', text: 'Pronta para o baile?' }, { speaker: 'Cinderela', text: 'Obrigada, madrinha!' }] },
+      { heading: 'No castelo', text: 'No castelo, Cinderela conheceu novas crianças e dançou ao som da música.', dialogue: [{ speaker: 'Cinderela', text: 'Quer dançar comigo?' }, { speaker: 'Príncipe', text: 'Quero! Vai ser divertido!' }] },
+      { heading: 'O sapatinho', text: 'Quando o relógio tocou, Cinderela voltou para casa. Um sapatinho ficou na escada.', dialogue: [{ speaker: 'Cinderela', text: 'Está na hora de ir!' }, { speaker: 'Príncipe', text: 'Boa noite, Cinderela!' }] },
+      { heading: 'Uma nova amizade', text: 'No dia seguinte, o príncipe encontrou Cinderela. Eles sorriram e combinaram de brincar no jardim.', dialogue: [{ speaker: 'Príncipe', text: 'Este sapatinho é seu?' }, { speaker: 'Cinderela', text: 'Sim! Vamos ser amigos?' }] }
+    ]
+  },
+  {
+    id: 'rapunzel',
+    title: 'Rapunzel',
+    icon: '🏰',
+    pages: [
+      { heading: 'A torre florida', text: 'Rapunzel morava numa torre florida e gostava de cantar para os passarinhos.', dialogue: [{ speaker: 'Rapunzel', text: 'Bom dia, passarinhos!' }, { speaker: 'Passarinhos', text: 'Sua canção é linda!' }] },
+      { heading: 'Uma visita', text: 'Um viajante ouviu a canção do jardim. Ele acenou, e Rapunzel respondeu pela janela.', dialogue: [{ speaker: 'Viajante', text: 'Que música bonita!' }, { speaker: 'Rapunzel', text: 'Obrigada! Gosto de cantar.' }] },
+      { heading: 'Cabelos dourados', text: 'A longa trança dourada brilhou ao sol. Rapunzel penteou os cabelos com bastante cuidado.', dialogue: [{ speaker: 'Passarinho', text: 'Seu cabelo brilha como ouro!' }, { speaker: 'Rapunzel', text: 'Vou trançá-lo devagar.' }] },
+      { heading: 'Uma ideia segura', text: 'Os passarinhos mostraram uma escada segura. Rapunzel desceu devagar, com uma amiga ao lado.', dialogue: [{ speaker: 'Rapunzel', text: 'Um degrau de cada vez.' }, { speaker: 'Amiga', text: 'Estamos aqui com você!' }] },
+      { heading: 'Novos caminhos', text: 'Rapunzel chegou à vila, conheceu lugares novos e escolheu uma aventura para cada dia.', dialogue: [{ speaker: 'Rapunzel', text: 'Vamos conhecer a praça?' }, { speaker: 'Amiga', text: 'Sim! Vamos juntas!' }] }
+    ]
+  },
+  {
+    id: 'joaoMaria',
+    title: 'João e Maria',
+    icon: '🍬',
+    pages: [
+      { heading: 'Na floresta', text: 'João e Maria caminhavam juntinhos pela trilha. Logo viram uma casinha colorida entre as árvores.', dialogue: [{ speaker: 'João', text: 'Olha aquela casinha!' }, { speaker: 'Maria', text: 'Vamos chamar alguém primeiro.' }] },
+      { heading: 'Uma casa doce', text: 'A casa tinha janelas de biscoito e um telhado de balas. As crianças bateram à porta.', dialogue: [{ speaker: 'Maria', text: 'Tem alguém em casa?' }, { speaker: 'João', text: 'Que cheirinho gostoso!' }] },
+      { heading: 'Uma nova amiga', text: 'Uma senhora simpática abriu a porta e ofereceu um lugar quentinho para descansar.', dialogue: [{ speaker: 'Senhora', text: 'Entrem, queridos. Está tudo bem.' }, { speaker: 'João e Maria', text: 'Obrigada! Vamos ficar juntos.' }] },
+      { heading: 'Um mapa secreto', text: 'A senhora gostava de histórias. Entre os livros, todos acharam um mapa para voltar pelo caminho seguro.', dialogue: [{ speaker: 'Maria', text: 'Este é o caminho de casa!' }, { speaker: 'Senhora', text: 'Vamos mostrar para sua família.' }] },
+      { heading: 'De volta ao lar', text: 'João e Maria chegaram em casa com a nova amiga. Depois, prepararam um piquenique para agradecer.', dialogue: [{ speaker: 'João', text: 'Quer vir ao piquenique?' }, { speaker: 'Senhora', text: 'Adoro piqueniques!' }] }
+    ]
+  },
+  {
+    id: 'patinho',
+    title: 'O patinho feio',
+    icon: '🦆',
+    pages: [
+      { heading: 'Um patinho diferente', text: 'Um patinho nasceu perto do lago e era diferente dos irmãos. Mamãe pata deu um abraço carinhoso.', dialogue: [{ speaker: 'Mamãe pata', text: 'Você é especial!' }, { speaker: 'Patinho', text: 'Quac! Obrigado, mamãe.' }] },
+      { heading: 'Um dia difícil', text: 'Os outros patinhos brincavam de outro jeito. O patinho ficou triste e procurou um lugar tranquilo.', dialogue: [{ speaker: 'Patinho', text: 'Será que vou fazer amigos?' }, { speaker: 'Coruja', text: 'Com calma, você vai encontrar.' }] },
+      { heading: 'Coragem no inverno', text: 'Chegou o frio. O patinho encontrou um abrigo quentinho e esperou a primavera passar.', dialogue: [{ speaker: 'Coruja', text: 'Aqui você pode descansar.' }, { speaker: 'Patinho', text: 'Obrigado por cuidar de mim!' }] },
+      { heading: 'A primavera chegou', text: 'Na primavera, o patinho viu cisnes nadando. Eles sorriram e abriram espaço para ele.', dialogue: [{ speaker: 'Cisne', text: 'Venha nadar conosco!' }, { speaker: 'Patinho', text: 'Que bom! Adoro novos amigos!' }] },
+      { heading: 'Um lindo cisne', text: 'Ao olhar a água, o patinho descobriu que também era um cisne. Agora, nadava feliz com sua família.', dialogue: [{ speaker: 'Cisnes', text: 'Você é um cisne como nós!' }, { speaker: 'Patinho', text: 'E podemos brincar juntos!' }] }
+    ]
+  },
+  {
+    id: 'lebreTartaruga',
+    title: 'A lebre e a tartaruga',
+    icon: '🐢',
+    pages: [
+      { heading: 'Quem é mais veloz?', text: 'A lebre adorava correr e dizia que era muito veloz. A tartaruga sorriu, tranquila.', dialogue: [{ speaker: 'Lebre', text: 'Ninguém corre mais do que eu!' }, { speaker: 'Tartaruga', text: 'Cada um tem seu jeitinho.' }] },
+      { heading: 'Uma corrida', text: 'A tartaruga convidou a lebre para uma corrida até a árvore. Todos se prepararam.', dialogue: [{ speaker: 'Tartaruga', text: 'Vamos começar?' }, { speaker: 'Lebre', text: 'Prontinha! Um, dois, já!' }] },
+      { heading: 'Uma pausa', text: 'A lebre correu muito e resolveu descansar à sombra. A tartaruga continuou, passo a passo.', dialogue: [{ speaker: 'Lebre', text: 'Vou fechar os olhos só um pouquinho.' }, { speaker: 'Tartaruga', text: 'Eu sigo devagarinho!' }] },
+      { heading: 'Passo a passo', text: 'A tartaruga chegou pertinho da linha. A lebre acordou e correu para alcançar a amiga.', dialogue: [{ speaker: 'Tartaruga', text: 'Estou quase chegando!' }, { speaker: 'Lebre', text: 'Vamos, tartaruga!' }] },
+      { heading: 'Uma vencedora gentil', text: 'A tartaruga venceu. A lebre deu os parabéns, e as duas comemoraram juntas.', dialogue: [{ speaker: 'Lebre', text: 'Você não desistiu!' }, { speaker: 'Tartaruga', text: 'E você corre muito! Vamos brincar?' }] }
+    ]
+  }
+];
+
+function storiesGame() {
+  activeStoryIndex = 0;
+  activeStoryPage = 0;
+  showGame('📚 Histórias infantis', `
+    <section class="storybook-library" aria-label="Livrinhos de histórias infantis">
+      <p class="storybook-intro">Escolha um livrinho para lerem juntos. As histórias avançam pelas setas.</p>
+      <div class="storybook-tabs" role="tablist" aria-label="Escolha uma história">
+        ${storyBooks.map((story, index) => `
+          <button
+            id="story-tab-${index}"
+            class="storybook-tab"
+            role="tab"
+            aria-label="${story.title}"
+            aria-selected="${index === 0}"
+            aria-controls="storybook-reader"
+            tabindex="${index === 0 ? 0 : -1}"
+            onclick="selectStory(${index})"
+            onkeydown="handleStoryTabKey(event, ${index})"
+          >${story.icon} ${story.title}</button>
+        `).join('')}
+      </div>
+      <div id="storybook-reader" class="storybook-reader" role="tabpanel" aria-labelledby="story-tab-0"></div>
+      <p class="storybook-hint">Toque na ilustração para vê-la se mexer. O som toca somente ao virar as páginas.</p>
+    </section>
+  `, false);
+  renderStoryPage('open');
+}
+
+function selectStory(index) {
+  activeStoryIndex = index;
+  activeStoryPage = 0;
+  document.querySelectorAll('.storybook-tab').forEach((tab, tabIndex) => {
+    const selected = tabIndex === index;
+    tab.setAttribute('aria-selected', String(selected));
+    tab.tabIndex = selected ? 0 : -1;
+  });
+  document.getElementById('storybook-reader').setAttribute('aria-labelledby', `story-tab-${index}`);
+  renderStoryPage('open');
+}
+
+function handleStoryTabKey(event, index) {
+  let nextIndex = index;
+  if (event.key === 'ArrowRight') nextIndex = (index + 1) % storyBooks.length;
+  else if (event.key === 'ArrowLeft') nextIndex = (index - 1 + storyBooks.length) % storyBooks.length;
+  else if (event.key === 'Home') nextIndex = 0;
+  else if (event.key === 'End') nextIndex = storyBooks.length - 1;
+  else return;
+  event.preventDefault();
+  selectStory(nextIndex);
+  document.getElementById(`story-tab-${nextIndex}`).focus();
+}
+
+function renderStoryPage(direction) {
+  const story = storyBooks[activeStoryIndex];
+  const page = story.pages[activeStoryPage];
+  const reader = document.getElementById('storybook-reader');
+  const previousDisabled = activeStoryPage === 0;
+  const nextDisabled = activeStoryPage === story.pages.length - 1;
+  reader.innerHTML = `
+    <div class="storybook-book storybook-turn-${direction}" data-story="${story.id}">
+      <div class="storybook-art">${renderStoryIllustration(story.id, activeStoryPage)}</div>
+      <article class="storybook-copy" aria-live="polite">
+        <p class="storybook-page-label">${escapeStoryText(story.title)} · página ${activeStoryPage + 1}</p>
+        <h3 aria-label="${escapeStoryText(page.heading)}">${renderStoryLetters(page.heading)}</h3>
+        <p class="storybook-narration" aria-label="${escapeStoryText(page.text)}">${renderStoryLetters(page.text)}</p>
+        <div class="storybook-dialogues" aria-label="Diálogos da página">
+          ${page.dialogue.map(line => `
+            <p class="storybook-dialogue-line" aria-label="${escapeStoryText(line.speaker + ': ' + line.text)}">
+              <strong>${escapeStoryText(line.speaker)}:</strong>
+              <span class="storybook-dialogue-text">&ldquo;${renderStoryLetters(line.text)}&rdquo;</span>
+            </p>
+          `).join('')}
+        </div>
+      </article>
+    </div>
+    <div class="storybook-controls">
+      <button id="story-prev-page" class="storybook-arrow" aria-label="Página anterior" onclick="changeStoryPage(-1)" ${previousDisabled ? 'disabled' : ''}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg>
+      </button>
+      <span class="storybook-page-count" id="story-page-count" aria-live="polite" tabindex="-1">Página ${activeStoryPage + 1} de ${story.pages.length}</span>
+      <button id="story-next-page" class="storybook-arrow" aria-label="Próxima página" onclick="changeStoryPage(1)" ${nextDisabled ? 'disabled' : ''}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+    </div>
+  `;
+}
+
+function changeStoryPage(direction) {
+  const story = storyBooks[activeStoryIndex];
+  const nextPage = activeStoryPage + direction;
+  if (nextPage < 0 || nextPage >= story.pages.length) return;
+  activeStoryPage = nextPage;
+  renderStoryPage(direction > 0 ? 'next' : 'previous');
+  playPageFlipSound();
+  const focusTarget = activeStoryPage === 0 ? 'story-next-page' :
+    activeStoryPage === story.pages.length - 1 ? 'story-prev-page' :
+    direction > 0 ? 'story-next-page' : 'story-prev-page';
+  document.getElementById(focusTarget).focus();
+}
+
+function animateStoryCharacter(character) {
+  character.getAnimations().forEach(animation => animation.cancel());
+  character.classList.remove('storybook-character-hop');
+  void character.getBoundingClientRect();
+  character.classList.add('storybook-character-hop');
+  character.addEventListener('animationend', () => {
+    character.classList.remove('storybook-character-hop');
+  }, { once: true });
+}
+
+function handleStoryCharacterKey(event, character) {
+  if (event.key !== 'Enter' && event.key !== ' ') return;
+  event.preventDefault();
+  animateStoryCharacter(character);
+}
+
+function escapeStoryText(text) {
+  return text.replace(/[&<>"']/g, character => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;'
+  })[character]);
+}
+
+function renderStoryLetters(text) {
+  let letterIndex = 0;
+  return text.split(/(\s+)/).map(part => {
+    if (/^\s+$/.test(part)) return escapeStoryText(part);
+    const letters = Array.from(part).map(letter => {
+      const delay = Math.min(letterIndex++, 30) * 12;
+      return `<span class="story-letter" aria-hidden="true" style="--letter-delay:${delay}ms">${escapeStoryText(letter)}</span>`;
+    }).join('');
+    return `<span class="story-word">${letters}</span>`;
+  }).join('');
+}
+
+const reminderMessages = [
+  'Você é muito inteligente, criativa e capaz de aprender coisas incríveis todos os dias!',
+  'Cada pequena descoberta é uma grande aventura. Continue sempre curiosa e brilhando!',
+  'O seu sorriso ilumina o mundo inteiro. Nunca se esqueça do quanto você é especial e amada!',
+  'Erros fazem parte da brincadeira de aprender. O importante é tentar de novo e se divertir no caminho!',
+  'Você tem um coração gigante e um futuro maravilhoso pela frente. Acredite sempre em você!'
+];
+
+let activeReminderIndex = 0;
+const reminderElement = document.getElementById('reminder-message');
+setInterval(() => {
+  if (reminderElement.matches(':hover') || reminderElement.contains(document.activeElement)) return;
+  reminderElement.classList.add('is-changing');
+  window.setTimeout(() => {
+    activeReminderIndex = (activeReminderIndex + 1) % reminderMessages.length;
+    reminderElement.textContent = reminderMessages[activeReminderIndex];
+    reminderElement.classList.remove('is-changing');
+  }, 250);
+}, 7000);
+</script>
+
+</body>
+</html>
