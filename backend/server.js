@@ -40,7 +40,7 @@ function salvarDados(dados) {
 }
 
 app.get("/", (req, res) => {
-  res.sendFile(path.join(frontendDir, "frontend.index.html"));
+  res.sendFile(path.join(frontendDir, "index.html"));
 });
 
 // Teste do servidor
