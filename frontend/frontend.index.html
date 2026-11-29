@@ -1370,8 +1370,10 @@ const mediaServices = {
   spotify: { title: 'Spotify', url: 'https://open.spotify.com/' }
 };
 
+const API_BASE_URL = 'https://maya-backend-w2xj.onrender.com';
+
 async function apiRequest(route, options) {
-  const response = await fetch(route, {
+  const response = await fetch(`${API_BASE_URL}${route}`, {
     ...options,
     headers: {
       'Content-Type': 'application/json',
