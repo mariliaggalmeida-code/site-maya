@@ -256,272 +256,6 @@ main {
 .green { background: #dcf5e3; }
 .peach { background: #ffe7d9; }
 
-.youtube,
-.music-corner {
-  margin-top: 25px;
-  background: white;
-  border-radius: 22px;
-  padding: 18px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 12px;
-  box-shadow: 0 5px 15px #bca4b522;
-}
-
-.youtube h3,
-.music-corner h3 {
-  color: #df7699;
-  font-size: 18px;
-}
-
-.youtube p,
-.music-corner p {
-  font-size: 13px;
-  margin-top: 4px;
-}
-
-.youtube-actions {
-  display: grid;
-  flex: 1 1 600px;
-  min-width: 0;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 10px;
-}
-
-.media-service-button {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  width: 100%;
-  min-height: 60px;
-  padding: 9px 10px;
-  border: 1px solid #f28aa7;
-  border-radius: 16px;
-  background: #ff7c9c;
-  color: #fff;
-  font-weight: 900;
-  text-align: left;
-  transition: background .2s, transform .2s, box-shadow .2s;
-}
-
-.media-service-button:hover {
-  transform: translateY(-2px);
-  background: #ec6689;
-  box-shadow: 0 4px 10px #bca4b533;
-}
-
-.spotify-button {
-  display: inline-flex;
-  align-self: flex-start;
-  align-items: center;
-  gap: 10px;
-  padding: 9px 16px 9px 10px;
-  border: 0;
-  border-radius: 16px;
-  background: #1db954;
-  color: #fff;
-  font-weight: 900;
-  white-space: nowrap;
-  transition: background .2s, transform .2s;
-}
-
-.spotify-button:hover {
-  transform: translateY(-2px);
-  background: #169c45;
-}
-
-.spotify-mark {
-  display: grid;
-  width: 40px;
-  height: 40px;
-  place-items: center;
-  border-radius: 50%;
-  background: #13863b;
-  color: #fff;
-  font-size: 25px;
-}
-
-.service-logo {
-  display: grid;
-  flex: 0 0 46px;
-  width: 46px;
-  height: 40px;
-  place-items: center;
-}
-
-.service-logo-youtube {
-  border-radius: 11px;
-  background: #fff;
-  color: #ed1b24;
-  font-size: 19px;
-}
-
-.service-logo-disney {
-  border-radius: 50%;
-  background: #fff;
-  color: #17265b;
-  font-size: 17px;
-}
-
-.service-logo-netflix {
-  border-radius: 8px;
-  background: #fff;
-  color: #e50914;
-  font-family: Arial, sans-serif;
-  font-size: 33px;
-  font-weight: 900;
-}
-
-.service-wordmark {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.15;
-}
-
-.service-wordmark small {
-  margin-top: 3px;
-  color: #897a70;
-  font-size: 11px;
-  font-weight: 700;
-}
-
-.media-modal[hidden] {
-  display: none;
-}
-
-.media-modal {
-  position: fixed;
-  z-index: 1000;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  padding: 16px;
-}
-
-.media-modal-backdrop {
-  position: absolute;
-  z-index: 0;
-  inset: 0;
-  background: #2a2435cc;
-  cursor: pointer;
-}
-
-.media-modal-dialog {
-  position: relative;
-  z-index: 1;
-  display: flex;
-  flex-direction: column;
-  width: min(1100px, 100%);
-  max-height: calc(100vh - 32px);
-  overflow-y: auto;
-  padding: 16px;
-  border: 2px solid #e8d4b8;
-  border-radius: 20px;
-  background: #fff9eb;
-  box-shadow: 0 16px 48px #1f1a2b66;
-}
-
-.media-modal-dialog.is-external-only {
-  width: min(520px, 100%);
-  padding: 24px;
-  border: 3px solid #f5b5cf;
-  border-radius: 28px;
-  background: linear-gradient(145deg, #fff7fb, #fff9eb);
-  text-align: center;
-}
-
-.media-modal-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-}
-
-.media-modal-header h2 {
-  color: #805638;
-  font-size: clamp(20px, 3vw, 26px);
-}
-
-.media-modal-dialog.is-external-only .media-modal-header h2 {
-  flex: 1;
-  color: #bf5b84;
-  text-align: center;
-}
-
-.media-modal-close {
-  display: grid;
-  flex: 0 0 42px;
-  width: 42px;
-  height: 42px;
-  place-items: center;
-  border-radius: 50%;
-  background: #f5e8d2;
-  color: #6d5542;
-  font-size: 26px;
-}
-
-.media-modal-note {
-  margin: 8px 0 12px;
-  color: #6d5542;
-  font-size: 14px;
-}
-
-.media-modal-dialog.is-external-only .media-modal-note {
-  margin: 14px 0 20px;
-  font-size: 17px;
-  line-height: 1.5;
-}
-
-.media-modal-frame {
-  display: block;
-  width: 100%;
-  height: min(68vh, 720px);
-  min-height: 220px;
-  border: 1px solid #dfcfb7;
-  border-radius: 12px;
-  background: #fff;
-}
-
-.media-modal-frame[hidden] {
-  display: none;
-}
-
-.media-modal-external {
-  align-self: flex-end;
-  margin-top: 12px;
-  color: #8a4c68;
-  font-weight: 800;
-}
-
-.media-modal-external.is-primary {
-  align-self: stretch;
-  display: flex;
-  min-height: 58px;
-  align-items: center;
-  justify-content: center;
-  padding: 12px 20px;
-  border-radius: 999px;
-  background: #d96e9b;
-  color: #fff;
-  font-size: 18px;
-  text-align: center;
-  text-decoration: none;
-  box-shadow: 0 5px 14px #d96e9b44;
-}
-
-.media-modal button:focus-visible,
-.media-modal a:focus-visible {
-  outline: 3px solid #d875a0;
-  outline-offset: 3px;
-}
-
-body.media-modal-open {
-  overflow: hidden;
-}
-
 footer {
   text-align: center;
   padding: 25px 10px;
@@ -1198,15 +932,6 @@ footer {
   .games { grid-template-columns: repeat(2, 1fr); gap: 11px; }
   .game-card { min-height: 135px; }
   .welcome { padding: 20px; }
-  .youtube,
-  .music-corner { align-items: flex-start; flex-direction: column; }
-  .youtube-actions { flex: 1 1 auto; width: 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
-  .media-service-button { flex-direction: column; gap: 4px; padding: 8px 4px; font-size: 12px; }
-  .service-logo { flex-basis: 32px; width: 38px; height: 32px; }
-  .service-wordmark { align-items: center; text-align: center; }
-  .service-wordmark small { display: none; }
-  .media-modal-dialog { padding: 12px; }
-  .media-modal-frame { height: 62vh; min-height: 180px; }
   #game-screen { padding: 15px; }
   .storybook-book { border-width: 5px; }
   .storybook-art { min-height: 210px; padding: 12px; }
@@ -1217,9 +942,6 @@ footer {
 }
 
 @media (max-width: 900px) {
-  .youtube,
-  .music-corner { align-items: stretch; flex-direction: column; }
-  .youtube-actions { flex: 1 1 auto; width: 100%; }
 }
 
 @media (max-width: 850px) {
@@ -1329,37 +1051,6 @@ footer {
       </button>
     </div>
 
-    <section class="youtube" aria-label="Serviços de vídeo">
-      <div>
-        <h3>📺 Cantinho dos vídeos</h3>
-        <p>Escolha um serviço para abrir aqui. Acompanhe a Maya durante o uso.</p>
-      </div>
-      <div class="youtube-actions">
-        <button class="media-service-button" type="button" onclick="openMediaPopup('youtubeKids', this)">
-          <span class="service-logo service-logo-youtube" aria-hidden="true">▶</span>
-          <span class="service-wordmark">YouTube Kids<small>Vídeos infantis</small></span>
-        </button>
-        <button class="media-service-button" type="button" onclick="openMediaPopup('disneyPlus', this)">
-          <span class="service-logo service-logo-disney" aria-hidden="true">D+</span>
-          <span class="service-wordmark">Disney+<small>Filmes e séries</small></span>
-        </button>
-        <button class="media-service-button" type="button" onclick="openMediaPopup('netflix', this)">
-          <span class="service-logo service-logo-netflix" aria-hidden="true">N</span>
-          <span class="service-wordmark">Netflix<small>Filmes e séries</small></span>
-        </button>
-      </div>
-    </section>
-
-    <section class="music-corner" aria-label="Cantinho da música">
-      <div>
-        <h3>🎶 Cantinho da música</h3>
-        <p>Escolha músicas para ouvir com a Maya. Acompanhe o conteúdo escolhido.</p>
-      </div>
-      <button class="spotify-button" type="button" onclick="openMediaPopup('spotify', this)">
-        <span class="spotify-mark" aria-hidden="true">♫</span>
-        <span>Abrir Spotify</span>
-      </button>
-    </section>
   </section>
 
   <section id="game-screen">
@@ -1370,19 +1061,6 @@ footer {
     <div class="game-content" id="game-content"></div>
   </section>
 </main>
-
-<div id="media-popup" class="media-modal" hidden>
-  <div class="media-modal-backdrop" aria-hidden="true" onclick="closeMediaPopup()"></div>
-  <section class="media-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="media-popup-title" aria-describedby="media-popup-note">
-    <div class="media-modal-header">
-      <h2 id="media-popup-title"></h2>
-      <button id="media-popup-close" class="media-modal-close" type="button" aria-label="Fechar janela" onclick="closeMediaPopup()">×</button>
-    </div>
-    <p id="media-popup-note" class="media-modal-note">Se o serviço não abrir aqui, tente em uma nova aba.</p>
-    <iframe id="media-popup-frame" class="media-modal-frame" title="" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; fullscreen; picture-in-picture"></iframe>
-    <a id="media-popup-external" class="media-modal-external" href="#" target="_blank" rel="noopener noreferrer">Abrir em nova aba</a>
-  </section>
-</div>
 
 <footer>
   Feito com carinho para a Maya 💗
@@ -1402,15 +1080,6 @@ let animalSoundTimeout = null;
 let currentCrowdAudio = null;
 let currentInstrumentAudio = null;
 let instrumentAudioTimeout = null;
-let mediaPopupTrigger = null;
-
-const mediaServices = {
-  youtubeKids: { title: 'YouTube Kids', url: 'https://www.youtubekids.com/', embeddable: false },
-  disneyPlus: { title: 'Disney+', url: 'https://www.disneyplus.com/', embeddable: true },
-  netflix: { title: 'Netflix', url: 'https://www.netflix.com/', embeddable: false },
-  spotify: { title: 'Spotify', url: 'https://open.spotify.com/', embeddable: false }
-};
-
 const API_BASE_URL = 'https://maya-backend-w2xj.onrender.com';
 
 async function apiRequest(route, options) {
@@ -1557,74 +1226,6 @@ function showGame(title, html, playEntrySound = true) {
   document.getElementById('game-title').textContent = title;
   document.getElementById('game-content').innerHTML = html;
   if (playEntrySound) tone(523, .12);
-}
-
-function openMediaPopup(serviceId, trigger) {
-  const service = mediaServices[serviceId];
-  if (!service) throw new Error(`Unknown media service: ${serviceId}`);
-
-  const popup = document.getElementById('media-popup');
-  const dialog = popup.querySelector('.media-modal-dialog');
-  const frame = document.getElementById('media-popup-frame');
-  const note = document.getElementById('media-popup-note');
-  const externalLink = document.getElementById('media-popup-external');
-  dialog.classList.toggle('is-external-only', !service.embeddable);
-  document.getElementById('media-popup-title').textContent = service.title;
-  externalLink.href = service.url;
-  externalLink.textContent = service.embeddable ? 'Abrir em nova aba' : `✨ Abrir ${service.title} em uma nova aba ↗`;
-  externalLink.classList.toggle('is-primary', !service.embeddable);
-  frame.title = service.title;
-  frame.hidden = !service.embeddable;
-  if (service.embeddable) {
-    frame.src = service.url;
-    note.textContent = 'Se o serviço não abrir aqui, tente em uma nova aba.';
-  } else {
-    frame.removeAttribute('src');
-    note.textContent = 'Este serviço não permite exibição dentro do site. Use o botão abaixo para abri-lo em uma nova aba.';
-  }
-  mediaPopupTrigger = trigger;
-  popup.hidden = false;
-  document.body.classList.add('media-modal-open');
-  document.addEventListener('keydown', handleMediaPopupKeydown);
-  document.getElementById('media-popup-close').focus();
-}
-
-function closeMediaPopup() {
-  const popup = document.getElementById('media-popup');
-  if (popup.hidden) return;
-
-  popup.hidden = true;
-  document.getElementById('media-popup-frame').removeAttribute('src');
-  document.body.classList.remove('media-modal-open');
-  document.removeEventListener('keydown', handleMediaPopupKeydown);
-
-  const trigger = mediaPopupTrigger;
-  mediaPopupTrigger = null;
-  if (trigger && trigger.isConnected) trigger.focus();
-}
-
-function handleMediaPopupKeydown(event) {
-  if (event.key === 'Escape') {
-    event.preventDefault();
-    closeMediaPopup();
-    return;
-  }
-  if (event.key !== 'Tab') return;
-
-  const focusable = [
-    document.getElementById('media-popup-close'),
-    document.getElementById('media-popup-frame'),
-    document.getElementById('media-popup-external')
-  ];
-  const first = focusable[0];
-  const last = focusable[focusable.length - 1];
-  if (event.shiftKey && document.activeElement === first) {
-    event.preventDefault();
-    last.focus();
-  } else if (!event.shiftKey && document.activeElement === last) {
-    event.preventDefault();
-    first.focus();
-  }
 }
 
 function openGame(game) {
