@@ -128,6 +128,48 @@ def page_title(page: pymupdf.Page) -> str | None:
     return min(candidates)[2] if candidates else None
 
 
+def normalized_title(value: str) -> str:
+    normalized = unicodedata.normalize("NFKD", value).casefold()
+    without_accents = "".join(
+        character for character in normalized if not unicodedata.combining(character)
+    )
+    return re.sub(r"[^a-z0-9]+", "", without_accents)
+
+
+def remove_repeated_title(text: str, title: str | None) -> str:
+    if not title:
+        return text
+    title_key = normalized_title(title)
+    if not title_key:
+        return text
+    lines = text.splitlines()
+    while lines and normalized_title(lines[0]) == title_key:
+        lines.pop(0)
+    return "\n".join(lines).strip()
+
+
+def illustration_clip(page: pymupdf.Page) -> pymupdf.Rect | None:
+    text_tops = [
+        span["bbox"][1]
+        for block in page.get_text("dict", sort=True)["blocks"]
+        for line in block.get("lines", [])
+        for span in line["spans"]
+        if span["text"].strip()
+    ]
+    if not text_tops:
+        return None
+
+    clip_bottom = min(text_tops) - 3
+    if clip_bottom <= page.rect.y0:
+        raise ValueError("A página não tem área de ilustração antes do texto.")
+    return pymupdf.Rect(
+        page.rect.x0,
+        page.rect.y0,
+        page.rect.x1,
+        clip_bottom,
+    )
+
+
 def display_name(directory_name: str) -> str:
     return CATEGORY_NAMES.get(directory_name.upper(), directory_name.title())
 
@@ -167,10 +209,13 @@ def item_record(
             / f"pagina-{page_number:03d}.jpg"
         )
         image_path.parent.mkdir(parents=True, exist_ok=True)
-        pixmap = document[page_index].get_pixmap(
+        page_source = document[page_index]
+        clip = illustration_clip(page_source) if category_id == "parlendas" else None
+        pixmap = page_source.get_pixmap(
             matrix=pymupdf.Matrix(1.6, 1.6),
             colorspace=pymupdf.csRGB,
             alpha=False,
+            clip=clip,
         )
         image_path.write_bytes(pixmap.tobytes("jpg", jpg_quality=88))
         page: dict[str, Any] = {
@@ -237,8 +282,13 @@ def build_page_items(
         else:
             page_texts = [extract_page_text(page, True) for page in document]
         page_titles = [page_title(page) for page in document]
-
         content_indexes = narrative_page_indexes(page_texts)
+        if category_id == "parlendas":
+            page_texts = [
+                remove_repeated_title(text, title)
+                for text, title in zip(page_texts, page_titles)
+            ]
+
         for page_index in content_indexes:
             title = page_titles[page_index] or f"Página {page_index + 1}"
             item_id = unique_id(title, used_ids, f"pagina-{page_index + 1}")

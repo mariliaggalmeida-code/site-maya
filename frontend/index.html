@@ -1820,6 +1820,9 @@ function renderStoryPage(direction) {
   const pageTitle = typeof page.title === 'string' ? page.title.trim() : '';
   const pageNumber = Number.isInteger(page.number) ? page.number : activeStoryPage + 1;
   const pageText = typeof page.text === 'string' ? page.text.trim() : '';
+  const pageLabel = category.id === 'parlendas'
+    ? itemTitle
+    : `${itemTitle} · página ${pageNumber}`;
   const textLines = pageText ? pageText.split(/\r?\n/) : [];
   if (
     pageTitle &&
@@ -1835,7 +1838,7 @@ function renderStoryPage(direction) {
   const nextDisabled = activeStoryPage === item.pages.length - 1;
   const pageContent = pageText ? `
     <article class="storybook-copy" aria-live="polite">
-      <p class="storybook-page-label">${escapeStoryText(itemTitle)} · página ${pageNumber}</p>
+      <p class="storybook-page-label">${escapeStoryText(pageLabel)}</p>
       ${showHeading ? `<h3>${escapeStoryText(heading)}</h3>` : ''}
       ${narration ? `<p class="storybook-narration" aria-label="${escapeStoryText(narration)}">${escapeStoryText(narration).replace(/\n/g, '<br>')}</p>` : ''}
     </article>
