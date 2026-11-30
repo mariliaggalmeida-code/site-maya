@@ -1,0 +1,3118 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "cantigas",
+      "name": "Cantigas",
+      "icon": "🎶",
+      "items": [
+        {
+          "id": "cai-cai-balao",
+          "title": "Cai, cai balão",
+          "source": "CANTIGAS.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/cantigas/cai-cai-balao/pagina-003.jpg",
+              "text": "Cai, cai balão\nCai, cai balão,\nCai, cai balão,\nAqui na minha mão.\nNão cai não, não cai não, não cai não,\nCai na rua do sabão.",
+              "title": "Cai, cai balão"
+            }
+          ]
+        },
+        {
+          "id": "marcha-soldado",
+          "title": "Marcha soldado",
+          "source": "CANTIGAS.pdf",
+          "pages": [
+            {
+              "number": 4,
+              "image": "/imagens/maya/cantigas/marcha-soldado/pagina-004.jpg",
+              "text": "Marcha soldado\nMarcha soldado,\nCabeça de papel.\nSe não marchar direito,\nVai preso pro quartel.\nO quartel pegou fogo,\nA polícia deu sinal.\nAcode, acode, acode,\nA bandeira nacional.",
+              "title": "Marcha soldado"
+            }
+          ]
+        },
+        {
+          "id": "teresinha-de-jesus",
+          "title": "Teresinha de Jesus",
+          "source": "CANTIGAS.pdf",
+          "pages": [
+            {
+              "number": 5,
+              "image": "/imagens/maya/cantigas/teresinha-de-jesus/pagina-005.jpg",
+              "text": "Teresinha de Jesus\nTeresinha de Jesus\nDe uma queda foi ao chão.\nAcudiram três cavalheiros,\nTodos os três, chapéu na mão.\nO primeiro foi seu pai,\nO segundo, seu irmão.\nO terceiro foi aquele\nA que Teresa deu a mão.",
+              "title": "Teresinha de Jesus"
+            }
+          ]
+        },
+        {
+          "id": "da-laranja-quero-um-gomo",
+          "title": "Da laranja quero um gomo,",
+          "source": "CANTIGAS.pdf",
+          "pages": [
+            {
+              "number": 6,
+              "image": "/imagens/maya/cantigas/da-laranja-quero-um-gomo/pagina-006.jpg",
+              "text": "Da laranja quero um gomo,\nDo limão quero um pedaço.\nDa morena mais bonita\nQuero um beijo e um abraço.",
+              "title": "Da laranja quero um gomo,"
+            }
+          ]
+        },
+        {
+          "id": "o-cravo-brigou-com-a-rosa",
+          "title": "O Cravo brigou com a Rosa",
+          "source": "CANTIGAS.pdf",
+          "pages": [
+            {
+              "number": 7,
+              "image": "/imagens/maya/cantigas/o-cravo-brigou-com-a-rosa/pagina-007.jpg",
+              "text": "O Cravo brigou com a Rosa\nO Cravo brigou com a Rosa,\nDebaixo de uma sacada.\nO Cravo saiu ferido,\nE a Rosa despedaçada.\nO Cravo ﬁ cou doente,\nA Rosa foi visitar.\nO Cravo teve um desmaio,\nE a Rosa pôs-se a chorar.",
+              "title": "O Cravo brigou com a Rosa"
+            }
+          ]
+        },
+        {
+          "id": "alecrim",
+          "title": "Alecrim",
+          "source": "CANTIGAS.pdf",
+          "pages": [
+            {
+              "number": 8,
+              "image": "/imagens/maya/cantigas/alecrim/pagina-008.jpg",
+              "text": "Alecrim\nAlecrim, alecrim dourado\nQue nasceu no campo\nSem ser semeado.\nFoi meu amor\nQue me disse assim\nQue a ﬂ or do campo é o alecrim.",
+              "title": "Alecrim"
+            }
+          ]
+        },
+        {
+          "id": "se-esta-rua-fosse-minha",
+          "title": "Se esta rua fosse minha",
+          "source": "CANTIGAS.pdf",
+          "pages": [
+            {
+              "number": 9,
+              "image": "/imagens/maya/cantigas/se-esta-rua-fosse-minha/pagina-009.jpg",
+              "text": "Se esta rua fosse minha\nSe esta rua, se esta rua fosse minha,\nEu mandava, eu mandava ladrilhar\nCom pedrinhas, com pedrinhas de brilhantes\nPara o meu, para o meu amor passar.\nNesta rua, nesta rua tem um bosque\nQue se chama, que se chama Solidão.\nDentro dele, dentro dele mora um anjo\nQue roubou, que roubou meu coração.",
+              "title": "Se esta rua fosse minha"
+            }
+          ]
+        },
+        {
+          "id": "meu-chapeu",
+          "title": "Meu chapéu",
+          "source": "CANTIGAS.pdf",
+          "pages": [
+            {
+              "number": 10,
+              "image": "/imagens/maya/cantigas/meu-chapeu/pagina-010.jpg",
+              "text": "Meu chapéu\nO meu chapéu tem três pontas,\nTem três pontas o meu chapéu.\nSe não tivesse três pontas,\nNão seria o meu chapéu.",
+              "title": "Meu chapéu"
+            }
+          ]
+        },
+        {
+          "id": "meu-limao-meu-limoeiro",
+          "title": "Meu limão, meu limoeiro",
+          "source": "CANTIGAS.pdf",
+          "pages": [
+            {
+              "number": 11,
+              "image": "/imagens/maya/cantigas/meu-limao-meu-limoeiro/pagina-011.jpg",
+              "text": "Meu limão, meu limoeiro\nMeu limão, meu limoeiro,\nMeu pé de jacarandá.\nUma vez, tindolelê,\nOutra vez, tindolalá.",
+              "title": "Meu limão, meu limoeiro"
+            }
+          ]
+        },
+        {
+          "id": "o-trem-maluco",
+          "title": "O trem maluco",
+          "source": "CANTIGAS.pdf",
+          "pages": [
+            {
+              "number": 12,
+              "image": "/imagens/maya/cantigas/o-trem-maluco/pagina-012.jpg",
+              "text": "O trem maluco\nO trem maluco,\nQuando sai de Pernambuco,\nVai fazendo xique-xique\nAté chegar ao Ceará.",
+              "title": "O trem maluco"
+            }
+          ]
+        },
+        {
+          "id": "rebola-bola",
+          "title": "Rebola bola,",
+          "source": "CANTIGAS.pdf",
+          "pages": [
+            {
+              "number": 13,
+              "image": "/imagens/maya/cantigas/rebola-bola/pagina-013.jpg",
+              "text": "Rebola bola,\nVocê diz que dá, que dá.\nVocê diz que dá na bola,\nNa bola você não dá.",
+              "title": "Rebola bola,"
+            }
+          ]
+        },
+        {
+          "id": "a-canoa-virou",
+          "title": "A canoa virou",
+          "source": "CANTIGAS.pdf",
+          "pages": [
+            {
+              "number": 14,
+              "image": "/imagens/maya/cantigas/a-canoa-virou/pagina-014.jpg",
+              "text": "A canoa virou\nA canoa virou,\nPois deixaram virar.\nFoi por causa da Maria,\nQue não soube remar.\nSe eu fosse um peixinho\nE soubesse nadar,\nEu tirava a Maria\nDo fundo do mar.",
+              "title": "A canoa virou"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "historinhas",
+      "name": "Historinhas",
+      "icon": "📚",
+      "items": [
+        {
+          "id": "a-agua-da-vida",
+          "title": "A Água da Vida",
+          "source": "A AGUA DA VIDA.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/a-agua-da-vida/pagina-003.jpg",
+              "text": "Era uma vez um rei que adoeceu gravemente. Seus três filhos já não tinham mais esperanças. Porém, um velho jardineiro profetizou:\n\n— A Água da Vida irá curá-lo."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/a-agua-da-vida/pagina-004.jpg",
+              "text": "O príncipe mais velho se levantou e di- rigiu-se ao aposento do monarca. O rapaz estava convencido de que encontraria o elixir, ainda que lhe custasse a própria vida.\n\nO pai desaconselhou a viagem, porque seriam muitos os perigos a enfrentar. Mas o audaz não lhe deu ouvidos. Em seu ínti- mo, pensava:\n\n— Caso eu consiga, tornar-me-ei o fi lho predileto e herdarei assim o trono."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/a-agua-da-vida/pagina-005.jpg",
+              "text": "Cavalgando pela estrada, o primogêni- to se deparou com um anão, que per- guntou:\n\n— Para onde vai, meu caro? A única resposta foram insultos. Como reação ao episódio, o ofendido amal- diçoou o cavaleiro, que, em tom de desprezo, continuou a trilhar o caminho.\n\nPouco tempo depois, o nobre e seu cavalo fi caram presos em uma passagem estreita, sendo expostos à fome e à sede."
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/a-agua-da-vida/pagina-006.jpg",
+              "text": "Sem notícias sobre o paradeiro do fi lho, o rei e seus familiares fi cavam cada vez mais afl itos. Certo de que o irmão estava morto, o príncipe do meio agarrou-se à ideia de que seria o herdeiro do trono. Para isso, também teria de arriscar-se.\n\nMais uma vez, o pai tentou, sem sucesso, a dissuasão. Acabou cedendo, e o jovem saiu cavalgando em busca da Água da Vida.\n\nAo ver o anão, o fi dalgo também o tratou com rispidez. E foi amaldiçoado."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/a-agua-da-vida/pagina-007.jpg",
+              "text": "Passados alguns dias, os dois irmãos não retornaram a casa. Então o príncipe mais novo resolveu se aventurar, tendo como único propósito conseguir a cura de seu pai.\n\nO trajeto percorrido foi o mesmo. As- sim, o anão foi encontrado. Mas, desta vez, foi tratado com muita educação."
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/a-agua-da-vida/pagina-008.jpg",
+              "text": "Em sinal de gratidão, o pequenino ajudou o garoto a identifi car o caminho que levaria ao elixir. Além disso, ofere- ceu-lhe: dois bolos, para saciar a fome dos leões que viviam em um pátio; e uma varinha, para abrir um portão de ferro maciço. Por fi m alertou:"
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/a-agua-da-vida/pagina-009.jpg",
+              "text": "— Depois de recolher a Água da Vida, saia antes que o sino da capela badale doze vezes. Esse é um sinal de que o portão do palácio se fechará. Caso não escape, você será enclausurado!"
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/a-agua-da-vida/pagina-010.jpg",
+              "text": "Agradecido, o caçula pegou os pre- sentes e se pôs a caminho. Após avistar os muros, abriu o portão com a varinha.\n\nQuando entrou na cidadela, arremes- sou os bolos aos leões. E, antes de diri- gir-se à fonte, percorreu o palácio."
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/a-agua-da-vida/pagina-011.jpg",
+              "text": "Ao passar pelo último salão, uma doce princesa veio ao seu encontro e agradeceu:\n\n— Você destruiu o encanto que pe- sava sobre mim e sobre todos os meus súditos."
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/a-agua-da-vida/pagina-012.jpg",
+              "text": "Então, ela o fez prometer retornar dentro de um mês, para que se casas- sem. E o apressou:\n\n— Vá agora! Ele guardou o líquido e correu. Fal- tavam poucas badaladas, quando o bem-aventurado deixou o local!"
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/a-agua-da-vida/pagina-013.jpg",
+              "text": "De volta à fl oresta, procurou saber o pa- radeiro dos irmãos. O anão explicou todo o ocorrido e o persuadiu de que seria mais sensato soltá-los somente depois que o rei estivesse são e salvo, e que o próprio caçu- la retornasse já casado com a princesa."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/a-agua-da-vida/pagina-014.jpg",
+              "text": "Assim, o príncipe mais novo continuou a caminhada e curou o pai com a Água da Vida. Em seguida, dirigiu-se novamente ao palácio, onde foi celebrado seu casa- mento com a princesa. Então, ao retornar para casa, o jovem pediu que o anão li- bertasse os dois irmãos. E todos viveram felizes para sempre."
+            }
+          ]
+        },
+        {
+          "id": "a-cegonha-e-a-raposa",
+          "title": "A Cegonha e a Raposa",
+          "source": "A CEGONHA E A RAPOSA E OUTRAS HISTORIAS.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/a-cegonha-e-a-raposa/pagina-003.jpg",
+              "text": "A Cegonha e a Raposa\n\nA Raposa convidou sua amiga Cegonha para almoçar. Preparou um banquete, tudo bem molinho, como uma sopa. Porém, serviu as refeições sobre a pedra."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/a-cegonha-e-a-raposa/pagina-004.jpg",
+              "text": "A ave tentou se alimentar, mas, como tinha um bico longo, machucou-se e voltou faminta para sua moradia."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/a-cegonha-e-a-raposa/pagina-005.jpg",
+              "text": "Em outra oportunidade, a Cegonha convidou a Raposa para a merenda. Quitutes gostosos foram elaborados com carinho e servidos em vasilhas es- treitas e longas."
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/a-cegonha-e-a-raposa/pagina-006.jpg",
+              "text": "A Raposa fez várias tentativas, mas seu focinho não alcançou a comida. Desta vez, foi ela que voltou esfomeada para casa."
+            }
+          ]
+        },
+        {
+          "id": "as-arvores-e-o-machado",
+          "title": "As Árvores e o Machado",
+          "source": "A CEGONHA E A RAPOSA E OUTRAS HISTORIAS.pdf",
+          "pages": [
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/as-arvores-e-o-machado/pagina-007.jpg",
+              "text": "As Árvores e o Machado\n\nNo canto de um celeiro, havia um machado sem cabo. As árvores viram o instrumento triste e decidiram dar-lhe a madeira necessária para fazer a haste."
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/as-arvores-e-o-machado/pagina-008.jpg",
+              "text": "Pouco depois, um lenhador apanhou o machado e começou a destruir todo o bosque."
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/as-arvores-e-o-machado/pagina-009.jpg",
+              "text": "Em apuros, uma árvore disse a outra: — Tudo culpa nossa! Não deveríamos ter presenteado a ferramenta…"
+            }
+          ]
+        },
+        {
+          "id": "o-galo-e-a-perola",
+          "title": "O Galo e a Pérola",
+          "source": "A CEGONHA E A RAPOSA E OUTRAS HISTORIAS.pdf",
+          "pages": [
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/o-galo-e-a-perola/pagina-010.jpg",
+              "text": "O Galo e a Pérola\n\nUm Galo ciscava no quintal, procuran- do algo gostoso para comer. Revirou uma pedra e encontrou uma pérola. Então, pensou:"
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/o-galo-e-a-perola/pagina-011.jpg",
+              "text": "— Se isto fosse uma semente ou uma deliciosa minhoca, eu poderia comer.\n\nDeixou aquele tesouro de lado e con- tinuou sua busca por alimento."
+            }
+          ]
+        },
+        {
+          "id": "o-carvalho-e-o-canico",
+          "title": "O Carvalho e o Caniço",
+          "source": "A CEGONHA E A RAPOSA E OUTRAS HISTORIAS.pdf",
+          "pages": [
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/o-carvalho-e-o-canico/pagina-012.jpg",
+              "text": "O Carvalho e o Caniço\n\nO Carvalho vistoso, para ser imitado, aconselhou o Caniço a não se curvar perante a passagem do vento ou de qualquer brisa."
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/o-carvalho-e-o-canico/pagina-013.jpg",
+              "text": "O Caniço respondeu: — Você é robusto, pode fi car fi rme."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/o-carvalho-e-o-canico/pagina-014.jpg",
+              "text": "Um furacão passou e arrancou do chão o Carvalho, com raízes e tudo. Mas o Caniço, que se contorcia, resistiu."
+            }
+          ]
+        },
+        {
+          "id": "a-lenda-da-vitoria-regia",
+          "title": "A Lenda da Vitória-Régia",
+          "source": "A LENDA DA VITORIA REGIA.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/a-lenda-da-vitoria-regia/pagina-003.jpg",
+              "text": "Há muitos e muitos anos, em cer- tas noites, a Lua, chamada Jaci pelos índios tupis-guaranis, aparecia com todo o seu esplendor para iluminar uma aldeia na Amazônia brasileira."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/a-lenda-da-vitoria-regia/pagina-004.jpg",
+              "text": "Sabia-se que Jaci, quando se escondia atrás das montanhas, sempre levava consi- go as jovens de sua preferência e as trans- formava em estrelas no céu."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/a-lenda-da-vitoria-regia/pagina-005.jpg",
+              "text": "Acontece que uma moça da tribo, a guer- reira Naiá, vivia sonhando com esse encon- tro, e seus olhos brilhavam quando pensava no grande dia em que seria convidada pela deusa Jaci. No entanto, os anciões da tribo alertavam:"
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/a-lenda-da-vitoria-regia/pagina-006.jpg",
+              "text": "— Naiá, as moças são transformadas em estrelas depois que são tocadas pela formosa deusa. Não tem volta, Naiá!"
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/a-lenda-da-vitoria-regia/pagina-007.jpg",
+              "text": "Mas quem conseguia convencê-la? Naiá queria porque queria ser levada pela Lua, para ser estrela no céu e brilhar ao lado de Jaci!"
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/a-lenda-da-vitoria-regia/pagina-008.jpg",
+              "text": "Nas noites claras da fl oresta, ou quando apenas um pedacinho da Lua aparecia no céu, a índia sonhadora corria e implorava pelo toque de Jaci, sem nunca a alcançar."
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/a-lenda-da-vitoria-regia/pagina-009.jpg",
+              "text": "Naiá subia nos galhos mais altos das árvores ou pernoitava no cume dos morros silenciosos, na esperança de as- cender ao céu pelo convite da deusa."
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/a-lenda-da-vitoria-regia/pagina-010.jpg",
+              "text": "Mas Jaci sumia na imensidão do céu, para depois ressurgir linda, redonda e brilhante. Enquanto isso, a jovem índia apenas defi nhava. Naiá já não sentia fome nem sede. E não havia pajé que a curasse do seu imenso desejo."
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/a-lenda-da-vitoria-regia/pagina-011.jpg",
+              "text": "Uma noite, tendo parado para des- cansar após longa caminhada, Naiá sentou-se à beira de um lago. Viu, en- tão, na superfície, a imagem da deusa: a Lua estava bem ali, ao seu alcance, re- fl etida no espelho d’água. Naiá, pensan- do que a Lua descera para se banhar, mergulhou fundo ao seu encontro e se afogou."
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/a-lenda-da-vitoria-regia/pagina-012.jpg",
+              "text": "Jaci, comovida com tão intenso dese- jo, quis recompensar o sacrifício da bela jo- vem índia e resolveu metamorfoseá-la em uma estrela diferente de todas aquelas que brilhavam no céu."
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/a-lenda-da-vitoria-regia/pagina-013.jpg",
+              "text": "Assim, Naiá foi transformada na “Estrela das Águas”, única e majestosa, que é a vitória-régia ou mumuru, como é chamada pelos índios tupis-guaranis."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/a-lenda-da-vitoria-regia/pagina-014.jpg",
+              "text": "Conta-se que, por isso, as fl ores perfumadas e brancas da vitória-régia só se abrem à noite: uma homenagem à Jaci, a deusa Lua. E, ao nascer do sol, as fl ores fi cam rosadas, como o rosto da índia guerreira Naiá."
+            }
+          ]
+        },
+        {
+          "id": "a-luz-azul",
+          "title": "A Luz Azul",
+          "source": "A LUZ AZUL.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/a-luz-azul/pagina-003.jpg",
+              "text": "Por muitos anos, um guerreiro lutou contínuas batalhas em nome de seu rei. Contudo, ferimentos o afastaram dos combates, e o monarca o dispen- sou sem nenhuma consideração.\n\nTriste e sem dinheiro, caminhou por vários dias, até que, ao anoitecer, se deparou com a casa de uma bruxa, a quem pediu abrigo e um pouco de comida. A velha consentiu, desde que cuidasse do seu jardim."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/a-luz-azul/pagina-004.jpg",
+              "text": "O hóspede trabalhou com afi nco. No fi - nal da tarde, a bruxa permitiu que ele fi - casse mais uma noite, desde que, no dia seguinte, cortasse uma enorme pilha de madeira.\n\nAssim, ao terminar mais uma longa jor- nada de suor, ouviu da malvada:\n\n— Caso permaneça mais uma noite, amanhã teremos um pequeno trabalho."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/a-luz-azul/pagina-005.jpg",
+              "text": "“Atrás de minha casa, há um velho poço sem água. Nele, deixei cair uma lamparina, cujo fogo azul nunca se apa- ga. Quero que a recupere para mim.”\n\nNo dia seguinte, levado até o poço, o homem desceu em uma corda, pegou a lamparina e pediu para ser alçado."
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/a-luz-azul/pagina-006.jpg",
+              "text": "A bruxa o puxou, mas, ao ver a cha- ma azulada, tentou tomar a lamparina:\n\n— Não lhe entregarei nada, até que meus dois pés estejam no chão.\n\nA bruxa se zangou e deixou o homem cair no fundo do poço. Sem escapatória, ele pegou seu cachimbo e o acendeu com o fogo azul.\n\nDe repente, no meio daquele breu,"
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/a-luz-azul/pagina-007.jpg",
+              "text": "um anão surgiu e declarou que satisfaria todos os desejos do amo. Exultante, o guerreiro pediu para ser retirado daquela prisão.\n\nImediatamente, o anão o guiou por uma passagem subterrânea, onde a bruxa escondera vários tesouros. O combatente pegou algumas moedas de ouro e, che- gando à superfície, ordenou:"
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/a-luz-azul/pagina-008.jpg",
+              "text": "— Agora amarre a bruxa e a leve para ser julgada em um tribunal!\n\nEm poucos minutos, a feiticeira pas- sou montada em um gato que corria tão rápido quanto o vento. Em seguida, o anão indagou:\n\n— E agora, mestre? O que deseja? — Por enquanto, mais nada. — Caso precise de minha ajuda, basta acender o cachimbo com a cha- ma azul desta lamparina."
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/a-luz-azul/pagina-009.jpg",
+              "text": "O viajante, então, resolveu voltar à sua ci- dade natal. Mudou-se para uma bela hospe- daria, comprou roupas novas e convocou o pequeno mágico:\n\n— Servi ao rei durante anos, e ele me dis- pensou sem nenhuma consideração. Agora, pois, quero que você traga a princesa para limpar o chão de minha casa."
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/a-luz-azul/pagina-010.jpg",
+              "text": "O anão o alertou sobre o perigo daquele pedido. Mesmo assim, a von- tade do guerreiro foi atendida.\n\nPorém, no primeiro canto do galo, o anão levou a princesa de volta para o palácio. O rei fi cou furioso e mandou que vasculhassem toda a cidade, até encontrarem o criminoso."
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/a-luz-azul/pagina-011.jpg",
+              "text": "O combatente, capturado sem sua lamparina, foi jogado na masmorra e condenado à morte. De dentro da cela, falou para o guarda, um antigo com- panheiro de guerra:\n\n— Por favor, traga-me a lamparina que deixei na hospedagem, e darei a você esta moeda de ouro."
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/a-luz-azul/pagina-012.jpg",
+              "text": "O colega de profi ssão consentiu. Prestes a ser executado, o prisioneiro perguntou ao rei, como último pedido, se poderia acender um cachimbo. O monar- ca sorriu e ironizou:\n\n— Pode fazê-lo até três vezes."
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/a-luz-azul/pagina-013.jpg",
+              "text": "Desse modo, o soldado acendeu seu cachimbo na luz azul da lamparina e mandou o anão trancafi ar todos aque- les que o haviam tratado mal.\n\nTemeroso de sua vida, o rei suplicou, e a clemência foi consentida em troca de todo o reino e da mão de sua fi lha."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/a-luz-azul/pagina-014.jpg",
+              "text": "O guerreiro e a princesa se casaram e foram felizes para sempre. Desde então, o reino passou a ser governado com justiça e sabedoria."
+            }
+          ]
+        },
+        {
+          "id": "a-princesa-e-a-ervilha",
+          "title": "A Princesa e a Ervilha",
+          "source": "A PRINCESA E A ERVILHA.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/a-princesa-e-a-ervilha/pagina-003.jpg",
+              "text": "Era uma vez um príncipe que visi- tou muitos reinos a procura de uma princesa para se casar.\n\nContudo, sempre se desanimava, a ponto de duvidar se seria possível encontrar sua verdadeira amada."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/a-princesa-e-a-ervilha/pagina-004.jpg",
+              "text": "Após muitas tentativas, ele retornou desiludido para seu palácio."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/a-princesa-e-a-ervilha/pagina-005.jpg",
+              "text": "Em uma noite tempestuosa, ouvia-se, a distância, alguém a chamar atrás do portão."
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/a-princesa-e-a-ervilha/pagina-006.jpg",
+              "text": "Era uma donzela encharcada e despenteada. A água escorria pelo rosto e pelos sapatos."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/a-princesa-e-a-ervilha/pagina-007.jpg",
+              "text": "Ela afi rmou ser uma princesa. Desconfi ada, a rainha disse ao fi lho:\n\n— Logo descobriremos se a jovem diz a verdade!"
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/a-princesa-e-a-ervilha/pagina-008.jpg",
+              "text": "A mãe do príncipe ordenou que, no quarto de hóspedes, deixassem uma ervilha sobre a madeira da cama e co- locassem, por cima, um colchão reves- tido de forros e de lençóis bem macios."
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/a-princesa-e-a-ervilha/pagina-009.jpg",
+              "text": "Mandou também que empilhassem, ao todo, sete colchões."
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/a-princesa-e-a-ervilha/pagina-010.jpg",
+              "text": "Na manhã seguinte, perguntaram à jovem se havia dormido bem."
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/a-princesa-e-a-ervilha/pagina-011.jpg",
+              "text": "— Oh! Muito mal! Não consegui fechar os olhos durante toda a noite."
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/a-princesa-e-a-ervilha/pagina-012.jpg",
+              "text": "Algo deixou meu corpo dolorido. Tive a impressão de estar deitada sobre um ob- jeto esférico, resistente, pequenino. Foi horrível!"
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/a-princesa-e-a-ervilha/pagina-013.jpg",
+              "text": "Com esse teste, a família real certifi cou-se de que a jovem era honesta. Somente uma legítima princesa sentiria o incômodo provo- cado por um grão de ervilha."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/a-princesa-e-a-ervilha/pagina-014.jpg",
+              "text": "O príncipe fi nalmente se casou com a princesa. E foram felizes para sempre."
+            }
+          ]
+        },
+        {
+          "id": "agua",
+          "title": "Água",
+          "source": "AGUA.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/agua/pagina-003.jpg",
+              "text": "Fazia muito calor. Yara tomou um banho, ves- tiu seu uniforme e, antes de sair para a escola, voltou ao banheiro para escovar os dentes.\n\nAo colocar o creme dental na escova, perce- beu que uma Gotinha de água vibrava dentro da pia. Achou estranho e passou a observar toda aquela agitação.\n\nDe repente, ouviu:\n\n— Ei, Yara! Vai estudar? Não era possível! A Gotinha falava!"
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/agua/pagina-004.jpg",
+              "text": "A menina estava encantada. Sua nova ami- ga passou a ensinar que a água é muito pre- ciosa para a vida das plantas, dos animais e dos seres humanos:\n\n— Também contribuímos para manter a umidade do ar. Podemos formar rios muito extensos e caudalosos, como o São Francisco e o Amazonas."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/agua/pagina-005.jpg",
+              "text": "E continuou: — Além disso, criamos os lagos e os oceanos, que cobrem a maior parte da superfície de nos- so planeta.\n\n— Mas como vocês conseguem estar em tan- tos lugares?\n\n— Ótima pergunta! Na natureza, somos en- contradas em três formas diferentes: líquida, como na água que você bebe; vapor, como naquela fumacinha que sai da chaleira; e sólida, como no gelo do congelador.\n\n— Então, vocês fi cam mudando o tempo todo?"
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/agua/pagina-006.jpg",
+              "text": "— Isso mesmo! Se estamos líquidas, podemos viajar da terra para o céu, evaporando! Nas chu- vas, podemos voltar das nuvens. Também fi ca- mos sólidas, congeladas em regiões bem frias. Mas, quando o calor chega, voltamos à forma líquida. E tornamos a evaporar."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/agua/pagina-007.jpg",
+              "text": "— Então, você está prestes a partir? — Isso mesmo, Yara. Porém, não se preocupe! Mudarei de forma e participarei de ciclos. Por isso, tenho quase certeza de que nos reencon- traremos.\n\n— Ciclos?"
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/agua/pagina-008.jpg",
+              "text": "— É o ciclo da água. Estamos sempre a via- jar dos mares, do solo, dos rios, das plantas e de outros organismos para o céu, onde for- mamos nuvens. Depois, retornamos como chuva, granizo ou neve."
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/agua/pagina-009.jpg",
+              "text": "Nesse momento, Yara, um pouco afl ita, per- guntou:\n\n— Gotinha, você não se cansa? — De maneira alguma! A minha vida é esse ciclo.\n\nDe repente, a Gotinha fi cou preocupada. — O que foi, Gotinha? Por que fi cou triste? — Infelizmente, muitas pessoas não cuidam bem de mim."
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/agua/pagina-010.jpg",
+              "text": "— Como assim? — Há pessoas que jogam lixo nos rios, pre- judicando a vida dos peixes e dos animais que bebem de minhas águas."
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/agua/pagina-011.jpg",
+              "text": "— Essas pessoas poluem também os oceanos, provocando a morte de muitos animais marinhos. Nós ajudamos tanto as pes- soas... Não merecemos ser tratadas assim...\n\n— Também acho! Isso é um desaforo! — Nós ajudamos até na produção de energia elétrica.\n\n— Energia elétrica?!"
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/agua/pagina-012.jpg",
+              "text": "— Sim, Yara! No Brasil, a maior parte da eletri- cidade é produzida a partir da água. Chamamos isso de energia hidrelétrica.\n\n— Nossa, Gotinha! Como isso acontece? — Primeiro são feitos estudos para ava- liar o volume e a correnteza de um determina- do rio. Em seguida, são construídas barragens de concreto, para criar uma represa. A água acumu- lada, então, fl ui e move as hélices de uma turbi- na. Isso gera a energia elétrica, que chega, enfi m, por cabos metálicos, às residências."
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/agua/pagina-013.jpg",
+              "text": "Enquanto conversavam, o calor aumentou. Mais agitada, a Gotinha disse:\n\n— Yara, parece que vou evaporar e começar outro ciclo de aventuras.\n\n— Tchau, Gotinha! Muito obrigada! E boa viagem!"
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/agua/pagina-014.jpg",
+              "text": "A Gotinha evaporou, e Yara foi à escola, feliz da vida com as novas descobertas."
+            }
+          ]
+        },
+        {
+          "id": "atividades-do-dia-a-dia",
+          "title": "Atividades do Dia a Dia",
+          "source": "ATIVIDADES DO DIA A DIA.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/atividades-do-dia-a-dia/pagina-003.jpg",
+              "text": "abraçar"
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/atividades-do-dia-a-dia/pagina-004.jpg",
+              "text": "brincar"
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/atividades-do-dia-a-dia/pagina-005.jpg",
+              "text": "comer"
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/atividades-do-dia-a-dia/pagina-006.jpg",
+              "text": "cantar"
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/atividades-do-dia-a-dia/pagina-007.jpg",
+              "text": "pular"
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/atividades-do-dia-a-dia/pagina-008.jpg",
+              "text": "beber"
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/atividades-do-dia-a-dia/pagina-009.jpg",
+              "text": "dormir"
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/atividades-do-dia-a-dia/pagina-010.jpg",
+              "text": "lavar as mãos"
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/atividades-do-dia-a-dia/pagina-011.jpg",
+              "text": "passear"
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/atividades-do-dia-a-dia/pagina-012.jpg",
+              "text": "desenhar"
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/atividades-do-dia-a-dia/pagina-013.jpg",
+              "text": "dançar"
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/atividades-do-dia-a-dia/pagina-014.jpg",
+              "text": "escovar os dentes"
+            }
+          ]
+        },
+        {
+          "id": "bichos-coisas-e-lugares",
+          "title": "Bichos, Coisas e Lugares",
+          "source": "BICHOS COISAS E LUGARES.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/bichos-coisas-e-lugares/pagina-003.jpg",
+              "text": "Floresta\n\nelefante\n\ngirafa\n\nleão"
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/bichos-coisas-e-lugares/pagina-004.jpg",
+              "text": "Fazenda\n\nvaca\n\nporco\n\ngalinha"
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/bichos-coisas-e-lugares/pagina-005.jpg",
+              "text": "Mar\n\ntubarão\n\ngolfi nho\n\nestrela-do-mar"
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/bichos-coisas-e-lugares/pagina-006.jpg",
+              "text": "Animais de Estimação\n\ncachorro gato"
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/bichos-coisas-e-lugares/pagina-007.jpg",
+              "text": "Cozinha\n\npanela\n\ncolher\n\nprato"
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/bichos-coisas-e-lugares/pagina-008.jpg",
+              "text": "Ferramentas\n\nmartelo\n\nserrote\n\nchave de fenda"
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/bichos-coisas-e-lugares/pagina-009.jpg",
+              "text": "Parque\n\ngangorra\n\nbalanço\n\nescorregador"
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/bichos-coisas-e-lugares/pagina-010.jpg",
+              "text": "Brinquedos\n\nbola\n\nbicicleta\n\nurso de pelúcia"
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/bichos-coisas-e-lugares/pagina-011.jpg",
+              "text": "Praia\n\nonda\n\nprancha\n\nboia"
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/bichos-coisas-e-lugares/pagina-012.jpg",
+              "text": "Cidade\n\ncasa\n\nprédio\n\npraça"
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/bichos-coisas-e-lugares/pagina-013.jpg",
+              "text": "Acampamento\n\nbarraca\n\nárvore\n\nlago"
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/bichos-coisas-e-lugares/pagina-014.jpg",
+              "text": "Meios de Transporte\n\navião\n\ntrem\n\nônibus"
+            }
+          ]
+        },
+        {
+          "id": "branca-de-neve",
+          "title": "Branca de Neve",
+          "source": "BRANCA DE NEVE.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/branca-de-neve/pagina-003.jpg",
+              "text": "Era uma vez uma princesa que se cha- mava Branca de Neve. Quando bebê, sua mãe faleceu, e seu pai se casou com outra mulher, que, embora fosse muito bonita, era cruel e vaidosa. E, todos os dias, a madrasta pergun- tava ao seu Espelho Mágico:\n\n— Espelho, espelho meu, existe alguém mais bela do que eu?\n\n— Não, rainha! Em todo o mundo, não há beleza mais deslumbrante que a sua!"
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/branca-de-neve/pagina-004.jpg",
+              "text": "Ela sorria, virava as costas e se entretinha com seus afazeres reais.\n\nPorém, Branca de Neve cresceu e se tor- nou uma jovem de beleza única. Certo dia, ao repetir a mesma pergunta ao Espelho, a rainha se surpreendeu:\n\n— Lamento, mas Branca de Neve se tornou a mais bela."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/branca-de-neve/pagina-005.jpg",
+              "text": "Não se aguentando de inveja, a rainha chamou um de seus guardas e ordenou:\n\n— Conduza a princesa até o bosque e aca- be com a vida dela.\n\nO homem acatou. Porém, ao chegar à fl o- resta, disse:\n\n— Fuja e não volte! Sua madrasta deseja fazer mal a você!"
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/branca-de-neve/pagina-006.jpg",
+              "text": "Assustada, Branca de Neve andou até o anoitecer, quando avistou uma pequena casa. Resolveu pedir ajuda. Chamou pelos moradores várias vezes, mas ninguém lhe respondeu.\n\nExausta e com fome, entrou e provou um pouco do pão e da sopa que estavam em sete pratinhos sobre a mesa."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/branca-de-neve/pagina-007.jpg",
+              "text": "Em seguida, juntou sete pequenas ca- mas e adormeceu sobre elas.\n\nHoras depois, os moradores encontraram a princesa, que dormia profundamente. Fi- caram encantados com tanta beleza e re- solveram não acordar a donzela."
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/branca-de-neve/pagina-008.jpg",
+              "text": "Na manhã seguinte, Branca de Neve despertou rodeada por sete anões. E, sentindo-se muito bem-vinda, contou a própria história. Os anfi triões a con- vidaram para morar ali. Muito contente, a princesa aceitou."
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/branca-de-neve/pagina-009.jpg",
+              "text": "Um dia, nos aposentos do palácio, a mal- dosa rainha perguntou:\n\n— Espelho, espelho meu, há no mundo alguém mais bela do que eu?\n\n— A mais bela é Branca de Neve, que está viva e escondida na casa dos sete anões."
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/branca-de-neve/pagina-010.jpg",
+              "text": "A rainha fi cou furiosa, mandou pren- der o guarda que a enganara e resolveu tomar providências. Disfarçou-se de velhinha vendedora de maçãs e foi à casa dos anões. Branca de Neve abriu a porta e foi surpreendida:\n\n— Bom dia, minha fi lha. Estou muito cansada e sedenta…"
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/branca-de-neve/pagina-011.jpg",
+              "text": "Não reconhecendo a madrasta, a prince- sa buscou um pouco de água. Como forma de gratidão, a falsa mulher ofereceu-lhe uma maçã. A fruta parecia tão apetitosa que foi logo mordida. Contudo, estava envenenada, e Branca de Neve caiu desmaiada."
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/branca-de-neve/pagina-012.jpg",
+              "text": "À noite, os anões encontraram a jovem desfalecida e pensaram que estava morta. Ficaram desolados, mas resolveram não enterrar a linda princesa. Construíram um caixão de cristal e o colocaram sobre uma mesa, no alto de um monte."
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/branca-de-neve/pagina-013.jpg",
+              "text": "Numa bela manhã, um curioso prínci- pe se aproximou da urna transparente e reconheceu Branca de Neve. Admirado, perguntou aos sete anões se não pode- riam transportá-la ao rei, que não sabia do paradeiro da fi lha. Já a caminho, um dos anões tropeçou. O caixão inclinou-se, e o pedaço da maçã envenenada caiu da boca da princesa."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/branca-de-neve/pagina-014.jpg",
+              "text": "Ela abriu os olhos e, assustada, pergun- tou:\n\n— Onde estou? O que aconteceu? O príncipe e os anões explicaram tudo e a levaram ao castelo. Ao saber dos fatos, o rei mandou prender a rainha. Branca de Neve casou-se com o príncipe, e os anões resolveram se mudar para a corte, onde todos viveram felizes para sempre."
+            }
+          ]
+        },
+        {
+          "id": "chapeuzinho-vermelho",
+          "title": "Chapeuzinho Vermelho",
+          "source": "CHAPEUZINHO VERMELHO.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/chapeuzinho-vermelho/pagina-003.jpg",
+              "text": "Era uma vez uma menina chamada Chapeuzinho Vermelho. Um dia sua mãe lhe disse:\n\n— Chapeuzinho, leve esta cesta com bolo e doces à casa da vovó, que está doente. Mas tenha cuidado! Não vá pela floresta nem con- verse com desconhecidos!"
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/chapeuzinho-vermelho/pagina-004.jpg",
+              "text": "Chapeuzinho prometeu ir pela estradinha que chegava até a casa da vovó. Porém, no caminho, distraiu-se com os bichinhos e, quando se deu conta, estava no meio da flo- resta."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/chapeuzinho-vermelho/pagina-005.jpg",
+              "text": "Foi então que apareceu o lobo: — Está perdida, menina? — Não, não... Estou indo para a casa da vovó, que está doente. Vou levar bolo e doces para ela.\n\n— Ora, vá pelo caminho das flores, menina! É mais curto! — disse o lobo.\n\nChapeuzinho concordou: — Isso mesmo! Assim também poderei colher flores para ela!"
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/chapeuzinho-vermelho/pagina-006.jpg",
+              "text": "Mas o caminho das flores era lon- go. O lobo, por sua vez, não perdeu tem- po. Chegou primeiro à casa da vovó e bateu à porta:\n\n— Toc! Toc! Toc! — Quem é? — perguntou a vovó. — Sou eu! A Chapeuzinho Vermelho! — respondeu o lobo disfarçando a voz.\n\n— É só pegar a chave debaixo do tapete da entrada, querida!\n\nO lobo entrou na casa, foi direto para o quar- to e devorou a vovó."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/chapeuzinho-vermelho/pagina-007.jpg",
+              "text": "Quando Chapeuzinho Vermelho chegou, notou que a porta estava aberta e pensou: “Há algo de errado por aqui.”"
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/chapeuzinho-vermelho/pagina-008.jpg",
+              "text": "Ela entrou bem de mansinho, indo até o quarto. E lá estava o lobo, disfarçado de vovó, com a touca na cabeça e debaixo da coberta."
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/chapeuzinho-vermelho/pagina-009.jpg",
+              "text": "Chapeuzinho estranhou: — Oi, vovó! Que orelhas grandes você tem! — São para te ouvir melhor, minha netinha. — Vovó, que olhos grandes você tem! — São para te enxergar melhor, minha netinha.\n\n— Vovó, que mãos grandes você tem! — São para te abraçar, minha netinha. — Mas, vovó, que boca enorme é essa? — É para te devorar!"
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/chapeuzinho-vermelho/pagina-010.jpg",
+              "text": "O lobo pulou sobre Chapeuzinho e a engoliu. Depois voltou para a cama e dormiu."
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/chapeuzinho-vermelho/pagina-011.jpg",
+              "text": "Um caçador que passava por ali ouviu o lobo a roncar e desconfiou:\n\n— Eu conheço a vovó. Ela não ronca tão alto assim."
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/chapeuzinho-vermelho/pagina-012.jpg",
+              "text": "O caçador entrou na casa, viu o lobo roncando na cama e abriu o barrigão enorme do bicho.\n\nDe lá saíram a vovó e Chapeuzinho: — Ufa! Obrigada! Estava tão escu- ro dentro da barriga do lobo! — disse a menina."
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/chapeuzinho-vermelho/pagina-013.jpg",
+              "text": "O caçador encheu a barriga do lobo com pedras e a costurou bem. Quando o malvado acordou, saiu tropeçando e caiu no rio, para nunca mais voltar."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/chapeuzinho-vermelho/pagina-014.jpg",
+              "text": "A vovó, Chapeuzinho Vermelho e o caçador fi caram aliviados e felizes.\n\nChapeuzinho então prometeu: — Nunca mais entrarei sozinha na fl oresta nem darei ouvidos a estranhos!\n\nE fi nalmente os três sentaram-se à mesa e comeram o bolo e os doces que Chapeuzinho Vermelho trouxe em sua cesta."
+            }
+          ]
+        },
+        {
+          "id": "cinderela",
+          "title": "Cinderela",
+          "source": "CINDERELA.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/cinderela/pagina-003.jpg",
+              "text": "Era uma vez uma garotinha chamada Cinderela. Ainda muito pequenina, perdera a mãe, e seu pai se casou com uma viúva, que tinha duas fi lhas."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/cinderela/pagina-004.jpg",
+              "text": "O pai viajava muito e não sabia das malvadezas que eram praticadas con- tra a sua fi lha. Em uma noite fria, ele faleceu, deixando a casa ainda mais amarga e triste..."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/cinderela/pagina-005.jpg",
+              "text": "Cinderela passou a viver em um pequeno quarto no porão e executava todos os serviços domésticos.\n\nNo entanto, o mais difícil era suportar o desdém a todas as suas ideias e atitudes."
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/cinderela/pagina-006.jpg",
+              "text": "Cinderela, desejando ser feliz, fi zera amizade com bichinhos do sítio. Trocava segredos e contava sobre os sonhos de encontrar um verdadeiro amor."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/cinderela/pagina-007.jpg",
+              "text": "Em um certo dia, o príncipe Luís re- solveu fazer um baile, a fi m de conhecer uma linda moça para se casar. A notí- cia se espalhou rapidamente por todo o reino e foi recebida com grande alegria. A madrasta, entretanto, proibiu Cinderela de ir à festa, alegando que a jovem não tinha trajes adequados para a ocasião."
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/cinderela/pagina-008.jpg",
+              "text": "Novamente, Cinderela não se deixou abater. Conversou com a Aranha, que mora- va em seu quarto, e com o Bicho da Seda, que passeava pelo jardim. Para surpresa da jovem, eles começaram a tecer o mais lindo vestido que já se viu."
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/cinderela/pagina-009.jpg",
+              "text": "No dia da festa, aflita por não saber como iria, Cinderela sentiu uma brisa mágica, e um sussurro disse-lhe que tudo daria certo. Era só acreditar!\n\nEntão, a Fada Madrinha surgiu, meio atrapalhada, e ordenou:"
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/cinderela/pagina-010.jpg",
+              "text": "— Abóbora, transforme-se na mais elegante carruagem! Ratinhos, tor- nem-se graciosos alazões! Chinelos de madeira, vocês serão os mais lindos sapatinhos de cristal!\n\nA fada, agora mais séria, avisou a don- zela:\n\n— Fique atenta ao horário! À meia-noi- te, o encanto se quebrará."
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/cinderela/pagina-011.jpg",
+              "text": "Assim, deslumbrante, Cinderela desceu as escadas do castelo e dançou com o príncipe durante toda a noite. Não havia casal mais harmonioso.\n\nDe repente, Cinderela olhou para o relógio e teve de deixar para trás o seu sonho. Saiu correndo, perdendo um sapatinho de cristal."
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/cinderela/pagina-012.jpg",
+              "text": "O príncipe fi cou triste e, desejando o re- encontro, decretou que os soldados vas- culhassem todas as casas do vilarejo em busca da dona do lindo sapato.\n\nDias se passaram, até que o príncipe Luís encontrou uma bonita casa rodeada de fl ores e passarinhos. Ao entrar, as duas irmãs brigaram pelo sapatinho, que não cabia em seus pés. E Cinderela, presa em seu quarto, apenas chorava..."
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/cinderela/pagina-013.jpg",
+              "text": "O príncipe, suspeitando que a sua alegria estivesse próxima, perguntou se não havia outra moça na casa. Como a resposta foi negativa, ele saiu, mas es- cutou um triste suspiro vindo do porão. Imediatamente, exigiu que aquela senhorita também experimentasse o sapatinho."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/cinderela/pagina-014.jpg",
+              "text": "Quando Cinderela calçou o sapa- to de cristal, o príncipe Luís reconhe- ceu a jovem com quem havia dança- do naquele inesquecível baile. Então, eles se casaram e foram felizes para sempre."
+            }
+          ]
+        },
+        {
+          "id": "cobras",
+          "title": "Cobras",
+          "source": "COBRAS.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/cobras/pagina-003.jpg",
+              "text": "Após um tempo preso dentro de um ter- rário na casa de Yara, cujo pai era um cientista, Sapo-Cururu estava livre, perto de seu brejo. Foram semanas de cativeiro que possibili- taram a Cururu observar a rotina da família.\n\nUma vez solto, o sapo aproveitou para dar uma volta pelas redondezas. Depois de muito pular, começou a fi car com fome e passou a imaginar as deliciosas moscas que encontra- ria pelo caminho."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/cobras/pagina-004.jpg",
+              "text": "Repentinamente, deparou-se com outro bicho, que também andava com a cabeça no almoço: uma cobra! Ao se esbarrarem, os dois gritaram:\n\n— Ah! Cururu fi cou paralisado, e a cobra começou a falar:\n\n— Hummm… Você parece ser delicioso… Porém, em vez de dar o maior salto de sua vida para fugir dali, Cururu olhou atenta- mente para a cobra e respondeu:\n\n— Alto lá, dona cobra! Pense duas vezes antes de devorar-me. Fique sabendo que sou muito venenoso. Sou um suplício às suas en- tranhas e um perigo à sua vida. Quem avisa amigo é!"
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/cobras/pagina-005.jpg",
+              "text": "Desdenhosa, a cobra olhou para ele mais de per- to, falando-lhe em tom de desafi o:\n\n— Sou uma coral experiente e nunca vi um sapo picar ninguém. Que almoço mais mentiroso!\n\nCururu deu um bocejo debochado: — Mentiroso? Eu!? Você é que é uma farsa! — Como se atreve? — disse a cobra, recuando."
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/cobras/pagina-006.jpg",
+              "text": "— Ora, ora, ora... Eu conheço a sua espécie. Vivi na casa de Yara, fi lha de um cientista, e aprendi muitas coisas. Você é uma coral falsa, praticante do mimetismo. Pelo que vejo, mal sabe que nem todos os animais venenosos possuem peçonha, como a senhora."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/cobras/pagina-007.jpg",
+              "text": "— Mimetismo? — perguntou a cobra. Satisfeito com o interesse da cobra, Cururu explicou:\n\n— Suas escamas coloridas imitam as da cor- al-verdadeira. Esse disfarce é chamado de mi- metismo. Isso serve para confundir alguns ani- mais, que fi cam com medo, e não a atacam.\n\n— É verdade. Mas o que você quis dizer sobre minha peçonha, sabichão? — perguntou a cobra.\n\nCom ar confi ante, Cururu respondeu: — Em primeiro lugar, eu gostaria de fazer uma diferenciação entre as cobras peçonhentas e as venenosas. Todas vocês produzem veneno. Porém, apenas algumas possuem peçonhas ou dentes com orifícios, para injetá-lo.\n\n— Como assim?"
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/cobras/pagina-008.jpg",
+              "text": "— Algumas de vocês possuem dentes parecidos com canudinhos, que conduzem o veneno. É assim que vocês o injetam no mo- mento da mordida.\n\nCobras: tipo de dentição\n\nExemplares\n\nCorais-verdadeiras\n\nJiboias (Boa constrictor),\n\nCobras-cipó (Oxybelis fulgidus),\n\nCascavéis (Crotalus sp.),\n\n(Micrurus sp.).\n\nFalsas-corais (Erythrolamprus a\n\nJararacas (Bothrops sp.),\n\nSuaçuboias (Corallus hortulanus),\n\nesculapii).\n\nSucuris (Eunectus murinus).\n\nSurucucus (Lachesis sp.)."
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/cobras/pagina-009.jpg",
+              "text": "Dizendo isso, o sapo se calou momentanea- mente e passou a refl etir sobre as conversas que ouvia na casa de Yara. Ficou pensando como a na- tureza é rica e como todas as espécies são impor- tantes para manter o equilíbrio ecológico.\n\nImpaciente com a pausa de Cururu, a cobra sibilou rispidamente:\n\n— Antes que minha fome volte, responda-me: Como você é capaz de saber se uma de nós é peçonhenta?"
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/cobras/pagina-010.jpg",
+              "text": "— A melhor forma de saber é sair correndo! Vocês, cobras, são muito traiçoeiras!"
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/cobras/pagina-011.jpg",
+              "text": "E continuou: — E tem mais! No caso de vocês, tamanho não é documento. Geralmente, a concentração de veneno é maior nos fi lhotes do que nos adultos."
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/cobras/pagina-012.jpg",
+              "text": "— Mas... Se alguém for pica- do por uma cobra, o melhor a fazer é levar imediatamente essa pessoa a um hospital mais próximo."
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/cobras/pagina-013.jpg",
+              "text": "— Durante o caminho até o hospital, pro- cure manter o paciente deitado, para evitar, ao máximo, que a circulação do sangue aumente e, assim, o veneno se espalhe."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/cobras/pagina-014.jpg",
+              "text": "A cobra fi cou encantada com tudo o que ouviu:\n\n— Cururu, por agora, estou satisfeita com a sua lição. Vou poupá-lo a vida em retribuição. Você é um sapo de sorte.\n\n— Não, dona cobra. A sorte é sua. Sem minha lição, eu poderia ter sido sua última refeição."
+            }
+          ]
+        },
+        {
+          "id": "comparar-as-coisas",
+          "title": "Comparar as Coisas",
+          "source": "COMPARAR AS COISAS.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/comparar-as-coisas/pagina-003.jpg",
+              "text": "pequeno\n\ngrande"
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/comparar-as-coisas/pagina-004.jpg",
+              "text": "feliz triste"
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/comparar-as-coisas/pagina-005.jpg",
+              "text": "alto baixo"
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/comparar-as-coisas/pagina-006.jpg",
+              "text": "novo velho"
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/comparar-as-coisas/pagina-007.jpg",
+              "text": "vazio cheio"
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/comparar-as-coisas/pagina-008.jpg",
+              "text": "redondo quadrado"
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/comparar-as-coisas/pagina-009.jpg",
+              "text": "reto curvo"
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/comparar-as-coisas/pagina-010.jpg",
+              "text": "leve pesado"
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/comparar-as-coisas/pagina-011.jpg",
+              "text": "claro escuro"
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/comparar-as-coisas/pagina-012.jpg",
+              "text": "rápido lento"
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/comparar-as-coisas/pagina-013.jpg",
+              "text": "fi no grosso"
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/comparar-as-coisas/pagina-014.jpg",
+              "text": "quente frio"
+            }
+          ]
+        },
+        {
+          "id": "curupira",
+          "title": "Curupira",
+          "source": "CURUPIRA.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/curupira/pagina-003.jpg",
+              "text": "Os índios contam que na fl oresta vive um anãozinho travesso de cabelo cor de fogo e pés virados para trás.\n\nEssa criatura estranha é chamada de Curupira."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/curupira/pagina-004.jpg",
+              "text": "Amigo da natureza, é comumente visto montado em sua queixada e pas- sa os dias cuidando dos vegetais e dos animais. Quando uma tempestade se aproxima, por exemplo, ele sai avisando as árvores e os bichos para que todos se protejam dos raios e dos ventos."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/curupira/pagina-005.jpg",
+              "text": "Certa vez, um caçador estava perse- guindo um macaco que brincava com seus dois fi lhotinhos."
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/curupira/pagina-006.jpg",
+              "text": "Curupira, percebendo a intenção do inimigo, começou a andar, deixando bem visíveis as pegadas invertidas."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/curupira/pagina-007.jpg",
+              "text": "Olhando aquelas marcas no chão, o homem se interessou:\n\n— Parece que os índios passaram por aqui. Vou atrás, porque eles sabem as melhores localidades para caça.\n\nDepois de muito andar, ele foi atraído por uma bela canção."
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/curupira/pagina-008.jpg",
+              "text": "Na verdade, era o Curupira cantando, e aquela voz conduziu o caçador até a armadilha."
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/curupira/pagina-009.jpg",
+              "text": "O guardião da fl oresta se aproximou do buraco e ouviu o grito do prisioneiro:\n\n— Por favor, tire-me daqui!"
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/curupira/pagina-010.jpg",
+              "text": "— Você queria aprisionar os ma- caquinhos. E agora é você que está preso! Bem feito!"
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/curupira/pagina-011.jpg",
+              "text": "O caçador, então, fi cou muito en- vergonhado e triste, e Curupira se co- moveu:\n\n— Não precisa chorar. Vou libertá-lo. Antes, prometa-me que, de hoje em diante, você vai respeitar os fi lhotes dos animais.\n\n— Eu prometo! Eu prometo!"
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/curupira/pagina-012.jpg",
+              "text": "Diante do aventureiro já livre, o ruivinho anunciou:\n\n— Agora vá e não se esqueça do seu compromisso."
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/curupira/pagina-013.jpg",
+              "text": "O caçador, que fi cou realmente arre- pendido, passou a proteger os fi lhotes dos animais."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/curupira/pagina-014.jpg",
+              "text": "E Curupira fi cou feliz, porque aquele homem cumpriu a promessa."
+            }
+          ]
+        },
+        {
+          "id": "joao-de-barro",
+          "title": "João-de-Barro",
+          "source": "JOAO DE BARRO.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/joao-de-barro/pagina-003.jpg",
+              "text": "Era uma vez um índio chamado Jaebé, que se apaixonou pela fi lha do chefe de sua tribo."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/joao-de-barro/pagina-004.jpg",
+              "text": "Certa vez, o rapaz aproximou-se do líder indígena e revelou seus sentimentos. O pai, surpreso com aquela declaração, comentou:"
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/joao-de-barro/pagina-005.jpg",
+              "text": "— Para se casar, você precisa me dar uma prova de que é um homem bom."
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/joao-de-barro/pagina-006.jpg",
+              "text": "— A maior prova que posso dar é o meu amor!\n\nO velho índio apreciou a respos- ta, mas achou o jovem atrevido. O pa- triarca fi cou alguns segundos a pensar e afi rmou:"
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/joao-de-barro/pagina-007.jpg",
+              "text": "— O último pretendente se subme- teu a um jejum de seis dias, mas não resistiu à prova."
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/joao-de-barro/pagina-008.jpg",
+              "text": "Então, Jaebé declarou que fi caria sem comer durante doze dias. Logo em seguida, conforme o costume, o jovem foi enrolado em um couro de anta, da cor do barro."
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/joao-de-barro/pagina-009.jpg",
+              "text": "No sétimo dia, a índia, que amava o cora- joso rapaz, pediu ao pai que não o deixasse morrer. E o velho respondeu:\n\n— Permita que ele cumpra a promessa."
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/joao-de-barro/pagina-010.jpg",
+              "text": "No décimo segundo dia, o chefe deter- minou que desenrolassem lentamente o couro que envolvia o rapaz."
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/joao-de-barro/pagina-011.jpg",
+              "text": "Concluído o cuidadoso trabalho, o jovem deu um pulo, começou a cantar diante de sua amada e se transformou em um belo pássaro, que recebeu o nome de joão-de-barro."
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/joao-de-barro/pagina-012.jpg",
+              "text": "Logo em seguida, a índia tam- bém se transformou em ave, e os dois voaram fl oresta adentro."
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/joao-de-barro/pagina-013.jpg",
+              "text": "Nunca mais aqueles jovens foram vistos novamente..."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/joao-de-barro/pagina-014.jpg",
+              "text": "Daquele dia em diante, dizem os índios, dois passarinhos passaram a acordar a tribo com uma suave melodia."
+            }
+          ]
+        },
+        {
+          "id": "joao-e-maria",
+          "title": "João e Maria",
+          "source": "JOAO E MARIA.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/joao-e-maria/pagina-003.jpg",
+              "text": "Era uma vez dois irmãos: João e Maria. Eles gostavam de passear pela fl oresta para colher fl ores. Antes de saírem, a mãe sempre trazia um punhado de pedrinhas brancas e dizia:\n\n— Levem e espalhem pelo caminho. De- pois, voltem recolhendo as pedrinhas. As- sim, não haverá perigo de vocês se perde- rem. Vão com Deus!"
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/joao-e-maria/pagina-004.jpg",
+              "text": "Naquela manhã, porém, a mãe não encontrou as pedrinhas e entregou aos fi lhos um punhado de miolo de pão. João e Maria se despediram da mãe e do pai e foram contentes pelo caminho, cantando, observan- do as árvores e o céu, fazendo bolinhas com o miolo de pão..."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/joao-e-maria/pagina-005.jpg",
+              "text": "Quando resolveram voltar para casa, perceberam uma coisa estranha: as bolinhas desapareceram. Como isso pode ter acontecido? De repente, avis- taram um pássaro carregando no bico um miolinho de pão. Neste momento, os dois perceberam que estavam perdidos..."
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/joao-e-maria/pagina-006.jpg",
+              "text": "João e Maria caminharam o dia inteiro. E, quando o sol já ia se pondo, avistaram uma casinha."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/joao-e-maria/pagina-007.jpg",
+              "text": "Era uma casa engraçada, toda feita de bolos, biscoitos e pão de ló. As telhas eram feitas de chocolate, e as fl ores do jardim, de caramelos, balas e docinhos. João e Maria comeram bastante, até que ouviram uma voz rouca e arrepiante:\n\nGata, jumento, Pé de alfacinha. Quem está comendo\n\nA minha casinha?"
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/joao-e-maria/pagina-008.jpg",
+              "text": "João e Maria tomaram um susto! E a velha disse:\n\n— Entrem, entrem, lindas crianças! Vou alimentar e aquecer vocês!"
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/joao-e-maria/pagina-009.jpg",
+              "text": "Mas as aparências enganam. Na verdade, a velha era uma bruxa, que adorava devorar crianças. Ela prendeu João numa gaiola e pôs a menina para trabalhar. O plano da bruxa era engordar João e comê-lo primeiro.\n\nTodos os dias, a bruxa, que não enxerga- va bem, dizia:\n\nMostre o dedinho, menino. Quero saber se está gordinho. Vou assar você com temperos fi nos.\n\nNão sobrará nem um bocadinho."
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/joao-e-maria/pagina-010.jpg",
+              "text": "Entretanto, João estendia um pequeno osso de galinha, e a bruxa fi cava furiosa ao sentir que o menino não engordava. Depois de um mês, ela decidiu que ia as- sar João de qualquer jeito."
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/joao-e-maria/pagina-011.jpg",
+              "text": "Quando a bruxa se abaixou, para ver se o forno já estava preparado, Maria encheu-se de coragem e empurrou-a com todas as forças. Depois trancou a porta do forno e correu para libertar João. A bruxa gritava, mas as crianças só pensavam em se salvar."
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/joao-e-maria/pagina-012.jpg",
+              "text": "Estavam saindo da casa, quando viram um enorme baú e encontraram um te- souro! Encheram dois sacos com moedas de ouro e com pedras preciosas e corre- ram fl oresta adentro.\n\nEm casa, seus pais estavam na cozinha, chorando e rezando pelos fi lhos, que se perderam."
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/joao-e-maria/pagina-013.jpg",
+              "text": "Ao entardecer, João e Maria chega- ram cansados, mas felizes, e voaram no colo dos pais. O encontro virou uma fes- ta, com muitos beijos e abraços. Logo depois, os pais encontraram os sacos jogados na porta da cozinha. Abrindo-os, fi caram admirados com toda aquela riqueza."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/joao-e-maria/pagina-014.jpg",
+              "text": "Na manhã seguinte, João e Maria contaram aos pais, em detalhes, tudo o que aconteceu: o miolo de pão, os pas- sarinhos, a bruxa, a fuga e o tesouro."
+            }
+          ]
+        },
+        {
+          "id": "joao-e-o-pe-de-feijao",
+          "title": "João e o Pé de Feijão",
+          "source": "JOAO E O PE DE FEIJAO.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/joao-e-o-pe-de-feijao/pagina-003.jpg",
+              "text": "Era uma vez uma viúva e seu úni- co fi lho, João. Viviam na roça, numa casinha bem simples.\n\nEnfrentavam tempos difíceis, já que os dois não tinham dinheiro para com- prar comida.\n\n— Querido, acabou o arroz, o feijão e todos os mantimentos. Pegue a nos- sa vaquinha, vá até a cidade e venda o único bem que ainda temos."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/joao-e-o-pe-de-feijao/pagina-004.jpg",
+              "text": "João fi cou bem triste, mas não havia outro jeito de se alimentarem. No caminho, ele conheceu um homem que lhe fez a se- guinte proposta:\n\n— Criança, dê-me a sua vaquinha, que lhe dou estes sete grãos de feijão. É uma boa troca, porque são mágicos."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/joao-e-o-pe-de-feijao/pagina-005.jpg",
+              "text": "O menino acreditou, fez a troca e voltou para casa com as sementes.\n\nQuando a mãe descobriu o que havia acontecido, fi cou furiosa e jogou os feijões pela janela.\n\nNaquele mesmo dia, os dois foram dormir com fome, pois já não tinham nada para comer."
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/joao-e-o-pe-de-feijao/pagina-006.jpg",
+              "text": "Pela manhã, após o galo cantar, João se levantou, olhou pela janela do quarto e viu uma enorme árvore, que antes não existia no quintal.\n\nO menino correu até lá. Os grãos germi- naram, e ali nascera um enorme pé de feijão.\n\nO tronco era espesso; as raízes eram gros- sas; e os galhos se entrelaçavam."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/joao-e-o-pe-de-feijao/pagina-007.jpg",
+              "text": "Olhou para cima e avistou que a planta ia até o céu. Ele não podia acreditar... Criou coragem e decidiu subir. Foi escalando, es- calando, até as nuvens, onde encontrou um bonito castelo. Nele, morava uma gigante, que, ao ver João, pegou-o com suas mãos enormes.\n\n— O que faz aqui, criança pequenina?"
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/joao-e-o-pe-de-feijao/pagina-008.jpg",
+              "text": "Sem esperar a resposta, a mulherona re- solveu escondê-lo dentro do açucareiro.\n\nTum, tum, tum... Eram os passos do gi- gante malvado, que foi logo perguntando:"
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/joao-e-o-pe-de-feijao/pagina-009.jpg",
+              "text": "— Que cheiro é esse? Estou com fome, muita fome!\n\nO gigante farejou por todos os cantos da cozinha, mas não achou o menino."
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/joao-e-o-pe-de-feijao/pagina-010.jpg",
+              "text": "— Meu senhor, sente-se à mesa, pois preparei maçãs e carne assada com batatas, o seu prato favorito.\n\nEnquanto comia, o guloso ordenava: — Galinha, bote os ovos de ouro! Harpa encantada, toque uma suave melodia!"
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/joao-e-o-pe-de-feijao/pagina-011.jpg",
+              "text": "Depois da refeição, ele caiu em um sono profundo.\n\nApós ouvir tudo de dentro do recipiente, João resolveu escapulir e salvar as prisioneiras."
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/joao-e-o-pe-de-feijao/pagina-012.jpg",
+              "text": "No entanto, assustadas, a galinha cacarejou bem alto, e a harpa tocou um som estridente. Com isso, o gran- dalhão acordou. Nessa hora, João, que era muito esperto, fugiu, levando-as debaixo dos braços. O gigante foi atrás, mas não conseguiu alcançá-lo."
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/joao-e-o-pe-de-feijao/pagina-013.jpg",
+              "text": "João chegou ao pé de feijão e desceu rapidamente, deslizando e gritando por so- corro. A mãe, muito preocupada, já o espe- rava e, assim que se encontrou com o fi lho, cortou a árvore.\n\nEntão o menino contou toda a história."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/joao-e-o-pe-de-feijao/pagina-014.jpg",
+              "text": "Daquele dia em diante, a família passou a cuidar dos novos amigos. E, toda manhã, como forma de gratidão, a harpa tocava uma bela melodia, e a galinha presenteava o lar com ovos de ouro."
+            }
+          ]
+        },
+        {
+          "id": "joao-magrelo",
+          "title": "João Magrelo",
+          "source": "JOAO MAGRELO.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/joao-magrelo/pagina-003.jpg",
+              "text": "Era uma vez uma princesa chamada Letícia, que vivia muito triste. Na ten- tativa de encontrar uma solução, o rei lançou um desafi o:\n\n— Quem fi zer a minha fi lha sorrir, ganhará duzentas moedas de ouro."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/joao-magrelo/pagina-004.jpg",
+              "text": "Vários candidatos se apresentaram, fazendo malabarismos e contando as mais engraçadas histórias. Mas a princesa continuava triste."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/joao-magrelo/pagina-005.jpg",
+              "text": "Já estava entardecendo, quando en- trou, no salão real, o último candidato. Antes que ele pudesse iniciar as suas mágicas, a princesa arregalou os olhos e começou a rir. Todos fi caram admira- dos, principalmente o seu pai:\n\n— Que bom ver você feliz, minha fi lha. O que fez você sorrir?"
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/joao-magrelo/pagina-006.jpg",
+              "text": "— Papai, eu nunca vi um homem tão magro assim!\n\nJoão Magrelo, como fi cou conheci- do desde então, recebeu as moedas de ouro. Mas Letícia gostou tanto do rapaz que resolveu casar-se com ele.\n\nO rei fi cou muito contrariado."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/joao-magrelo/pagina-007.jpg",
+              "text": "— Casar-se com esse magrelo? Eu respeito a sua vontade, minha fi lha. Porém, não quero que vocês morem no meu reino! Procurem uma terra distante, bem distante, e fi quem por lá!\n\nE foi isso que aconteceu. Eles se casaram e foram viver longe, bem longe, do outro lado do mar..."
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/joao-magrelo/pagina-008.jpg",
+              "text": "Durante a viagem, João explicou que era um mágico muito famoso em seu reino. A princesa duvidou e pediu-lhe um frango assado com batatas. E zás! Apareceu uma bandeja com a refeição. Eles comeram tudo, e a viagem prosse- guiu por muitos dias..."
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/joao-magrelo/pagina-009.jpg",
+              "text": "Quando desembarcaram, João solicitou um transporte. E zás! Surgiu uma carrua- gem. Mais adiante, pediu uma residên- cia. E zás! Fez-se um belo palácio, onde viveram felizes e tiveram seis fi lhos."
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/joao-magrelo/pagina-010.jpg",
+              "text": "Entretanto, depois de um tempo, Letícia voltou a fi car triste, muito triste. Seu marido, então, lançou um desafi o:\n\n— Quem fi zer a minha esposa sorrir, ganhará mil moedas de ouro."
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/joao-magrelo/pagina-011.jpg",
+              "text": "Vários candidatos se apresentaram, fa- zendo malabarismos e contorcionismos, cantando, declamando poesias e contando anedotas. Mas a princesa continuava triste…"
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/joao-magrelo/pagina-012.jpg",
+              "text": "De repente, entrou no salão um homem maltrapilho, que, apoiando-se numa ben- gala, andava com difi culdade. Quando Letícia levantou os olhos para observar aquele velho, sorriu imediatamente e cor- reu para abraçá-lo:\n\n— Papai! Meu querido pai! E Letícia perguntou: — Como chegou aqui?"
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/joao-magrelo/pagina-013.jpg",
+              "text": "— Eu resolvi partir à sua procura. Quinze dias depois, uma tempesta- de fez com que a minha caravela perdesse o rumo e encalhasse numa praia deserta. Eu saí andando e avistei este belo palácio. Foi Deus que me trouxe até aqui para pedir perdão a vocês."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/joao-magrelo/pagina-014.jpg",
+              "text": "Naquele momento, Letícia, João e o rei se abraçaram. Logo em seguida, vieram os netos, que quase derrubaram o avô com tantos beijos.\n\nPara comemorar esse maravilhoso en- contro, foram doze dias de festa no reino de João Magrelo."
+            }
+          ]
+        },
+        {
+          "id": "microbios",
+          "title": "Micróbios",
+          "source": "MICROBIOS.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/microbios/pagina-003.jpg",
+              "text": "Há dias, Yara só pensava no piquenique que faria com sua família. Iriam para um lago onde poderiam brincar. Lá existiam muitos pássaros, borboletas, mata preservada e até uma pequena cachoeira.\n\nAo chegarem, foi com seu pai nadar e conhecer outras crianças."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/microbios/pagina-004.jpg",
+              "text": "Depois, pegou o baldinho, encheu-o de água e começou a fazer uma escultura, usando terra molhada.\n\nDistraída, removia o solo, quando, de repente, escutou um som que vinha de dentro do balde:\n\n— Ei, Yara! Sou eu, a Gotinha."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/microbios/pagina-005.jpg",
+              "text": "— Oi, Gotinha! Que bom que você veio! O nos- so piquenique está muito animado. Daqui a pou- co vamos lanchar.\n\n— Hum... A hora do lanche. Isso dá água na boca!\n\n— Por falar em água, estou com sede. — Hoje está quente. É bom você se hidratar bem, Yara. Pegue a garrafa lá na cesta. Seus pais trouxeram água de casa, fresquinha, direto do fi l- tro.\n\n— Como você sabe, Gotinha? — Eu acompanhei os preparativos. E eu co- nheço o fi ltro da sua casa. Ele é ótimo!\n\n— Ótimo? Por quê? — O fi ltro é ótimo porque tira da água as im- purezas, as sujeirinhas que fazem muito mal à saúde."
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/microbios/pagina-006.jpg",
+              "text": "— Você tem razão, Gotinha! A água do nos- so fi ltro é uma delícia!\n\n— E eu vi também que seus pais trouxeram verduras, legumes e frutas para o lanche.\n\n— Puxa vida! Você acompanhou bem os preparativos.\n\n— E eu vi que eles lavaram muito bem os alimentos. Isso também é muito bom para a saúde."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/microbios/pagina-007.jpg",
+              "text": "— E eu ajudei a lavar também! — Parabéns! É preciso lavar bem os ali- mentos para tirar aquelas impurezas. Na ver- dade, essas sujeirinhas incluem seres muito pequenos, tão pequenos que só podem ser vistos por meio de um microscópio. Por isso eles se chamam “micróbios”."
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/microbios/pagina-008.jpg",
+              "text": "— Puxa vida! São tão pequenos assim? — Pequeniníssimos! — E fazem muito mal? — Fazem muitíssimo mal, Yara! Justa- mente por serem tão miudinhos, eles en- tram no nosso corpo, podendo causar mui- tas doenças. Doenças graves, gravíssimas!\n\n— Ai, ai, ai. Só de imaginar essas doenças, já me dá um faniquito."
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/microbios/pagina-009.jpg",
+              "text": "— Não precisa fi car com faniquito, Yara. Os cientistas pesquisam esses seres mi- croscópicos há muitos e muitos anos. Existem remédios para muitas dessas doenças."
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/microbios/pagina-010.jpg",
+              "text": "— Papai já me levou ao médico uma vez, e eu precisei tomar remédio.\n\n— Seus pais amam você, Yara. Eles estão sempre atentos. Eu me lembro... Foi aquela vez quando você teve dor de barriga.\n\n— Como você sabe? — Eu sempre estou por perto, Yara. Você não repara?\n\n— Desculpe-me, Gotinha. Vou passar a re- parar.\n\n— Quando você lava as mãos, por exemplo, eu estou lá pertinho de você. Lavar as mãos é muito bom para a saúde também.\n\n— Lavar as mãos? Saúde? O que uma coisa tem a ver com outra?\n\n— Quando você pega os objetos ou mexe\n\n— Quando você pega os objetos ou mexe a terra, as suas mãos podem fi car cheias de micróbios."
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/microbios/pagina-011.jpg",
+              "text": "— Ah... Agora entendi! — Por isso, é importante lavar as mãos várias vezes ao dia: antes das refeições; depois de ir ao banheiro; antes de comer uma fruta; ao chegar da rua; depois de andar de bicicleta, de jogar bola..."
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/microbios/pagina-012.jpg",
+              "text": "— Tudo isso, Gotinha? Será que eu vou me lembrar de lavar as mãos tantas vezes assim?\n\n— É claro que sim, Yara! — Como você sabe? — É só você se lembrar de como é bom ter saúde para brincar, passear, nadar, ir à escola, visitar os avós, os tios, os amigos…\n\n— Fazer piquenique! — Isso! E a saúde depende dessas coisas simples do dia a dia: beber água fi ltrada, lavar os alimentos, lavar as mãos..."
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/microbios/pagina-013.jpg",
+              "text": "— Você tem razão, Gotinha. Acho que eu não vou me esquecer dessas três coisas: beber água fi ltrada, lavar os ali- mentos e lavar as mãos.\n\n— Mas a água não é importante só para essas três coisas, Yara.\n\n— É... Tem a hora do banho… — Isso. O banho também é uma fon- te de saúde.\n\n— O que mais? — As roupas podem carregar aquelas sujeirinhas. Por isso, elas precisam ser lavadas.\n\n— Meu pai costuma lavar o chão da cozinha.\n\n— E sua mãe costuma lavar as cor- tinas dos quartos e da sala. Assim eles fazem com que a quantidade de mi- cróbios seja pequena para que você fi que mais protegida!"
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/microbios/pagina-014.jpg",
+              "text": "— Como é que pode, Gotinha? Você sabe tudo sobre o que acontece lá em casa?\n\n— Como é que pode, Gotinha? Você sabe de tudo que acontece lá em casa? — É claro, Yara. Eu sou a Gotinha. Você se esque- ceu? Eu sou água! Estou o tempo todo presente em sua vida e na vida de seus pais. Eu desejo a vocês muita saúde e muitas felicidades!\n\n— É claro, Yara. Eu sou a Gotinha. Você se esqueceu? Eu sou água! Estou o tempo todo presente em sua vida e na vida de seus pais. Eu desejo a vocês muita saúde e muitas feli- cidades!"
+            }
+          ]
+        },
+        {
+          "id": "o-alfaiate-valente",
+          "title": "O Alfaiate Valente",
+          "source": "O ALFAIATE VALENTE.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/o-alfaiate-valente/pagina-003.jpg",
+              "text": "Em certa manhã, um alfaiate passou geleia no pão e foi terminar seu trabalho. Quando retornou, encontrou várias moscas sobre seu lanche.\n\nIndignado, pegou um pano e o atirou con- tra os insetos, matando sete dos atrevidos. Orgulhoso de sua bravura, costurou um cinto, onde bordou em letras garrafais: “Mato sete com um golpe só”."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/o-alfaiate-valente/pagina-004.jpg",
+              "text": "Como seu ateliê era muito pequeno para heroísmos, desejou aventurar-se pelo mun- do. Então, colocou uma fatia de queijo no bol- so e, ao abrir a porta, viu um pássaro, que es- tava preso em um arbusto. Salvou o animal e o levou na algibeira."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/o-alfaiate-valente/pagina-005.jpg",
+              "text": "Já a caminhar, encontrou um gigante sen- tado na colina. Destemido, o artesão gritou:\n\n— Deseja me acompanhar? E apontou para o bordado amarrado na cintura: “Mato sete com um golpe só”.\n\nIrritado, o homenzarrão pegou uma pedra e a esfarelou entre as mãos. O rapaz riu e co- mentou:\n\n— Isso é moleza!"
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/o-alfaiate-valente/pagina-006.jpg",
+              "text": "Assim, retirou o queijo da bolsa e o esmagou sem demonstrar difi culdade. Confuso, o gigante pegou outra pedra e a arremessou tão longe que sumiu de vista. Logo em seguida, disse:\n\n— Faça isso, se puder! Então, o rapaz apanhou seu pássaro e o jogou no ar. A ave voou para longe e não voltou."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/o-alfaiate-valente/pagina-007.jpg",
+              "text": "Impressionado, o gigante convidou o al- faiate para dormir em sua casa, a fi m de destruí-lo. Dessa forma, no meio da noi- te, deu golpes contra a cama do visitante. Contudo, este havia colocado alguns objetos sob as cobertas e se escondido."
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/o-alfaiate-valente/pagina-008.jpg",
+              "text": "Ao acordar, o gigante se deparou com o rapaz a fi tá-lo com cara de poucos amigos. E saiu corren- do, sentindo-se ameaçado pelo alfaiate, que, além de astuto, era mesmo corajoso."
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/o-alfaiate-valente/pagina-009.jpg",
+              "text": "A notícia de que um gigante fugira de um homem tão pequeno se espalhou. O rei, impressionado, prometeu que, se o rapaz se livrasse dos dois terríveis gigantes que apavoravam seus súditos, daria-lhe terras e a mão da princesa em casamento."
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/o-alfaiate-valente/pagina-010.jpg",
+              "text": "Sem delongas, o alfaiate encontrou os gi- gantes, que cochilavam. Apanhou pedras e as atirou contra um dos grandalhões, que acordou raivoso e golpeou o companheiro, dando início à discussão:\n\n— Se me atingir novamente, não respon- derei por mim!\n\n— O que pensa estar fazendo?! Esbravejaram, mas voltaram a dormir."
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/o-alfaiate-valente/pagina-011.jpg",
+              "text": "No entanto, o alfaiate desta vez atingiu a cabeça do outro gigante, que, enfureci- do, começou uma luta muito sangrenta, da qual não restaram sobreviventes.\n\nVitorioso, o rapaz voltou ao palácio. Mas o rei lhe transmitiu outra missão, na esperança de que o pobre homem fosse morto: trazer o chifre do arisco unicórnio."
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/o-alfaiate-valente/pagina-012.jpg",
+              "text": "Já na fl oresta, o alfaiate encontrou o unicórnio, colocou-se em frente a uma ár- vore e atiçou o animal, que galopeou em sua direção. No último instante, o jovem pulou para o lado, e o chifre do unicórnio fi cou preso no tronco. Agilmente, o rapaz serrou o corno e retornou.\n\nSurpreso, o rei fi ngiu satisfação e hospe- dou o homenzinho até o dia do suposto casamento."
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/o-alfaiate-valente/pagina-013.jpg",
+              "text": "Depois, chamou alguns soldados e orde- nou que levassem o artesão para a cela mais fria do calabouço. Porém, a princesa escutou a conversa e avisou o alfaiate, que, quando ouviu os passos dos soldados se aproximando, protestou bem alto:\n\n— Eu já matei sete com um golpe só! Afu- gentei um gigante! Matei outros dois! Cortei o chifre do unicórnio! E, agora, estou pensando no que fazer com os fracotes que vêm ao meu encontro."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/o-alfaiate-valente/pagina-014.jpg",
+              "text": "Ouvindo isso, os soldados fugiram apreensivos. E, já conformado, o rei cumpriu com sua palavra, celebrando o casamento e entregando as terras como dote — prêmio mais que merecido para o intrépido rapaz que matava sete com um golpe só."
+            }
+          ]
+        },
+        {
+          "id": "o-corvo-e-o-jarro",
+          "title": "O Corvo e o Jarro",
+          "source": "O CORVO E O JARRO E OUTRAS HISTORIAS.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/o-corvo-e-o-jarro/pagina-003.jpg",
+              "text": "O Corvo e o Jarro\n\nEm um dia ensolarado, o Corvo avis- tou um jarro. Pousou e colocou o bico dentro do recipiente, ao constatar que havia sobrado um pouco de água no fundo. Tentou bebê-la, alongando o pescoço, mas não conseguiu."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/o-corvo-e-o-jarro/pagina-004.jpg",
+              "text": "Sedento, imaginou uma forma de alcançar o precioso líquido: coletou várias pedrinhas e as jogou dentro do jarro. Com alegria, percebeu que a água subiu até a borda.\n\nO Corvo, então, matou a sede e alçou voo."
+            }
+          ]
+        },
+        {
+          "id": "o-leao-e-o-mosquito",
+          "title": "O Leão e o Mosquito",
+          "source": "O CORVO E O JARRO E OUTRAS HISTORIAS.pdf",
+          "pages": [
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/o-leao-e-o-mosquito/pagina-005.jpg",
+              "text": "O Leão e o Mosquito\n\nO Leão ia de um lugar a outro e balançava a juba, mas o Mosquito não parava de incomodá-lo. Além das fer- roadas, o zum-zum-zum parecia não ter fi m. O inseto, para piorar a situação, provocou a fera:\n\n— Eu não tenho medo do rei da selva!"
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/o-leao-e-o-mosquito/pagina-006.jpg",
+              "text": "Mal acabou de falar, iniciou um voo rasante e picou o focinho do grande animal, que, indignado, deu mordidas no ar. No desespero, o felino passou a se machucar com as próprias garras.\n\nO pernilongo intensifi cou os ataques com o seu zum-zum-zum… O Leão ur- rou e, exausto, rendeu-se."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/o-leao-e-o-mosquito/pagina-007.jpg",
+              "text": "O Mosquito foi embora, dizendo a to- dos que havia derrotado o mais temível predador da fl oresta. Porém o orgulho- so, distraído com a glória, acabou preso em uma teia de aranha."
+            }
+          ]
+        },
+        {
+          "id": "a-ra-e-o-touro",
+          "title": "A Rã e o Touro",
+          "source": "O CORVO E O JARRO E OUTRAS HISTORIAS.pdf",
+          "pages": [
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/a-ra-e-o-touro/pagina-008.jpg",
+              "text": "A Rã e o Touro\n\nUma Rã boiava na lagoa, quando avis- tou um Touro. Tomada pela inveja, re- solveu que iria se encher de ar para fi car do tamanho daquele belo animal."
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/a-ra-e-o-touro/pagina-009.jpg",
+              "text": "Depois de inspirar algumas vezes, perguntou às amigas se havia atingi- do as dimensões do Touro. Elas riram e responderam que não."
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/a-ra-e-o-touro/pagina-010.jpg",
+              "text": "A Rã tornou a inspirar sem parar. Seu corpo foi crescendo, crescendo, inchan- do, inchando, até explodir. Bum!"
+            }
+          ]
+        },
+        {
+          "id": "a-formiga-e-a-pomba",
+          "title": "A Formiga e a Pomba",
+          "source": "O CORVO E O JARRO E OUTRAS HISTORIAS.pdf",
+          "pages": [
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/a-formiga-e-a-pomba/pagina-011.jpg",
+              "text": "A Formiga e a Pomba\n\nA Formiga tentou atravessar o rio em cima de um galho fl utuante. Tudo cor- ria bem, mas uma forte correnteza nau- fragou sua embarcação."
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/a-formiga-e-a-pomba/pagina-012.jpg",
+              "text": "Porém, uma Pomba, ao ver aque- la afl ição, lançou uma folha para a po- brezinha, que conseguiu navegar, até alcançar a margem."
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/a-formiga-e-a-pomba/pagina-013.jpg",
+              "text": "Já com as seis patas em solo fi rme, a pequenina percebeu que um Caçador estava prestes a capturar a Pomba."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/a-formiga-e-a-pomba/pagina-014.jpg",
+              "text": "Imediatamente, a Formiga convo- cou suas companheiras. E o pequeno exército atacou os pés do homem, que fugiu afl ito, cheio de picadas.\n\nA Pomba voou agradecida: — Querida amiga, muito obrigada!"
+            }
+          ]
+        },
+        {
+          "id": "o-flautista-de-hamelin",
+          "title": "O Flautista de Hamelin",
+          "source": "O FLAUTISTA DE HAMELIN.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/o-flautista-de-hamelin/pagina-003.jpg",
+              "text": "Há muitos anos, a rica cidade de Hamelin prosperava com seu comércio de grãos, banhada por um caudaloso rio. Isso atraiu muitos moradores e fomentou tanto a construção de moinhos como a abertura de confeitarias.\n\nOs celeiros estavam cheios de milho, tri- go e cevada. Mas sabe o que aconteceu?"
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/o-flautista-de-hamelin/pagina-004.jpg",
+              "text": "Como os habitantes não se preocu- pavam muito com a limpeza, não tar- dou para que as ruas fossem tomadas por ratos. Eram tantos que não se podia mais assar um bolo, tomar um banho ou conversar com os amigos longe da indesejável companhia."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/o-flautista-de-hamelin/pagina-005.jpg",
+              "text": "Afl itos, todos exigiam providências do prefeito. Porém, nada se fazia. Foi quando decidiram cavar um buraco, onde jogariam todo o lixo."
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/o-flautista-de-hamelin/pagina-006.jpg",
+              "text": "Mas logo os ratos passaram a se alimentar daqueles detritos. Das casas, não paravam de sair pequenos roedores, vermes e diver- sas espécies de parasitas."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/o-flautista-de-hamelin/pagina-007.jpg",
+              "text": "Que desespero! Parecia que a popu- lação seria devorada pelos bichos, que não paravam de se multiplicar. Por essa razão, os cidadãos saíram às ruas a gritar:\n\n— Sem ratos ou nada feito! Sem ratos ou sem prefeito!"
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/o-flautista-de-hamelin/pagina-008.jpg",
+              "text": "Com os protestos, a assembleia se reuniu às pressas. Depois de horas de discussão, os governantes decretaram estado de calami- dade pública. Como se isso não bastasse, ofereceram também mil moedas de ouro como recompensa a quem livrasse Hamelin dos roedores."
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/o-flautista-de-hamelin/pagina-009.jpg",
+              "text": "No outro dia, apareceu um jovem de olhos brilhantes, vestindo roupas colori- das. Ele visitou o porto e reconheceu os silos de milho e os montes de lixo. Andou até a praça central, pegou sua flauta e começou a tocar.\n\nÀ medida que caminhava e dançava, milhares de ratos o seguiam em fi las."
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/o-flautista-de-hamelin/pagina-010.jpg",
+              "text": "Chegando ao porto, o rapaz colocou um dedo na água e continuou a melo- dia. Isso foi o sufi ciente para fazer com que os bichos entrassem no rio e se afo- gassem.\n\nO músico então parou de tocar, e os bairros já podiam respirar novos ares."
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/o-flautista-de-hamelin/pagina-011.jpg",
+              "text": "Da varanda, o prefeito e seus auxiliares proferiam à multidão discur- sos que pareciam não ter fi m. Depois de ouvir as autoridades, o músico fi - nalmente pediu sua recompensa. De pronto, o governante zombou:"
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/o-flautista-de-hamelin/pagina-012.jpg",
+              "text": "— Mil moedas de ouro?! Como pode exigir tal quantia, sendo que o seu único feito foi tocar e dançar? Pagarei apenas quarenta. E se sinta satisfeito!\n\nCom sorriso no rosto, a população con- cordou com o prefeito. Menosprezado por todos, restou ao forasteiro sair em silêncio da cidade."
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/o-flautista-de-hamelin/pagina-013.jpg",
+              "text": "No dia seguinte, enquanto um banquete era servido ao povo, o jovem voltou com sua flauta e perguntou aos que estavam sentados:\n\n— Vocês duvidam que sou capaz de tra- zer os ratos de volta?"
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/o-flautista-de-hamelin/pagina-014.jpg",
+              "text": "É claro que ninguém duvidou. Então, o prefeito deu-lhe o valor integral da recom- pensa. Em seguida, convidou o fl autista a sentar-se à mesa, para comemorar a vitória de Hamelin sobre os ratos."
+            }
+          ]
+        },
+        {
+          "id": "o-gato-de-botas",
+          "title": "O Gato de Botas",
+          "source": "O GATO DE BOTAS.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/o-gato-de-botas/pagina-003.jpg",
+              "text": "Era uma vez um velho moleiro que tinha três fi lhos. Ao morrer, deixou, como herança, o moinho para o primogênito, um burrinho para o fi lho do meio e um gato para o caçula, que se pôs a chorar:\n\n— O que será de mim? Por que papai me deixou desamparado? Vou morrer de fome!"
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/o-gato-de-botas/pagina-004.jpg",
+              "text": "O felino, que ouvia tudo em silêncio, resolveu falar:\n\n— Não se preocupe! Peço apenas que compre para mim um par de botas e uma bolsa de couro. Então, provarei que sou mais útil que o moinho e o burro.\n\nSurpreso com a fi rmeza dessas pala- vras, o caçula contou as últimas moedas e saiu para adquirir as encomendas."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/o-gato-de-botas/pagina-005.jpg",
+              "text": "Logo que recebeu seus presentes, o gato dirigiu-se ao bosque, onde capturou duas codornas. Em seguida, entregou-as ao rei e disse que foram mimos do Marquês de Carabás — na verdade, um título inventado, para aproximar o rapaz do soberano.\n\nA estratégia continuou durante meses, deixando Sua Majestade cada dia mais curioso para conhecer o tal nobre."
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/o-gato-de-botas/pagina-006.jpg",
+              "text": "Em uma bela tarde, sabendo que o monarca e a princesa sairiam para pas- sear, o gato convidou o jovem para des- cansarem à margem do rio. Tiravam uma soneca, quando a carruagem real se aproximou. Sem pestanejar, o felino despertou seu proprietário e disse:\n\n— Se hoje você me escutar, traçará seu destino. Não se esqueça de que agora é o Marquês de Carabás! Retire suas roupas e entre logo no rio! O resto eu faço."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/o-gato-de-botas/pagina-007.jpg",
+              "text": "Enquanto o dono obedecia, o gato correu em direção à carruagem, gritan- do:\n\n— Socorro! Roubaram as roupas de meu senhor, o Marquês de Carabás!\n\nAo ouvir aquele nome, o rei ordenou que parassem. Inteirou-se do aconteci- do, determinou que providenciassem trajes para o rapaz e o convidou para entrar na carruagem."
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/o-gato-de-botas/pagina-008.jpg",
+              "text": "O gato, sorrateiramente, perguntou: — Vossa Majestade nos daria a honra de visitar o palácio do Marquês de Carabás?\n\nO rei aceitou o convite, e o gato foi na frente, pois anunciaria a chegada da família real. Na verdade, o felino saiu em direção às terras de um rico e mis- terioso ogro."
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/o-gato-de-botas/pagina-009.jpg",
+              "text": "Quando alcançou as propriedades do monstrengo, o astuto comunicou aos camponeses que ali trabalhavam:\n\n— O rei está chegando! Se não dis- serem que toda esta paisagem per- tence ao Marquês de Carabás, serão sentenciados à morte."
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/o-gato-de-botas/pagina-010.jpg",
+              "text": "Assim, quando o monarca pergun- tou de quem eram aqueles campos verdinhos, os lavradores proferiram:\n\n— Do nobre Marquês de Carabás! Mais adiante, o gato encontrou agricultores a colocar trigo em uma carroça e os advertiu:\n\n— O rei está a chegar! Se não disserem que todo este trigo per- tence ao Marquês de Carabás, serão condenados ao calabouço."
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/o-gato-de-botas/pagina-011.jpg",
+              "text": "Desse modo, quando o rei pergun- tou de quem eram aqueles grãos, responderam:\n\n— Do Marquês de Carabás! Assim, o gato continuou a correr, até alcançar o castelo do terrível ogro, que, ao vê-lo, indagou:\n\n— Quem é você? O que deseja em meus domínios?"
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/o-gato-de-botas/pagina-012.jpg",
+              "text": "— Sou o Gato de Botas, seu modesto servo! Ouvi dizer que o senhor possui poderes mágicos, mas não acreditei, pois só creio naquilo que vejo... Será que conseguiria me transformar em um leão?"
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/o-gato-de-botas/pagina-013.jpg",
+              "text": "Imediatamente, houve a metamor- fose, e o bichano emendou:\n\n— Nossa! Mas eu duvido que você consiga virar um ratinho!\n\nCheio de orgulho, o ogro se conver- teu em roedor. Sem perder tempo, o leão o comeu e, em seguida, voltou à forma natural."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/o-gato-de-botas/pagina-014.jpg",
+              "text": "Naquele momento, o rei chegara às portas do palácio e, impressionado com a riqueza e com a modéstia do jovem, ofereceu a mão da princesa em casa- mento. O Marquês de Carabás aceitou e foi muito feliz ao lado da esposa e do fi el escudeiro."
+            }
+          ]
+        },
+        {
+          "id": "o-grande-espetaculo",
+          "title": "O Grande Espetáculo",
+          "source": "O GRANDE ESPETACULO.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/o-grande-espetaculo/pagina-003.jpg",
+              "text": ""
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/o-grande-espetaculo/pagina-004.jpg",
+              "text": ""
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/o-grande-espetaculo/pagina-005.jpg",
+              "text": ""
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/o-grande-espetaculo/pagina-006.jpg",
+              "text": ""
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/o-grande-espetaculo/pagina-007.jpg",
+              "text": ""
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/o-grande-espetaculo/pagina-008.jpg",
+              "text": ""
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/o-grande-espetaculo/pagina-009.jpg",
+              "text": ""
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/o-grande-espetaculo/pagina-010.jpg",
+              "text": ""
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/o-grande-espetaculo/pagina-011.jpg",
+              "text": ""
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/o-grande-espetaculo/pagina-012.jpg",
+              "text": ""
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/o-grande-espetaculo/pagina-013.jpg",
+              "text": ""
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/o-grande-espetaculo/pagina-014.jpg",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "id": "o-jovem-gigante",
+          "title": "O Jovem Gigante",
+          "source": "O JOVEM GIGANTE.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/o-jovem-gigante/pagina-003.jpg",
+              "text": "Era uma vez um fi lho de campone- ses que não crescia mais do que sete centímetros. Um dia, como era habitu- al, o pai o levou para passear no campo. Uma forte ventania, entretanto, carregou o pequenino para bem longe, até a porta de um castelo."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/o-jovem-gigante/pagina-004.jpg",
+              "text": "Ali, um casal de gigantes passou a cuidar do menino, que cresceu rapi- damente e fi cou enorme. Passados três anos, levaram o rapaz para a fl o- resta, avistaram uma fi gueira e deter- minaram:\n\n— Arranque aquela árvore! O garoto conseguiu, mas com difi - culdade."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/o-jovem-gigante/pagina-005.jpg",
+              "text": "Dois anos depois, porém, voltou à mata e ergueu um jequitibá, como quem tira uma fl or do jardim.\n\nA partir desse dia, o jovem decidiu sair à procura dos pais. Quando encon- trou a casa de infância, abriu a porta e falou emocionado:"
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/o-jovem-gigante/pagina-006.jpg",
+              "text": "— Papai! Mamãe! Que saudade! Vejam como eu cresci!\n\nOs lavradores se espantaram: — Deve ser um engano... Você não é nos- so fi lho.\n\nMesmo assim, agindo com hospitali- dade, os moradores o convidaram para o almoço. O apetite do visitante parecia não ter fi m."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/o-jovem-gigante/pagina-007.jpg",
+              "text": "Foram servidos um porco, dez quilos de arroz, cinco quilos de feijão e quaren- ta batatas assadas. Concluída a longa refeição, o moço foi embora cabisbaixo, porque percebeu que seus pais não o reconheciam como verdadeiro fi lho."
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/o-jovem-gigante/pagina-008.jpg",
+              "text": "No dia seguinte, vagou pelas estradas, até encontrar um ferreiro, a quem pediu um emprego de ajudante."
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/o-jovem-gigante/pagina-009.jpg",
+              "text": "Após trabalhar muitas horas na for- ja, o gigante resolveu buscar outra ocupação. Agradeceu ao artífi ce, des- pediu-se e foi embora entristecido..."
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/o-jovem-gigante/pagina-010.jpg",
+              "text": "Pouco depois, deparou-se com um fazendeiro, pedindo-lhe um trabalho de camponês.\n\nApós bastante tempo lavrando a terra, o jovem resolveu procurar outro serviço. Agradeceu ao agricultor, cum- primentou-o e partiu desolado."
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/o-jovem-gigante/pagina-011.jpg",
+              "text": "Logo ao nascer do sol, achou um pa- deiro, que o contratou como auxiliar.\n\nNo dia seguinte, o patrão percebeu algo estranho:\n\n— Meu fi lho, por que você está tão triste?"
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/o-jovem-gigante/pagina-012.jpg",
+              "text": "E o pobrezinho contou a sua história: — Eu era uma criança muito pequena, cabia na palma da mão da minha mãe, e meu pai me colocava no bolso, para passear no campo. Certa vez, eu me perdi e fui cri- ado por gigantes, que me transformaram em um deles. Por causa disso, meus pais já não me reconhecem..."
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/o-jovem-gigante/pagina-013.jpg",
+              "text": "Ao escutar a narrativa, o padeiro se admirou, porque ele conhecia os pais e se lembrava daquele menininho minúsculo.\n\nRapidamente, o dono da padaria pe- diu que chamassem o casal..."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/o-jovem-gigante/pagina-014.jpg",
+              "text": "Diante do testemunho do padeiro, os pais, fi nalmente, acreditaram que ali estava o fi lho querido, há tanto tem- po perdido. A alegria tomou conta de todos, especialmente do jovem gi- gante. Eles nunca mais se separaram e viveram felizes para sempre."
+            }
+          ]
+        },
+        {
+          "id": "o-passaro-cativo",
+          "title": "O Pássaro Cativo",
+          "source": "O PASSARO CATIVO.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/o-passaro-cativo/pagina-003.jpg",
+              "text": "Armas, num galho de árvore, o alçapão; E, em breve, uma avezinha descuidada, Batendo as asas, cai na escravidão."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/o-passaro-cativo/pagina-004.jpg",
+              "text": "Dás-lhe então, por esplêndida morada, A gaiola dourada; Dás-lhe alpiste, e água fresca, e ovos, e tudo:"
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/o-passaro-cativo/pagina-005.jpg",
+              "text": "Por que é que, tendo tudo, há de fi car O passarinho mudo, Arrepiado e triste, sem cantar?"
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/o-passaro-cativo/pagina-006.jpg",
+              "text": "É que, criança, os pássaros não falam. Só gorjeando a sua dor exalam, Sem que os homens os possam entender;"
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/o-passaro-cativo/pagina-007.jpg",
+              "text": "Se os pássaros falassem, Talvez os teus ouvidos escutassem Este cativo pássaro dizer:"
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/o-passaro-cativo/pagina-008.jpg",
+              "text": "“Não quero o teu alpiste! Gosto mais do alimento que procuro Na mata livre em que a voar me viste;"
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/o-passaro-cativo/pagina-009.jpg",
+              "text": "Tenho água fresca num recanto escuro Da selva em que nasci; Da mata entre os verdores, Tenho frutos e fl ores, Sem precisar de ti!"
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/o-passaro-cativo/pagina-010.jpg",
+              "text": "Não quero a tua esplêndida gaiola! Pois nenhuma riqueza me consola De haver perdido aquilo que perdi…"
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/o-passaro-cativo/pagina-011.jpg",
+              "text": "Prefi ro o ninho humilde, construído De folhas secas, plácido, e escondido Entre os galhos das árvores amigas…"
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/o-passaro-cativo/pagina-012.jpg",
+              "text": "Solta-me ao vento e ao sol! Com que direito à escravidão me obrigas? Quero saudar as pombas do arrebol! Quero, ao cair da tarde, Entoar minhas tristíssimas cantigas!"
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/o-passaro-cativo/pagina-013.jpg",
+              "text": "Por que me prendes? Solta-me, covarde! Deus me deu por gaiola a imensidade: Não me roubes a minha liberdade… Quero voar! voar!...”"
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/o-passaro-cativo/pagina-014.jpg",
+              "text": "Estas coisas o pássaro diria, Se pudesse falar. E a tua alma, criança, tremeria, Vendo tanta afl ição: E a tua mão, tremendo, lhe abriria A porta da prisão..."
+            }
+          ]
+        },
+        {
+          "id": "o-passaro-encantado",
+          "title": "O Pássaro Encantado",
+          "source": "O PASSARO ENCANTADO.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/o-passaro-encantado/pagina-003.jpg",
+              "text": "Era uma vez uma rainha que deu à luz uma bela menina. O rei estava mui- to feliz com a chegada de sua primeira fi lha."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/o-passaro-encantado/pagina-004.jpg",
+              "text": "Sete dias depois do nascimento, uma bruxa roubou a criança do berço e a jo- gou no rio. Por um milagre, a princesinha não se afogou: fi cou boiando, e a corren- teza a levou embora."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/o-passaro-encantado/pagina-005.jpg",
+              "text": "Bem longe dali, um pescador resga- tou o bebê, levou-o para casa e o mos- trou à sua esposa. Eles decidiram cri- ar, com muito amor e carinho, aquele neném."
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/o-passaro-encantado/pagina-006.jpg",
+              "text": "E o tempo passou... No aniversário de quinze anos da jo- vem, o casal contou-lhe a verdade. Eles choraram e se abraçaram. No dia se- guinte, ela pediu permissão para procu- rar os pais."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/o-passaro-encantado/pagina-007.jpg",
+              "text": "Depois de caminhar muito, avistou uma senhora a pescar. Elas se cumpri- mentaram. Para surpresa da moça, a barqueira a levou até a outra margem do rio e, ao orientá-la, ainda lhe ofere- ceu um presente:"
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/o-passaro-encantado/pagina-008.jpg",
+              "text": "— Siga sempre pela trilha. Em algum momento, você vai encontrar um pás- saro pousado em uma grande pedra. Encoste, levemente, esta varinha no corpo dele."
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/o-passaro-encantado/pagina-009.jpg",
+              "text": "A jovem seguiu os conselhos e, olhan- do para todos os lados, caminhou com o coração batendo forte...\n\nEm uma curva, avistou a pedra na som- bra de uma grande árvore. Assim, encostou a varinha no pássaro e levou um belo susto. De repente, a ave se transformou em um príncipe, que anunciou:"
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/o-passaro-encantado/pagina-010.jpg",
+              "text": "— Ó donzela, obrigado por me liber- tar! Conheço seus pais e vou levá-la até eles.\n\nQuando entraram no castelo, o nobre convocou a rainha e o rei:\n\n— Eis a menina que desapareceu, misteriosamente, há quinze anos!"
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/o-passaro-encantado/pagina-011.jpg",
+              "text": "Os pais custaram a acreditar no que viam, mas o rosto da jovem trazia muitos traços da mãe. Era, verdadeiramente, a fi lha querida! Eles se abraçaram, e mui- tas lágrimas de alegria nasceram..."
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/o-passaro-encantado/pagina-012.jpg",
+              "text": "Antes que se iniciassem os preparati- vos para a grande festa, a princesa pediu:"
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/o-passaro-encantado/pagina-013.jpg",
+              "text": "— Preciso convidar o pescador e sua esposa. Foram eles que me criaram, durante todos esses anos, com muito amor e carinho."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/o-passaro-encantado/pagina-014.jpg",
+              "text": "Imediatamente, o rei mandou trazer os pais adotivos, que passaram a viver no castelo. A princesa casou-se com o príncipe. E todos foram felizes para sempre."
+            }
+          ]
+        },
+        {
+          "id": "o-patinho-feio",
+          "title": "O Patinho Feio",
+          "source": "O PATINHO FEIO.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/o-patinho-feio/pagina-003.jpg",
+              "text": "Em uma bonita manhã de outono, a pata Sofi a construiu seu ninho de gravetos perto do lago. Então passou a chocar. E, depois de trinta e três dias, cinco de seis ovos se quebraram, e os fi lhotinhos nasceram — todos belos e saudáveis."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/o-patinho-feio/pagina-004.jpg",
+              "text": "Sorrindo, a bicharada foi visitar a mamãe e os bebês:\n\n— Que lindos patinhos, tão ama- relinhos, já aprendendo a nadar. Sejam bem-vindos!"
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/o-patinho-feio/pagina-005.jpg",
+              "text": "Mas ainda havia um ovo, que não se abria.\n\n— Será que não vingará? — os ani- mais se perguntavam."
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/o-patinho-feio/pagina-006.jpg",
+              "text": "Preocupada e esperançosa, So- fi a continuou a chocar. Enfi m a casca trincou, e nasceu uma avezinha bem diferente, que não tinha a mesma cor e graciosidade de seus irmãos. A família achava isso estranho:\n\n— Quá-quá-quá!"
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/o-patinho-feio/pagina-007.jpg",
+              "text": "— Aquele patinho é cinzento! — Patinho desajeitado! — Patinho feio! O pobrezinho era sempre excluído, sentindo-se triste e solitário. De tanto sofrer, resolveu fugir."
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/o-patinho-feio/pagina-008.jpg",
+              "text": "Nadou durante todo o dia, em busca de um lar que o acolhesse. Já anoitecen- do, o patinho chegou a uma lagoa cheia de marrecos. Ele se aproximou e tentou se agrupar. Novamente zombaram dele:"
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/o-patinho-feio/pagina-009.jpg",
+              "text": "— Você não pertence à nossa família, pato feio, que não sabe mergulhar!"
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/o-patinho-feio/pagina-010.jpg",
+              "text": "Rejeitado, o patinho partiu. Não só nadou, como andou muito. Quando quase se abeirava de um rio, viu um bando de gansos fl utuando sobre as águas."
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/o-patinho-feio/pagina-011.jpg",
+              "text": "— Eles são cinzas e se parecem comi- go. Achei a minha família!\n\nMas os gansos o expulsaram com ruídos estridentes:\n\n— Não aceitamos estranhos em nos- so lar!"
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/o-patinho-feio/pagina-012.jpg",
+              "text": "No entanto, o patinho desprezado nunca desistia... Enquanto procurava, ia crescendo e se emplumando. Certo dia, encontrou uma grande lagoa, onde viviam aves de pescoços longos e si- nuosos, de plumas alvas, com elegân- cia inigualável."
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/o-patinho-feio/pagina-013.jpg",
+              "text": "Essas aves foram dóceis com o recém-chegado. Então, ele resolveu fi - car todo o inverno, sendo bem cuidado e amado.\n\nNo início da primavera, em uma manhã perfumada pelas cerejeiras, o pato acordou com um grande alvoroço:\n\n— Que linda plumagem! Quanta beleza!"
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/o-patinho-feio/pagina-014.jpg",
+              "text": "Sem acreditar nos elogios, ele olhou para o refl exo na água e se deu con- ta de que pertencia àquela família. Na verdade, o patinho feio era um cisne — o mais bonito de todos!"
+            }
+          ]
+        },
+        {
+          "id": "o-pobre-e-o-rico",
+          "title": "O Pobre e o Rico",
+          "source": "O POBRE E O RICO.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/o-pobre-e-o-rico/pagina-003.jpg",
+              "text": "Há muito tempo, Deus resolveu andar entre os mortais. Certa tarde, deparou-se com uma estrada, onde havia duas residências, uma rica e uma pobre.\n\nPara não ser um peso para os sim- ples moradores, o Senhor se dirigiu à mansão abastada. Apertou a cam- painha e pediu abrigo. Contudo, foi tratado com rudeza, e o proprietário disse que não poderia atender a todos os mendigos que o incomodavam."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/o-pobre-e-o-rico/pagina-004.jpg",
+              "text": "Assim, Deus se dirigiu ao humilde casebre. Bateu à porta e foi atendido com educação pelos moradores, um casal de idosos. Falou que buscava um abrigo para passar a noite. E foi bem recebido."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/o-pobre-e-o-rico/pagina-005.jpg",
+              "text": "A senhora colocou batatas no fogo e serviu um copo de leite. Os cônjuges concordaram que seria melhor o hós- pede dormir na cama de casal, pois parecia muito cansado. O Criador não queria privá-los daquele leito. Mas a in- sistência foi tamanha que Ele acabou por aceitar. No dia seguinte, oferece- ram torradas e café."
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/o-pobre-e-o-rico/pagina-006.jpg",
+              "text": "Ao sair, já na soleira da porta, Deus falou: — Vocês são caridosos e ótimas pes- soas! Gostaria de conceder-lhes três pedidos.\n\nOs velhinhos se entreolharam e disseram: — Apenas saúde e o pão de cada dia. Não temos um terceiro desejo..."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/o-pobre-e-o-rico/pagina-007.jpg",
+              "text": "— Uma casa nova? — propôs, amavel- mente.\n\nEles responderem que, se fosse possível, seria muito bom. Então, a antiga moradia foi transformada, e o Senhor partiu."
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/o-pobre-e-o-rico/pagina-008.jpg",
+              "text": "Enquanto isso, o homem abastado abriu a janela e se es- pantou, ao ver a propriedade dos vizinhos completamente modifi cada. Sua esposa, tam- bém curiosa, foi averiguar. E os anciãos explicaram:\n\n— Ontem, um viajante solitário nos pediu hospedagem. Hoje, ao se despedir, concedeu-nos três graças."
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/o-pobre-e-o-rico/pagina-009.jpg",
+              "text": "Ao saber, o rico fi cou inconsolável e disse à mulher:\n\n— O andarilho esteve aqui, mas eu lhe neguei atenção.\n\nA esposa, imediatamente, mandou o companheiro pegar o cavalo, para alcançar aquele forasteiro."
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/o-pobre-e-o-rico/pagina-010.jpg",
+              "text": "Veloz, o homem encontrou o bom Deus. Inventou muitas desculpas e, ao fi nal, perguntou se poderia fazer três pedidos. O Senhor concordou e partiu.\n\nAo conseguir o que queria, dei- xou, afl ito, as rédeas penderem. O ani- mal empinou, e o cavaleiro quase caiu.\n\nIrritado, gritou: — Espero que morra, quadrúpede!"
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/o-pobre-e-o-rico/pagina-011.jpg",
+              "text": "E o bicho tombou pesadamente no chão. O dono se levantou, colocou nas cos- tas a sela e os arreios e se pôs a caminhar, sabendo que havia desperdiçado o pri- meiro desejo."
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/o-pobre-e-o-rico/pagina-012.jpg",
+              "text": "O dia estava quente e seco, e existia muita poeira no caminho. O homem rico começou a imaginar sua companheira na almofada, descansada e protegida do calor. A certa altura, sem conter as palvras, murmurou:\n\n— Queria que minha esposa fi casse sentada nesta sela para sempre!"
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/o-pobre-e-o-rico/pagina-013.jpg",
+              "text": "Naquele exato momento, a peça de- sapareceu. E o homem começou a cor- rer, enquanto imaginava algo fantástico como último desejo. Porém, ao chegar à mansão, encontrou a mulher chorando, sentada na sela, sem conseguir se libertar.\n\nDiante disso, o marido não teve escapa- tória: utilizou o derradeiro pedido, para salvar a esposa."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/o-pobre-e-o-rico/pagina-014.jpg",
+              "text": "Muito envergonhado, o homem aprendeu a lição. E desse dia em diante as duas famílias tornaram-se amigas e viveram felizes para sempre."
+            }
+          ]
+        },
+        {
+          "id": "o-rei-e-a-flauta",
+          "title": "O Rei e a Flauta",
+          "source": "O REI E A FLAUTA.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/o-rei-e-a-flauta/pagina-003.jpg",
+              "text": "Era uma vez um rei que não tinha uma orelha. Para esconder o que con- siderava uma vergonha, ele sempre usava uma peruca."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/o-rei-e-a-flauta/pagina-004.jpg",
+              "text": "A única pessoa que sabia desse segredo era seu velho barbeiro, homem fi el e discreto, que acabara de falecer."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/o-rei-e-a-flauta/pagina-005.jpg",
+              "text": "Ao contratar um novo barbeiro, o rei ameaçou-o:\n\n— Escute bem! Se alguém souber que eu não tenho uma orelha, manda- rei cortar sua cabeça!"
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/o-rei-e-a-flauta/pagina-006.jpg",
+              "text": "Apavorado, o jovem cabeleireiro seguiu plenamente a ordem do rei. Com o tempo, entretanto, foi tomado por uma vontade incontrolável de revelar o tal mistério."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/o-rei-e-a-flauta/pagina-007.jpg",
+              "text": "Para evitar a execução, viajou a terras longínquas, cavou uma vala profunda e gritou:\n\n— O rei não tem uma orelha!"
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/o-rei-e-a-flauta/pagina-008.jpg",
+              "text": "Aliviado, voltou para a corte com a convicção de não ter desobedecido à ordem de Sua Majestade."
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/o-rei-e-a-flauta/pagina-009.jpg",
+              "text": "Alguns meses depois, nasceu naquele buraco um bambuzal. Certa vez, um camponês resolveu cortar um daqueles bambus e confeccionar uma fl auta."
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/o-rei-e-a-flauta/pagina-010.jpg",
+              "text": "Para seu espanto, o instrumento, quando tocado, produzia a seguinte canção: “O rei não tem uma orelha!”"
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/o-rei-e-a-flauta/pagina-011.jpg",
+              "text": "O lavrador achou aquilo muito interes- sante. Colheu mais bambus, confeccionou muitas flautas e foi vendê-las na cidade."
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/o-rei-e-a-flauta/pagina-012.jpg",
+              "text": "Não tardou para se ouvir, por toda a parte, a canção."
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/o-rei-e-a-flauta/pagina-013.jpg",
+              "text": "A notícia se espalhou a tal ponto que o próprio rei decidiu revelar o segredo, assumindo com naturalidade o fato de não ter uma orelha."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/o-rei-e-a-flauta/pagina-014.jpg",
+              "text": "Dizem que, daquele dia em diante, o monarca passou a governar com mais sabedoria e justiça."
+            }
+          ]
+        },
+        {
+          "id": "o-susto",
+          "title": "O Susto",
+          "source": "O SUSTO.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/o-susto/pagina-003.jpg",
+              "text": ""
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/o-susto/pagina-004.jpg",
+              "text": ""
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/o-susto/pagina-005.jpg",
+              "text": ""
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/o-susto/pagina-006.jpg",
+              "text": ""
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/o-susto/pagina-007.jpg",
+              "text": ""
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/o-susto/pagina-008.jpg",
+              "text": ""
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/o-susto/pagina-009.jpg",
+              "text": ""
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/o-susto/pagina-010.jpg",
+              "text": ""
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/o-susto/pagina-011.jpg",
+              "text": ""
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/o-susto/pagina-012.jpg",
+              "text": ""
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/o-susto/pagina-013.jpg",
+              "text": ""
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/o-susto/pagina-014.jpg",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "id": "o-vento",
+          "title": "O Vento",
+          "source": "O VENTO.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/o-vento/pagina-003.jpg",
+              "text": ""
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/o-vento/pagina-004.jpg",
+              "text": ""
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/o-vento/pagina-005.jpg",
+              "text": ""
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/o-vento/pagina-006.jpg",
+              "text": ""
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/o-vento/pagina-007.jpg",
+              "text": ""
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/o-vento/pagina-008.jpg",
+              "text": ""
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/o-vento/pagina-009.jpg",
+              "text": ""
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/o-vento/pagina-010.jpg",
+              "text": ""
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/o-vento/pagina-011.jpg",
+              "text": ""
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/o-vento/pagina-012.jpg",
+              "text": ""
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/o-vento/pagina-013.jpg",
+              "text": ""
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/o-vento/pagina-014.jpg",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "id": "os-musicos-de-bremen",
+          "title": "Os Músicos de Bremen",
+          "source": "OS MUSICOS DE BREMEN.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/os-musicos-de-bremen/pagina-003.jpg",
+              "text": "Era uma vez um burrinho que tra- balhava duro, puxando carroças pesa- das. Com o passar dos anos, começou a se sentir cada vez mais fraco.\n\nDispensado pelo patrão, o burrinho foi à cidade de Bremen pleitear uma vaga de cantor em uma banda de música."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/os-musicos-de-bremen/pagina-004.jpg",
+              "text": "Já a caminho, encontrou um cão de caça esmorecido, que estava deitado no chão. Então, perguntou:\n\n— Cão, por que está tão triste? Após um longo suspiro, o cão respon- deu:\n\n— Envelheci e não consigo caçar como antes. Por essa razão, meu dono resolveu me sacrificar.\n\nO burrinho contou-lhe sobre seus pla- nos musicais, convidando-o a participar. O cão ficou animadíssimo e seguiu com seu novo amigo."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/os-musicos-de-bremen/pagina-005.jpg",
+              "text": "Alguns minutos depois, viram um gato muito triste e indagaram:\n\n— Gato, qual o motivo de tanto desâni- mo?\n\nE o felino ronronou: — Com o passar dos anos, perdi a destre- za em capturar camundongos. Por causa disso, minha dona tentou me afogar."
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/os-musicos-de-bremen/pagina-006.jpg",
+              "text": "O burro e o cachorro contaram que estavam a caminho de Bremen, que iri- am trabalhar como músicos e que o bi- chano, mestre em serenatas, seria um ótimo parceiro.\n\nO gato adorou a ideia, e os três companheiros seguiram viagem."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/os-musicos-de-bremen/pagina-007.jpg",
+              "text": "Quando o sol já se despedia, encontraram um galo cabisbaixo. Ao perguntarem sobre o que se passava, ele cacarejou:\n\n— A proprietária da fazenda re- ceberá convidados para o almoço e ordenou que o cozinheiro passasse a faca em mim. Escapei, para não parar na panela!"
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/os-musicos-de-bremen/pagina-008.jpg",
+              "text": "O burro convidou-o para compor o gru- po:\n\n— Sua experiência como barítono será muito útil ao nosso quarteto.\n\nO galo apreciou a ideia, e os músicos prosseguiram para a cidade de Bremen."
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/os-musicos-de-bremen/pagina-009.jpg",
+              "text": "Como já estava anoitecendo, pararam na fl oresta para dormir. O galo, no alto de uma árvore, percebeu ao longe uma luzinha a piscar. Era o sinal de que havia uma casa ali por perto. Avisou os colegas, que resolveram verifi car."
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/os-musicos-de-bremen/pagina-010.jpg",
+              "text": "Pela janela, observaram uma mesa far- ta e cinco ladrões que comiam e bebiam. Então, imaginaram um plano para afastarem aqueles homens dali. Com toda a força de seus pulmões, fariam um estron- doso concerto. O alto volume da música quebraria o vidro. Assim, os músicos pu- lariam a janela e correriam até o centro da sala, para expulsarem os malfeitores."
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/os-musicos-de-bremen/pagina-011.jpg",
+              "text": "Dito e feito. Apavorados, os ladrões se levantaram e fugiram. Assim, os qua- tro amigos se sentaram à mesa e devo- raram tudo. Depois, apagaram as luzes e procuraram um lugar aconchegante para dormir.\n\nPassada a meia-noite, os ladrões re- solveram voltar. Com medo de fantas- mas, o chefe do bando ordenou que so- mente um deles entrasse."
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/os-musicos-de-bremen/pagina-012.jpg",
+              "text": "Silenciosa e sombria, a casa guardava mistérios... Ao entrar, o larápio, atraído por uma espécie de faísca, aproximou-se dela. Na verdade, eram os olhos do gato. Sentindo-se ameaçado, o felino avançou e arranhou o rosto do ladrão, que correu até a porta do fundo. O cão, que lá estava deitado, deu-lhe uma mordida na perna. Aos berros, o ladrão fugiu para o quintal, onde levou um coice do burro. E o galo, assistindo do telhado àquela cena, can- tou bem alto."
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/os-musicos-de-bremen/pagina-013.jpg",
+              "text": "O ladrão escapou em disparada e disse aos demais que uma bruxa arranhou seu rosto, um homem es- faqueou sua perna, um monstro lhe deu pauladas, e um juiz ordenou que os soldados o conduzissem ao cárcere."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/os-musicos-de-bremen/pagina-014.jpg",
+              "text": "Por isso, os ladrões nunca mais se atreveram a voltar. E os quatro músicos passaram a viver naquela casa e foram felizes para sempre."
+            }
+          ]
+        },
+        {
+          "id": "os-tres-porquinhos",
+          "title": "Os Três Porquinhos",
+          "source": "OS TRES PORQUINHO.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/os-tres-porquinhos/pagina-003.jpg",
+              "text": "Era uma vez três porquinhos que mora- vam com a mãe no meio de um bosque.\n\nUm belo dia, os irmãos resolveram viver sozinhos, pois já estavam bem grandinhos e independentes.\n\nA mãe, preocupada, os aconselhou: — Filhos, o lobo mau vive na fl oresta. Por isso, construam as suas casas com muito zelo, porque eu não estarei com vocês para protegê-los."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/os-tres-porquinhos/pagina-004.jpg",
+              "text": "Os porquinhos a escutaram com atenção. Logo em seguida, arrumaram suas roupas em uma trouxinha, pegaram um pouco de comida e partiram em bus- ca de um lugar seguro onde ergueriam seus novos lares.\n\nJoãozinho decidiu que sua casa fi ca- ria perto de um lago. Ela seria de palha. Dessa forma, sobraria muito mais tempo para brincar e pescar."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/os-tres-porquinhos/pagina-005.jpg",
+              "text": "Luizinho, o fi lho do meio, preferiu que sua residência fosse de madeira e fi casse próxima à montanha.\n\nAssim, ele teria folga para se divertir e admirar o pôr do sol."
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/os-tres-porquinhos/pagina-006.jpg",
+              "text": "Zezinho, o mais velho, resolveu edifi car com pedras, perto das árvores, sua moradia. E isso porque ele não se esqueceu do conselho de sua mãe.\n\nZezinho sabia que gastaria mais tem- po para fazer sua casa e que, durante um bom período, fi caria afastado das brincadeiras. Mas ele sabia também que só assim estaria seguro contra o lobo mau."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/os-tres-porquinhos/pagina-007.jpg",
+              "text": "Após alguns dias, as casas de Joãozinho e de Luizinho estavam pron- tas, ao passo que a de Zezinho ainda exigiria muito trabalho pela frente:\n\n— Vamos brincar, Zezinho! — disse- ram os irmãos. — Dentro da fl oresta, te- mos vários amigos e muita diversão.\n\n— Não posso! Tenho de terminar minha casa."
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/os-tres-porquinhos/pagina-008.jpg",
+              "text": "Finalmente, em uma manhã ensolara- da, a residência de pedra estava pronta, toda bem-acabada, e Zezinho já poderia se juntar aos seus irmãos nas brincadei- ras.\n\nDivertindo-se, eles adentraram a flo- resta. De repente, um lobo saltou de trás de uma árvore:"
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/os-tres-porquinhos/pagina-009.jpg",
+              "text": "— Bom dia, porquinhos gordinhos! Hum! Que tal eu transformar vocês em uma deli- ciosa sopa de feijão-fradinho? Se preferirem, posso cozinhá-los enroladinhos! Seja lá como for, minha fome vai acabar rapidinho!\n\nAssustados, os irmãos correram cada um para seu lar. O lobo mau foi atrás, aproximan- do-se primeiro da casa de palha."
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/os-tres-porquinhos/pagina-010.jpg",
+              "text": "— Venha cá, porquinho! Estou faminto. Se não sair, irei assoprar suas paredes!\n\n— Não saio! Minha casa é resistente! Então, o lobo soprou. Não foi necessário fazer muito esforço para que as palhas to- das voassem pelos ares.\n\nJoãozinho correu para a casa de seu irmão do meio. E o lobo foi atrás.\n\n— Dois porquinhos são mais saborosos. Abram a porta ou vou derrubar tudo!\n\n— Meu lar é vigoroso! — gritava Luizinho."
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/os-tres-porquinhos/pagina-011.jpg",
+              "text": "O lobo soprou e soprou. Na terceira vez, todas as madeiras caíram no chão. E os dois porquinhos correram para a casa do irmão mais velho.\n\n— Ah! Três porquinhos gordinhos são bem mais apetitosos! Saiam agora, sem demora! Ou vou destruir esta habitação!\n\n— Pode tentar, lobo mau! Minha mora- dia é resistente, toda feita de pedra."
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/os-tres-porquinhos/pagina-012.jpg",
+              "text": "O lobo encheu o peito de ar e deu um longo sopro: “Vuuu”. A casa nem se mexeu. Novamente, ele encheu seus pulmões de ar e fez uma verdadeira ventania: “Vuuuuuu”. As paredes não se moveram. Ele insistiu outra vez, mas nada aconteceu.\n\n— E agora? — disse o lobo."
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/os-tres-porquinhos/pagina-013.jpg",
+              "text": "Então, o malvado teve uma ideia: — Vou subir ao telhado e entrar na casa pela chaminé.\n\nOuvindo o barulho no teto, os porquinhos colocaram fogo na lareira, fa- zendo com que as labaredas queimassem o rabo do lobo."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/os-tres-porquinhos/pagina-014.jpg",
+              "text": "— Auuu! Uivando de dor, o lobo correu pela floresta. Em pouco tempo, já estava muito, mas muito distante.\n\nJoãozinho e Luizinho abraçaram Zezinho, que lhes ensinou uma importante lição:\n\n— É preciso sempre obedecer aos con- selhos da mamãe."
+            }
+          ]
+        },
+        {
+          "id": "rapunzel",
+          "title": "Rapunzel",
+          "source": "RAPUNZEL.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/rapunzel/pagina-003.jpg",
+              "text": "Era uma vez uma mulher grávida que ex- ternou a seu marido o desejo de comer be- terrabas. O casal morava próximo ao sítio de uma bruxa."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/rapunzel/pagina-004.jpg",
+              "text": "Não resistindo à afl ição de sua espo- sa, o marido passou a colher, durante a noite, algumas beterrabas na horta da vizinha. Certa vez, foi surpreendido, e a bruxa lançou, com a voz rouca, a seguinte maldição:"
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/rapunzel/pagina-005.jpg",
+              "text": "— Não se preocupe, meu senhor. Sirva-se à vontade! Só não se esqueça de uma coisa: quando seu bebê nascer, o senhor o entre- gará para mim!\n\nMeses depois, o homem foi obrigado a atender à ameaça. A bruxa levou consigo a criança, a quem deu o nome de Rapunzel."
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/rapunzel/pagina-006.jpg",
+              "text": "Ao completar doze anos, Rapunzel foi trancada pela bruxa no alto de uma torre sem portas e com uma pequena janela."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/rapunzel/pagina-007.jpg",
+              "text": "A prisioneira aprendeu a cantar com os pássaros da fl oresta, que eram seus únicos amigos.\n\nSempre que a bruxa desejava subir na torre, gritava:\n\n— Rapunzel, jogue suas tranças! E a bela moça desenrolava seus negros ca- belos, que, de tão longos, tocavam a fi na relva."
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/rapunzel/pagina-008.jpg",
+              "text": "Um belo dia, um príncipe escutou o canto de Rapunzel e fi cou admirado com a graciosidade de sua voz. Encantado, aproximou-se e observou o que a bruxa fazia para subir naquela torre. Depois de algumas horas, aproveitou que a jovem estava sozinha e gritou:"
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/rapunzel/pagina-009.jpg",
+              "text": "— Rapunzel, jogue suas tranças! A jovem as desenrolou, e os ca- belos tocaram os pés do príncipe."
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/rapunzel/pagina-010.jpg",
+              "text": "Ao se encontrarem, Rapunzel e o prínci- pe se apaixonaram."
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/rapunzel/pagina-011.jpg",
+              "text": "Para que Rapunzel fugisse daquela clausu- ra, o príncipe entregou a ela uma corda. Des- confi ada, a bruxa pegou uma tesoura e cortou os cabelos da jovem. Logo em seguida, levou-a embora dali, abandonando-a na fl oresta."
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/rapunzel/pagina-012.jpg",
+              "text": "Voltando à torre, a bruxa amarrou as tranças em um gancho para enganar o príncipe. Quando ele se sustentou na jane- la, a feiticeira lhe disse:\n\n— Veio encontrar Rapunzel? Eu a levei para muito longe. Você nunca mais a encontrará! Nunca mais! Ah! Ah! Ah!"
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/rapunzel/pagina-013.jpg",
+              "text": "Neste momento, a bruxa derrubou o príncipe, que caiu sobre uma moita de espinhos. A queda foi tão violenta que o deixou cego. O jovem se levantou e começou a andar com difi culdade pela fl oresta, pensando em sua amada."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/rapunzel/pagina-014.jpg",
+              "text": "De repente, escutou uma voz familiar... Era o canto de Rapunzel! Abraçaram-se, e as lágrimas da jovem se derramaram so- bre os olhos do príncipe, devolvendo-lhe a visão.\n\nRapunzel e o príncipe se casaram e viveram felizes para sempre."
+            }
+          ]
+        },
+        {
+          "id": "voz-dos-animais",
+          "title": "Voz dos Animais",
+          "source": "VOZ DOS ANIMAIS.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/historinhas/voz-dos-animais/pagina-003.jpg",
+              "text": "— O peru, em meio à bulha De outras aves em concerto, Como faz, de leque aberto?\n\n— Grulha. — Como faz o pinto, em dia De chuva, quando se interna Debaixo da asa materna?\n\n— Pia."
+            },
+            {
+              "number": 4,
+              "image": "/imagens/maya/historinhas/voz-dos-animais/pagina-004.jpg",
+              "text": "— Enquanto alegre passeia Girando em torno do ninho, Como faz o passarinho?\n\n— Gorjeia. — E de intervalo a intervalo Quando a manhã se levanta, No quintal que faz o galo?\n\n— Canta."
+            },
+            {
+              "number": 5,
+              "image": "/imagens/maya/historinhas/voz-dos-animais/pagina-005.jpg",
+              "text": "— Quando a galinha deseja Chamar os pintos que aninha, Como é que faz a galinha?\n\n— Cacareja."
+            },
+            {
+              "number": 6,
+              "image": "/imagens/maya/historinhas/voz-dos-animais/pagina-006.jpg",
+              "text": "— A rã, quando a noite baixa, Que faz ela a toda hora Dentre os limos em que mora?\n\n— Coaxa.\n\n— E quando as narinas incha, Cheio de gosto e regalo, Como é que faz o cavalo?\n\n— Rincha."
+            },
+            {
+              "number": 7,
+              "image": "/imagens/maya/historinhas/voz-dos-animais/pagina-007.jpg",
+              "text": "— Que faz o gato, que espia Uma terrina de sopa Que fumega sobre a copa?\n\n— Mia."
+            },
+            {
+              "number": 8,
+              "image": "/imagens/maya/historinhas/voz-dos-animais/pagina-008.jpg",
+              "text": "— Com a barriga farta e cheia Que faz o burrinho quando Se está na grama espojando?\n\n— Orneia. — Dentre a espessura da silva, Enquanto as roscas desdobra, Zangada, que faz a cobra?\n\n— Silva."
+            },
+            {
+              "number": 9,
+              "image": "/imagens/maya/historinhas/voz-dos-animais/pagina-009.jpg",
+              "text": "— Para sinal de rebate, Aviso, alarme ou socorro, Como é que faz o cachorro?\n\n— Late. — Para que as mágoas embale Quando tresmalha, sozinha, Que faz a branca ovelhinha?\n\n— Bale."
+            },
+            {
+              "number": 10,
+              "image": "/imagens/maya/historinhas/voz-dos-animais/pagina-010.jpg",
+              "text": "— Em fugir quando porfi a À garra e aos dentes do gato, Como faz o pobre rato?\n\n— Chia."
+            },
+            {
+              "number": 11,
+              "image": "/imagens/maya/historinhas/voz-dos-animais/pagina-011.jpg",
+              "text": "— De pé, se a boca descerra E alta levanta a cabeça, Que faz a cabra travessa?\n\n— Berra. — Cheia a boca da babuge Do milho bom que rumina, Que faz o boi na campina?\n\n— Muge."
+            },
+            {
+              "number": 12,
+              "image": "/imagens/maya/historinhas/voz-dos-animais/pagina-012.jpg",
+              "text": "— A pomba, que grãos debulha, Como faz, batendo as asas Sobre o telhado das casas?\n\n— Arrulha."
+            },
+            {
+              "number": 13,
+              "image": "/imagens/maya/historinhas/voz-dos-animais/pagina-013.jpg",
+              "text": "— A voz tremida do grilo Que vive oculto na grama, A trilar, como se chama?\n\n— Trilo."
+            },
+            {
+              "number": 14,
+              "image": "/imagens/maya/historinhas/voz-dos-animais/pagina-014.jpg",
+              "text": "Mas, escravos das paixões Que os fazem bons ou ferozes, Os homens têm suas vozes Conforme as ocasiões."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parlendas",
+      "name": "Parlendas",
+      "icon": "🗣️",
+      "items": [
+        {
+          "id": "bambalalao",
+          "title": "Bambalalão",
+          "source": "PARLENDAS.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/parlendas/bambalalao/pagina-003.jpg",
+              "text": "Bambalalão\nBambalalão,\nsenhor capitão.\nEspada na cinta,\nginete na mão.",
+              "title": "Bambalalão"
+            }
+          ]
+        },
+        {
+          "id": "um-dois",
+          "title": "Um, dois",
+          "source": "PARLENDAS.pdf",
+          "pages": [
+            {
+              "number": 4,
+              "image": "/imagens/maya/parlendas/um-dois/pagina-004.jpg",
+              "text": "Um, dois\nUm, dois,\nfeijão com arroz.\nTrês, quatro,\nfeijão no prato.\nCinco, seis,\nfeijão inglês.\nSete, oito,\ncomer biscoito.\nNove, dez,\ncomer pastéis.",
+              "title": "Um, dois"
+            }
+          ]
+        },
+        {
+          "id": "hoje-e-domingo",
+          "title": "Hoje é domingo",
+          "source": "PARLENDAS.pdf",
+          "pages": [
+            {
+              "number": 5,
+              "image": "/imagens/maya/parlendas/hoje-e-domingo/pagina-005.jpg",
+              "text": "Hoje é domingo\nHoje é domingo,\npede cachimbo.\nCachimbo é de barro,\ndá no jarro.\nO jarro é fino,\ndá no sino.\nO sino é de ouro,\ndá no touro.\nO touro é valente,\ndá na gente.\nA gente é fraco,\ncai no buraco.\nO buraco é fundo,\nacabou-se o mundo.",
+              "title": "Hoje é domingo"
+            }
+          ]
+        },
+        {
+          "id": "mamae-mandou",
+          "title": "Mamãe mandou",
+          "source": "PARLENDAS.pdf",
+          "pages": [
+            {
+              "number": 6,
+              "image": "/imagens/maya/parlendas/mamae-mandou/pagina-006.jpg",
+              "text": "Mamãe mandou\nMamãe mandou me dizer\npra eu levar um abacaxi.\nEu então levei meu primo\nque estava hospedado aqui.",
+              "title": "Mamãe mandou"
+            }
+          ]
+        },
+        {
+          "id": "uni-duni-te",
+          "title": "Uni duni tê",
+          "source": "PARLENDAS.pdf",
+          "pages": [
+            {
+              "number": 7,
+              "image": "/imagens/maya/parlendas/uni-duni-te/pagina-007.jpg",
+              "text": "Uni duni tê\nUni duni tê.\nSalamê minguê.\nUm sorvete colorê.\nO escolhido foi você.",
+              "title": "Uni duni tê"
+            }
+          ]
+        },
+        {
+          "id": "batatinha",
+          "title": "Batatinha",
+          "source": "PARLENDAS.pdf",
+          "pages": [
+            {
+              "number": 8,
+              "image": "/imagens/maya/parlendas/batatinha/pagina-008.jpg",
+              "text": "Batatinha\nBatatinha, quando nasce,\nespalha rama pelo chão.\nMenininha, quando dorme,\npõe a mão no coração.\nSou pequenininha\ndo tamanho de um botão.\nCarrego papai no bolso\ne mamãe no coração.",
+              "title": "Batatinha"
+            }
+          ]
+        },
+        {
+          "id": "rei-capitao",
+          "title": "Rei, capitão",
+          "source": "PARLENDAS.pdf",
+          "pages": [
+            {
+              "number": 9,
+              "image": "/imagens/maya/parlendas/rei-capitao/pagina-009.jpg",
+              "text": "Rei, capitão\nRei, capitão,\nsoldado, ladrão.\nMoça bonita\ndo meu coração.",
+              "title": "Rei, capitão"
+            }
+          ]
+        },
+        {
+          "id": "dedo-mindinho",
+          "title": "Dedo mindinho",
+          "source": "PARLENDAS.pdf",
+          "pages": [
+            {
+              "number": 10,
+              "image": "/imagens/maya/parlendas/dedo-mindinho/pagina-010.jpg",
+              "text": "Dedo mindinho\nDedo mindinho,\nseu vizinho,\npai de todos,\nfura bolo,\nmata piolho.",
+              "title": "Dedo mindinho"
+            }
+          ]
+        },
+        {
+          "id": "era-uma-bruxa",
+          "title": "Era uma bruxa",
+          "source": "PARLENDAS.pdf",
+          "pages": [
+            {
+              "number": 11,
+              "image": "/imagens/maya/parlendas/era-uma-bruxa/pagina-011.jpg",
+              "text": "Era uma bruxa\nEra uma bruxa, à meia-noite,\nem um castelo mal-assombrado,\ncom uma faca na mão,\npassando manteiga no pão.",
+              "title": "Era uma bruxa"
+            }
+          ]
+        },
+        {
+          "id": "quem-cochicha",
+          "title": "Quem cochicha",
+          "source": "PARLENDAS.pdf",
+          "pages": [
+            {
+              "number": 12,
+              "image": "/imagens/maya/parlendas/quem-cochicha/pagina-012.jpg",
+              "text": "Quem cochicha\nQuem cochicha,\no rabo espicha.\nQuem escuta,\no rabo encurta.\nQuem reclama,\no rabo inflama.\nQuem comenta,\no rabo aumenta.\nQuem implica,\no rabo estica.",
+              "title": "Quem cochicha"
+            }
+          ]
+        },
+        {
+          "id": "la-em-cima-do-piano",
+          "title": "Lá em cima do piano",
+          "source": "PARLENDAS.pdf",
+          "pages": [
+            {
+              "number": 13,
+              "image": "/imagens/maya/parlendas/la-em-cima-do-piano/pagina-013.jpg",
+              "text": "Lá em cima do piano\nLá em cima do piano,\ntem um copo de veneno.\nQuem bebeu, morreu.\nO azar foi seu.",
+              "title": "Lá em cima do piano"
+            }
+          ]
+        },
+        {
+          "id": "o-macaco",
+          "title": "O macaco",
+          "source": "PARLENDAS.pdf",
+          "pages": [
+            {
+              "number": 14,
+              "image": "/imagens/maya/parlendas/o-macaco/pagina-014.jpg",
+              "text": "O macaco\nO macaco foi à feira,\nnão sabia o que comprar.\nComprou uma cadeira,\npra comadre se sentar.\nA comadre se sentou,\na cadeira esborrachou.\nCoitada da comadre,\nfoi parar no corredor.",
+              "title": "O macaco"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quadrinhas",
+      "name": "Quadrinhas",
+      "icon": "✨",
+      "items": [
+        {
+          "id": "o-cravo-quando-nasce",
+          "title": "O cravo, quando nasce,",
+          "source": "QUADRINHAS.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/quadrinhas/o-cravo-quando-nasce/pagina-003.jpg",
+              "text": "O cravo, quando nasce,\ntoma conta do jardim.\nEu também vivo querendo\nquem tome conta de mim.",
+              "title": "O cravo, quando nasce,"
+            }
+          ]
+        },
+        {
+          "id": "se-este-livro-for-perdido",
+          "title": "Se este livro for perdido,",
+          "source": "QUADRINHAS.pdf",
+          "pages": [
+            {
+              "number": 4,
+              "image": "/imagens/maya/quadrinhas/se-este-livro-for-perdido/pagina-004.jpg",
+              "text": "Se este livro for perdido,\npode também ser achado.\nPara melhor ser conhecido,\ndeixo meu nome assinado.",
+              "title": "Se este livro for perdido,"
+            }
+          ]
+        },
+        {
+          "id": "eu-queria-ter-agora",
+          "title": "Eu queria ter agora",
+          "source": "QUADRINHAS.pdf",
+          "pages": [
+            {
+              "number": 5,
+              "image": "/imagens/maya/quadrinhas/eu-queria-ter-agora/pagina-005.jpg",
+              "text": "Eu queria ter agora\num cavalinho de vento,\npara dar um galopinho,\nna estrada do pensamento.",
+              "title": "Eu queria ter agora"
+            }
+          ]
+        },
+        {
+          "id": "companheiro-me-ajude",
+          "title": "Companheiro, me ajude,",
+          "source": "QUADRINHAS.pdf",
+          "pages": [
+            {
+              "number": 6,
+              "image": "/imagens/maya/quadrinhas/companheiro-me-ajude/pagina-006.jpg",
+              "text": "Companheiro, me ajude,\nque eu não posso cantar só.\nEu sozinho canto bem,\ncom você canto melhor.",
+              "title": "Companheiro, me ajude,"
+            }
+          ]
+        },
+        {
+          "id": "muitas-estrelas-no-ceu",
+          "title": "Muitas estrelas no céu,",
+          "source": "QUADRINHAS.pdf",
+          "pages": [
+            {
+              "number": 7,
+              "image": "/imagens/maya/quadrinhas/muitas-estrelas-no-ceu/pagina-007.jpg",
+              "text": "Muitas estrelas no céu,\nmuitas pedrinhas no chão.\nMuitas batidas no peito,\nbatidas do coração.",
+              "title": "Muitas estrelas no céu,"
+            }
+          ]
+        },
+        {
+          "id": "eu-chupei-uma-laranja",
+          "title": "Eu chupei uma laranja,",
+          "source": "QUADRINHAS.pdf",
+          "pages": [
+            {
+              "number": 8,
+              "image": "/imagens/maya/quadrinhas/eu-chupei-uma-laranja/pagina-008.jpg",
+              "text": "Eu chupei uma laranja,\nas sementes deitei fora.\nDa casca, fiz um barquinho,\namigo, vamos embora!",
+              "title": "Eu chupei uma laranja,"
+            }
+          ]
+        },
+        {
+          "id": "nao-tenho-chapeu-de-couro",
+          "title": "Não tenho chapéu de couro,",
+          "source": "QUADRINHAS.pdf",
+          "pages": [
+            {
+              "number": 9,
+              "image": "/imagens/maya/quadrinhas/nao-tenho-chapeu-de-couro/pagina-009.jpg",
+              "text": "Não tenho chapéu de couro,\nmas de palha posso ter.\nDe couro custa dinheiro,\nde palha, posso fazer.",
+              "title": "Não tenho chapéu de couro,"
+            }
+          ]
+        },
+        {
+          "id": "minha-gente-venha-ver",
+          "title": "Minha gente, venha ver",
+          "source": "QUADRINHAS.pdf",
+          "pages": [
+            {
+              "number": 10,
+              "image": "/imagens/maya/quadrinhas/minha-gente-venha-ver/pagina-010.jpg",
+              "text": "Minha gente, venha ver\ncoisa que nunca se viu:\no tição brigou com a brasa,\ne a panelinha caiu.",
+              "title": "Minha gente, venha ver"
+            }
+          ]
+        },
+        {
+          "id": "amar-e-saber-amar",
+          "title": "Amar e saber amar",
+          "source": "QUADRINHAS.pdf",
+          "pages": [
+            {
+              "number": 11,
+              "image": "/imagens/maya/quadrinhas/amar-e-saber-amar/pagina-011.jpg",
+              "text": "Amar e saber amar\nsão pontinhos delicados.\nOs que amam são sem conta,\nos que sabem são contados.",
+              "title": "Amar e saber amar"
+            }
+          ]
+        },
+        {
+          "id": "quero-que-voce-me-diga",
+          "title": "Quero que você me diga,",
+          "source": "QUADRINHAS.pdf",
+          "pages": [
+            {
+              "number": 12,
+              "image": "/imagens/maya/quadrinhas/quero-que-voce-me-diga/pagina-012.jpg",
+              "text": "Quero que você me diga,\nseis vezes encarrilhado,\nSem errar, sem respirar:\nvaca preta, boi pintado.",
+              "title": "Quero que você me diga,"
+            }
+          ]
+        },
+        {
+          "id": "eu-fui-la-nao-sei-aonde",
+          "title": "Eu fui lá não sei aonde,",
+          "source": "QUADRINHAS.pdf",
+          "pages": [
+            {
+              "number": 13,
+              "image": "/imagens/maya/quadrinhas/eu-fui-la-nao-sei-aonde/pagina-013.jpg",
+              "text": "Eu fui lá não sei aonde,\nvisitar não sei a quem.\nVoltei assim, não sei como,\ngostando não sei de quem.",
+              "title": "Eu fui lá não sei aonde,"
+            }
+          ]
+        },
+        {
+          "id": "roseira-da-me-uma-rosa",
+          "title": "Roseira, dá-me uma rosa,",
+          "source": "QUADRINHAS.pdf",
+          "pages": [
+            {
+              "number": 14,
+              "image": "/imagens/maya/quadrinhas/roseira-da-me-uma-rosa/pagina-014.jpg",
+              "text": "Roseira, dá-me uma rosa,\ncraveiro, dá-me um botão.\nMenina, dá-me um abraço,\nque eu te dou meu coração.",
+              "title": "Roseira, dá-me uma rosa,"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trava-linguas",
+      "name": "Trava-línguas",
+      "icon": "👅",
+      "items": [
+        {
+          "id": "o-rato-roeu-a-roupa-do-rei-de-roma",
+          "title": "O rato roeu a roupa do rei de Roma.",
+          "source": "TRAVA LINGUAS.pdf",
+          "pages": [
+            {
+              "number": 3,
+              "image": "/imagens/maya/trava-linguas/o-rato-roeu-a-roupa-do-rei-de-roma/pagina-003.jpg",
+              "text": "O rato roeu a roupa do rei de Roma.",
+              "title": "O rato roeu a roupa do rei de Roma."
+            }
+          ]
+        },
+        {
+          "id": "arara-rara",
+          "title": "Arara rara",
+          "source": "TRAVA LINGUAS.pdf",
+          "pages": [
+            {
+              "number": 4,
+              "image": "/imagens/maya/trava-linguas/arara-rara/pagina-004.jpg",
+              "text": "Arara rara\nde Araraquara.",
+              "title": "Arara rara"
+            }
+          ]
+        },
+        {
+          "id": "a-aranha-arranha-a-jarra",
+          "title": "A aranha arranha a jarra,",
+          "source": "TRAVA LINGUAS.pdf",
+          "pages": [
+            {
+              "number": 5,
+              "image": "/imagens/maya/trava-linguas/a-aranha-arranha-a-jarra/pagina-005.jpg",
+              "text": "A aranha arranha a jarra,\na jarra arranha a aranha.",
+              "title": "A aranha arranha a jarra,"
+            }
+          ]
+        },
+        {
+          "id": "debaixo-da-pia",
+          "title": "Debaixo da pia,",
+          "source": "TRAVA LINGUAS.pdf",
+          "pages": [
+            {
+              "number": 6,
+              "image": "/imagens/maya/trava-linguas/debaixo-da-pia/pagina-006.jpg",
+              "text": "Debaixo da pia,\ntem um prato, um pinto e um gato.\nPinga a pia, apara o prato,\npia o pinto, mia o gato.",
+              "title": "Debaixo da pia,"
+            }
+          ]
+        },
+        {
+          "id": "num-ninho-de-mafagafos",
+          "title": "Num ninho de mafagafos,",
+          "source": "TRAVA LINGUAS.pdf",
+          "pages": [
+            {
+              "number": 7,
+              "image": "/imagens/maya/trava-linguas/num-ninho-de-mafagafos/pagina-007.jpg",
+              "text": "Num ninho de mafagafos,\nseis mafagafi nhos há.\nQuem os desmafagafi zar,\nbom desmafagafi zador será.",
+              "title": "Num ninho de mafagafos,"
+            }
+          ]
+        },
+        {
+          "id": "quando-digo-digo",
+          "title": "Quando digo “digo”,",
+          "source": "TRAVA LINGUAS.pdf",
+          "pages": [
+            {
+              "number": 8,
+              "image": "/imagens/maya/trava-linguas/quando-digo-digo/pagina-008.jpg",
+              "text": "Quando digo “digo”,\ndigo “digo”, não digo “Diogo”.\nQuando digo “Diogo”,\ndigo “Diogo”, não digo “digo”.",
+              "title": "Quando digo “digo”,"
+            }
+          ]
+        },
+        {
+          "id": "olha-o-sapo-dentro-do-saco",
+          "title": "Olha o sapo dentro do saco,",
+          "source": "TRAVA LINGUAS.pdf",
+          "pages": [
+            {
+              "number": 9,
+              "image": "/imagens/maya/trava-linguas/olha-o-sapo-dentro-do-saco/pagina-009.jpg",
+              "text": "Olha o sapo dentro do saco,\no saco com o sapo dentro.\nO sapo batendo papo,\ne o papo soltando o vento.",
+              "title": "Olha o sapo dentro do saco,"
+            }
+          ]
+        },
+        {
+          "id": "paulo-pereira-pinto",
+          "title": "Paulo Pereira Pinto,",
+          "source": "TRAVA LINGUAS.pdf",
+          "pages": [
+            {
+              "number": 10,
+              "image": "/imagens/maya/trava-linguas/paulo-pereira-pinto/pagina-010.jpg",
+              "text": "Paulo Pereira Pinto,\npobre pintor português,\npinta perfeitamente\nportas, paredes e pias.",
+              "title": "Paulo Pereira Pinto,"
+            }
+          ]
+        },
+        {
+          "id": "o-doce-perguntou-ao-doce",
+          "title": "O doce perguntou ao doce",
+          "source": "TRAVA LINGUAS.pdf",
+          "pages": [
+            {
+              "number": 11,
+              "image": "/imagens/maya/trava-linguas/o-doce-perguntou-ao-doce/pagina-011.jpg",
+              "text": "O doce perguntou ao doce\nqual o doce mais doce de todos os doces,\ne o doce respondeu ao doce\nque o doce mais doce de todos os doces\né o doce de batata doce.",
+              "title": "O doce perguntou ao doce"
+            }
+          ]
+        },
+        {
+          "id": "o-tempo-perguntou-ao-tempo",
+          "title": "O tempo perguntou ao tempo",
+          "source": "TRAVA LINGUAS.pdf",
+          "pages": [
+            {
+              "number": 12,
+              "image": "/imagens/maya/trava-linguas/o-tempo-perguntou-ao-tempo/pagina-012.jpg",
+              "text": "O tempo perguntou ao tempo\nquanto tempo o tempo tem.\nO tempo respondeu ao tempo\nque o tempo tem tanto tempo\nquanto tempo o tempo tem.",
+              "title": "O tempo perguntou ao tempo"
+            }
+          ]
+        },
+        {
+          "id": "um-prato-de-trigo",
+          "title": "Um prato de trigo",
+          "source": "TRAVA LINGUAS.pdf",
+          "pages": [
+            {
+              "number": 13,
+              "image": "/imagens/maya/trava-linguas/um-prato-de-trigo/pagina-013.jpg",
+              "text": "Um prato de trigo\npara um tigre.\nDois pratos de trigo\npara dois tigres.\nTrês pratos de trigo\npara três tigres.",
+              "title": "Um prato de trigo"
+            }
+          ]
+        },
+        {
+          "id": "a-pia-perto-do-pinto",
+          "title": "A pia perto do pinto,",
+          "source": "TRAVA LINGUAS.pdf",
+          "pages": [
+            {
+              "number": 14,
+              "image": "/imagens/maya/trava-linguas/a-pia-perto-do-pinto/pagina-014.jpg",
+              "text": "A pia perto do pinto,\no pinto perto da pia.\nQuanto mais a pia pinga,\nmais o pinto pia.\nA pia pinga, o pinto pia,\npinga a pia, pia o pinto.\nO pinto perto da pia,\na pia perto do pinto.",
+              "title": "A pia perto do pinto,"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

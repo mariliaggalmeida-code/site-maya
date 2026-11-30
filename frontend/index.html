@@ -509,6 +509,14 @@ footer {
   animation: story-page-turn-previous .42s ease-out both;
 }
 
+.storybook-book.storybook-image-only {
+  grid-template-columns: 1fr;
+}
+
+.storybook-book.storybook-image-only .storybook-art {
+  border-right: 0;
+}
+
 .storybook-art {
   display: grid;
   place-items: center;
@@ -533,10 +541,6 @@ footer {
 
 .storybook-illustration > :not(.storybook-character) {
   pointer-events: none;
-}
-
-.storybook-character.legacy-story-character {
-  display: none;
 }
 
 .storybook-character {
@@ -611,42 +615,6 @@ footer {
   line-height: 1.55;
 }
 
-.storybook-dialogues {
-  display: grid;
-  gap: 7px;
-}
-
-.storybook-dialogue-line {
-  margin: 0;
-  padding: 7px 10px;
-  border-left: 3px solid #d59a50;
-  border-radius: 0 10px 10px 0;
-  background: #fff0d6;
-  color: #5f4b3b;
-  font-size: clamp(15px, 2vw, 18px);
-  line-height: 1.4;
-}
-
-.storybook-dialogue-line strong {
-  color: #8a6547;
-  font-family: Arial, sans-serif;
-  font-size: .88em;
-}
-
-.storybook-dialogue-text {
-  font-family: Georgia, 'Times New Roman', serif;
-}
-
-.story-word {
-  display: inline-block;
-  white-space: nowrap;
-}
-
-.story-letter {
-  display: inline-block;
-  animation: story-letter-hop .48s cubic-bezier(.2, 1.4, .45, 1) var(--letter-delay) both;
-}
-
 .storybook-controls {
   display: flex;
   align-items: center;
@@ -709,12 +677,6 @@ footer {
 @keyframes story-page-turn-previous {
   from { opacity: .35; transform: perspective(900px) rotateY(5deg) translateX(-10px); }
   to { opacity: 1; transform: perspective(900px) rotateY(0) translateX(0); }
-}
-
-@keyframes story-letter-hop {
-  0% { opacity: 0; transform: translateY(9px) scale(.92); }
-  65% { opacity: 1; transform: translateY(-4px) scale(1.04); }
-  100% { opacity: 1; transform: translateY(0) scale(1); }
 }
 
 @keyframes story-character-hop {
@@ -1075,6 +1037,8 @@ let musicTimer = null;
 let gameProgress = {};
 let activeStoryIndex = 0;
 let activeStoryPage = 0;
+let activeStoryCategoryIndex = 0;
+let acervoMaya = null;
 let currentAnimalAudio = null;
 let animalSoundTimeout = null;
 let currentCrowdAudio = null;
@@ -1735,816 +1699,98 @@ function stopInstrumentSound() {
   }
 }
 
-function storyCharacter(label, artwork) {
-  return `
-    <g class="storybook-character legacy-story-character" tabindex="-1" aria-hidden="true"
-      aria-label="Toque para fazer ${label} se mexer"
-      onclick="animateStoryCharacter(this)"
-      onkeydown="handleStoryCharacterKey(event, this)">
-      ${artwork}
-    </g>
-  `;
-}
-
-const storyIllustrations = {
-  chapeuzinho: `
-    <svg class="storybook-illustration" viewBox="0 0 520 300" role="group" aria-label="Desenho da floresta de Chapeuzinho Vermelho">
-      <rect width="520" height="300" rx="20" fill="#eaf2d8"/>
-      <circle cx="430" cy="55" r="27" fill="#ffe18b"/>
-      <path d="M0 190Q110 135 220 190T520 175V300H0Z" fill="#b8d39b"/>
-      <path d="M0 238Q120 205 240 240T520 218V300H0Z" fill="#8fb979"/>
-      <path d="M205 300Q250 250 235 220T280 180" fill="none" stroke="#e8d09d" stroke-width="31" stroke-linecap="round"/>
-      <g fill="#6a9861">
-        <circle cx="56" cy="92" r="35"/><circle cx="91" cy="82" r="29"/><circle cx="70" cy="62" r="28"/>
-        <circle cx="465" cy="114" r="36"/><circle cx="432" cy="95" r="29"/><circle cx="478" cy="76" r="27"/>
-      </g>
-      <path d="M70 97v94M459 115v83" stroke="#8b6044" stroke-width="14" stroke-linecap="round"/>
-      <g fill="#fff3d4">
-        <circle cx="139" cy="226" r="5"/><circle cx="150" cy="232" r="4"/><circle cx="388" cy="221" r="5"/>
-        <circle cx="405" cy="236" r="4"/><circle cx="333" cy="205" r="4"/>
-      </g>
-      ${storyCharacter('Chapeuzinho', `
-        <ellipse cx="225" cy="258" rx="42" ry="11" fill="#65884f" opacity=".28"/>
-        <path d="M190 254Q193 200 215 190Q242 192 257 254Z" fill="#d94d5b" stroke="#70494a" stroke-width="4" stroke-linejoin="round"/>
-        <path d="M213 205Q211 177 228 177Q244 178 245 207" fill="#f3c7a6" stroke="#70494a" stroke-width="3"/>
-        <circle cx="230" cy="179" r="22" fill="#ffd7b8" stroke="#70494a" stroke-width="3"/>
-        <path d="M207 177Q206 143 232 147Q257 150 251 177L239 168L230 174L218 168Z" fill="#cf3e50" stroke="#70494a" stroke-width="4" stroke-linejoin="round"/>
-        <circle cx="223" cy="181" r="2" fill="#573e3a"/><circle cx="239" cy="181" r="2" fill="#573e3a"/>
-        <circle cx="216" cy="188" r="4" fill="#f394a1" opacity=".72"/><circle cx="244" cy="188" r="4" fill="#f394a1" opacity=".72"/>
-        <path d="M224 191Q231 197 238 190" fill="none" stroke="#9e5451" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M193 221Q172 234 183 244" fill="none" stroke="#ffd7b8" stroke-width="8" stroke-linecap="round"/>
-        <path d="M251 220Q271 227 277 239" fill="none" stroke="#ffd7b8" stroke-width="8" stroke-linecap="round"/>
-        <rect x="266" y="235" width="30" height="22" rx="4" fill="#d59a50" stroke="#70494a" stroke-width="3"/>
-        <path d="M271 235Q280 219 291 235" fill="none" stroke="#70494a" stroke-width="3"/>
-      `)}
-      ${storyCharacter('o lobo', `
-        <ellipse cx="371" cy="236" rx="49" ry="27" fill="#8d8ca6" stroke="#5d5b70" stroke-width="4"/>
-        <path d="M397 226Q395 183 421 181Q449 183 450 215L433 238Z" fill="#9d9bb3" stroke="#5d5b70" stroke-width="4"/>
-        <path d="M405 191L401 164L423 183M431 184L448 164L445 197" fill="#8d8ca6" stroke="#5d5b70" stroke-width="4" stroke-linejoin="round"/>
-        <ellipse cx="431" cy="216" rx="20" ry="13" fill="#e8d9cb"/>
-        <circle cx="419" cy="204" r="3" fill="#383747"/><circle cx="438" cy="204" r="3" fill="#383747"/>
-        <circle cx="410" cy="213" r="3.5" fill="#e9a1a5" opacity=".75"/><circle cx="449" cy="213" r="3.5" fill="#e9a1a5" opacity=".75"/>
-        <path d="M425 218Q432 224 439 217" fill="none" stroke="#5d5b70" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M322 230Q302 215 312 202" fill="none" stroke="#8d8ca6" stroke-width="9" stroke-linecap="round"/>
-      `)}
-    </svg>
-  `,
-  porquinhos: `
-    <svg class="storybook-illustration" viewBox="0 0 520 300" role="group" aria-label="Desenho dos três porquinhos e suas casas">
-      <rect width="520" height="300" rx="20" fill="#e8f4f4"/>
-      <circle cx="84" cy="52" r="24" fill="#ffe397"/>
-      <path d="M0 207Q120 170 260 207T520 190V300H0Z" fill="#a9cd91"/>
-      <path d="M35 165L91 111L148 165V222H35Z" fill="#e9c66e" stroke="#765b43" stroke-width="4"/>
-      <path d="M27 166L91 102L156 166" fill="none" stroke="#c98d4e" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M181 164L241 112L301 164V225H181Z" fill="#d9a875" stroke="#765b43" stroke-width="4"/>
-      <path d="M174 165L241 105L308 165M194 140L293 207M218 122L198 214M267 124L282 214" fill="none" stroke="#a56c4b" stroke-width="7" stroke-linecap="round"/>
-      <path d="M339 166L405 106L474 166V229H339Z" fill="#d99082" stroke="#765b43" stroke-width="4"/>
-      <path d="M329 167L405 96L484 167" fill="#b65353" stroke="#765b43" stroke-width="5" stroke-linejoin="round"/>
-      <path d="M351 183H462M351 202H462M351 220H462M378 171V228M407 171V228M437 171V228" stroke="#f3c7aa" stroke-width="4"/>
-      ${storyCharacter('o primeiro porquinho', `
-        <ellipse cx="91" cy="247" rx="30" ry="22" fill="#f4a8ae" stroke="#734f51" stroke-width="3"/>
-        <circle cx="91" cy="227" r="24" fill="#ffc2c4" stroke="#734f51" stroke-width="3"/>
-        <ellipse cx="91" cy="234" rx="12" ry="8" fill="#f08e99"/><circle cx="86" cy="234" r="2"/><circle cx="96" cy="234" r="2"/>
-        <circle cx="82" cy="220" r="2.5"/><circle cx="100" cy="220" r="2.5"/>
-        <circle cx="76" cy="229" r="3.5" fill="#ef8297" opacity=".75"/><circle cx="106" cy="229" r="3.5" fill="#ef8297" opacity=".75"/>
-        <path d="M78 207L77 198L88 205M96 205L108 198L105 210" fill="#ffc2c4" stroke="#734f51" stroke-width="3"/>
-      `)}
-      ${storyCharacter('o segundo porquinho', `
-        <ellipse cx="242" cy="248" rx="30" ry="22" fill="#f4a8ae" stroke="#734f51" stroke-width="3"/>
-        <circle cx="242" cy="228" r="24" fill="#ffc2c4" stroke="#734f51" stroke-width="3"/>
-        <ellipse cx="242" cy="235" rx="12" ry="8" fill="#f08e99"/><circle cx="237" cy="235" r="2"/><circle cx="247" cy="235" r="2"/>
-        <circle cx="233" cy="221" r="2.5"/><circle cx="251" cy="221" r="2.5"/>
-        <circle cx="227" cy="230" r="3.5" fill="#ef8297" opacity=".75"/><circle cx="257" cy="230" r="3.5" fill="#ef8297" opacity=".75"/>
-        <path d="M228 209L225 199L237 207M247 207L259 199L256 211" fill="#ffc2c4" stroke="#734f51" stroke-width="3"/>
-      `)}
-      ${storyCharacter('o terceiro porquinho', `
-        <ellipse cx="409" cy="250" rx="30" ry="22" fill="#f4a8ae" stroke="#734f51" stroke-width="3"/>
-        <circle cx="409" cy="230" r="24" fill="#ffc2c4" stroke="#734f51" stroke-width="3"/>
-        <ellipse cx="409" cy="237" rx="12" ry="8" fill="#f08e99"/><circle cx="404" cy="237" r="2"/><circle cx="414" cy="237" r="2"/>
-        <circle cx="400" cy="223" r="2.5"/><circle cx="418" cy="223" r="2.5"/>
-        <circle cx="394" cy="232" r="3.5" fill="#ef8297" opacity=".75"/><circle cx="424" cy="232" r="3.5" fill="#ef8297" opacity=".75"/>
-        <path d="M395 211L392 201L404 209M414 209L426 201L423 213" fill="#ffc2c4" stroke="#734f51" stroke-width="3"/>
-      `)}
-    </svg>
-  `,
-  cinderela: `
-    <svg class="storybook-illustration" viewBox="0 0 520 300" role="group" aria-label="Desenho de Cinderela diante do castelo">
-      <rect width="520" height="300" rx="20" fill="#dce8f8"/>
-      <circle cx="430" cy="55" r="29" fill="#fff0b3"/>
-      <g fill="#fffaf0"><circle cx="367" cy="45" r="3"/><circle cx="474" cy="110" r="4"/><circle cx="336" cy="91" r="3"/></g>
-      <path d="M0 229H520V300H0Z" fill="#a9c88d"/>
-      <path d="M317 228V116H349V86H381V116H411V72H444V116H475V228Z" fill="#b0a7d6" stroke="#706480" stroke-width="4"/>
-      <path d="M328 143H345V168H328ZM367 143H384V168H367ZM420 135H438V164H420ZM452 143H468V168H452Z" fill="#f8eab4"/>
-      <path d="M392 228V178Q412 147 432 178V228" fill="#8176a2" stroke="#706480" stroke-width="4"/>
-      <path d="M147 249Q157 205 206 205Q257 205 269 249Z" fill="#6b9bce" stroke="#524e6d" stroke-width="4"/>
-      <path d="M155 239Q207 218 263 239" fill="none" stroke="#bfe0f0" stroke-width="5"/>
-      <g fill="#f7cf71"><circle cx="177" cy="231" r="4"/><circle cx="235" cy="232" r="4"/></g>
-      ${storyCharacter('Cinderela', `
-        <circle cx="208" cy="174" r="24" fill="#ffd8b6" stroke="#705967" stroke-width="3"/>
-        <path d="M185 174Q179 144 209 146Q237 148 230 176L221 165L207 171L194 162Z" fill="#8b5a41" stroke="#705967" stroke-width="3"/>
-        <circle cx="200" cy="177" r="2.5" fill="#423a48"/><circle cx="216" cy="177" r="2.5" fill="#423a48"/>
-        <circle cx="192" cy="184" r="4" fill="#f39aa4" opacity=".72"/><circle cx="224" cy="184" r="4" fill="#f39aa4" opacity=".72"/>
-        <path d="M201 187Q209 193 216 187" fill="none" stroke="#bd6f76" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M191 202Q208 194 225 202L245 251H170Z" fill="#75a9de" stroke="#524e6d" stroke-width="4" stroke-linejoin="round"/>
-        <path d="M173 243Q207 227 242 243" fill="none" stroke="#d7efff" stroke-width="5"/>
-        <path d="M190 208L171 224M224 208L245 224" stroke="#ffd8b6" stroke-width="8" stroke-linecap="round"/>
-      `)}
-      <path d="M84 248Q67 225 84 207Q101 225 91 247Z" fill="#f2a94f" stroke="#8a603e" stroke-width="3"/>
-      <path d="M78 208Q84 194 96 205" fill="none" stroke="#638c59" stroke-width="4"/>
-      <path d="M286 258Q303 247 316 258" fill="none" stroke="#f2e7c7" stroke-width="7" stroke-linecap="round"/>
-    </svg>
-  `,
-  rapunzel: `
-    <svg class="storybook-illustration" viewBox="0 0 520 300" role="group" aria-label="Desenho de Rapunzel na torre">
-      <rect width="520" height="300" rx="20" fill="#f2e8fa"/>
-      <circle cx="81" cy="56" r="26" fill="#ffe9a8"/>
-      <path d="M0 234Q130 204 257 237T520 219V300H0Z" fill="#acd397"/>
-      <path d="M118 241V82H264V241Z" fill="#b99bd1" stroke="#785c87" stroke-width="5"/>
-      <path d="M100 84L191 34L281 84Z" fill="#8d6a9c" stroke="#785c87" stroke-width="5" stroke-linejoin="round"/>
-      <path d="M150 103H232V181H150Z" fill="#e9d8f3" stroke="#785c87" stroke-width="5"/>
-      <path d="M171 104V180M211 104V180" stroke="#785c87" stroke-width="4"/>
-      <path d="M183 181Q174 213 193 230Q210 246 189 266Q173 280 201 293" fill="none" stroke="#d5a448" stroke-width="13" stroke-linecap="round"/>
-      <path d="M0 264Q91 249 168 270M330 270Q429 246 520 268" fill="none" stroke="#77a969" stroke-width="6" stroke-linecap="round"/>
-      ${storyCharacter('Rapunzel', `
-        <circle cx="192" cy="128" r="20" fill="#ffd6b5" stroke="#6b526f" stroke-width="3"/>
-        <path d="M173 129Q170 103 195 104Q219 106 212 131L205 121L194 126L181 119Z" fill="#d5a448" stroke="#6b526f" stroke-width="3"/>
-        <circle cx="186" cy="130" r="2" fill="#43384d"/><circle cx="199" cy="130" r="2" fill="#43384d"/>
-        <circle cx="179" cy="136" r="3.5" fill="#f39aa4" opacity=".72"/><circle cx="205" cy="136" r="3.5" fill="#f39aa4" opacity=".72"/>
-        <path d="M186 138Q193 144 200 138" fill="none" stroke="#b97879" stroke-width="2"/>
-        <path d="M178 151L207 151L220 180H166Z" fill="#85b9a2" stroke="#6b526f" stroke-width="3"/>
-        <path d="M181 156Q165 160 158 171M205 156Q221 160 229 170" fill="none" stroke="#ffd6b5" stroke-width="7" stroke-linecap="round"/>
-      `)}
-      ${storyCharacter('um passarinho', `
-        <path d="M369 126Q392 105 416 122Q432 135 412 148Q390 159 369 140Z" fill="#e79d68" stroke="#735363" stroke-width="3"/>
-        <path d="M385 129Q398 115 412 131Q402 144 385 140Z" fill="#ffd77b"/>
-        <circle cx="408" cy="128" r="2.5" fill="#483b48"/>
-        <circle cx="399" cy="137" r="3" fill="#f39aa4" opacity=".72"/>
-        <path d="M416 134L430 139L416 143Z" fill="#e4af52"/>
-        <path d="M381 148L374 158M399 149L401 159" stroke="#735363" stroke-width="3" stroke-linecap="round"/>
-      `)}
-      <g fill="#fff9e8"><circle cx="337" cy="77" r="3"/><circle cx="439" cy="59" r="4"/><circle cx="300" cy="122" r="3"/></g>
-    </svg>
-  `,
-  joaoMaria: `
-    <svg class="storybook-illustration" viewBox="0 0 520 300" role="group" aria-label="Desenho de João e Maria diante da casa de doces">
-      <rect width="520" height="300" rx="20" fill="#e8f1db"/>
-      <circle cx="442" cy="54" r="25" fill="#ffe59a"/>
-      <path d="M0 200Q100 163 217 201T520 190V300H0Z" fill="#a4c985"/>
-      <g fill="#719669">
-        <circle cx="49" cy="103" r="39"/><circle cx="88" cy="83" r="35"/><circle cx="480" cy="117" r="38"/>
-        <circle cx="440" cy="91" r="31"/>
-      </g>
-      <path d="M58 120V208M469 123V208" stroke="#896348" stroke-width="15" stroke-linecap="round"/>
-      <path d="M174 185L267 105L361 185V246H174Z" fill="#f3c79c" stroke="#785b4b" stroke-width="4"/>
-      <path d="M158 184L267 88L378 184" fill="#d76d75" stroke="#785b4b" stroke-width="5" stroke-linejoin="round"/>
-      <g fill="#fff3c9" stroke="#a96c5a" stroke-width="2">
-        <circle cx="214" cy="137" r="10"/><circle cx="240" cy="115" r="10"/><circle cx="267" cy="105" r="10"/>
-        <circle cx="294" cy="116" r="10"/><circle cx="322" cy="141" r="10"/>
-      </g>
-      <path d="M245 246V202Q267 178 289 202V246Z" fill="#8e7059" stroke="#785b4b" stroke-width="4"/>
-      ${storyCharacter('João', `
-        <ellipse cx="119" cy="248" rx="26" ry="10" fill="#65884f" opacity=".28"/>
-        <circle cx="119" cy="205" r="20" fill="#ffd6b5" stroke="#67515a" stroke-width="3"/>
-        <path d="M99 201Q99 178 120 181Q139 183 138 201Z" fill="#805740" stroke="#67515a" stroke-width="3"/>
-        <circle cx="113" cy="207" r="2.5" fill="#433b43"/><circle cx="126" cy="207" r="2.5" fill="#433b43"/>
-        <circle cx="106" cy="214" r="3.5" fill="#f39aa4" opacity=".72"/><circle cx="133" cy="214" r="3.5" fill="#f39aa4" opacity=".72"/>
-        <path d="M112 216Q119 222 127 216" fill="none" stroke="#b97879" stroke-width="2"/>
-        <path d="M100 229L138 229L147 269H91Z" fill="#6294bc" stroke="#67515a" stroke-width="3"/>
-        <path d="M103 234L88 248M135 234L150 247" stroke="#ffd6b5" stroke-width="7" stroke-linecap="round"/>
-      `)}
-      ${storyCharacter('Maria', `
-        <ellipse cx="399" cy="249" rx="26" ry="10" fill="#65884f" opacity=".28"/>
-        <circle cx="399" cy="205" r="20" fill="#ffd6b5" stroke="#67515a" stroke-width="3"/>
-        <path d="M379 202Q376 176 401 181Q424 184 419 208L414 219L410 192L387 193Z" fill="#8b553f" stroke="#67515a" stroke-width="3"/>
-        <circle cx="393" cy="207" r="2.5" fill="#433b43"/><circle cx="406" cy="207" r="2.5" fill="#433b43"/>
-        <circle cx="386" cy="214" r="3.5" fill="#f39aa4" opacity=".72"/><circle cx="413" cy="214" r="3.5" fill="#f39aa4" opacity=".72"/>
-        <path d="M392 216Q399 222 407 216" fill="none" stroke="#b97879" stroke-width="2"/>
-        <path d="M380 229L418 229L428 269H370Z" fill="#d77b91" stroke="#67515a" stroke-width="3"/>
-        <path d="M383 234L367 248M415 234L431 247" stroke="#ffd6b5" stroke-width="7" stroke-linecap="round"/>
-      `)}
-    </svg>
-  `,
-  patinho: `
-    <svg class="storybook-illustration" viewBox="0 0 520 300" role="group" aria-label="Desenho do patinho feio no lago">
-      <rect width="520" height="300" rx="20" fill="#eaf4e5"/>
-      <circle cx="425" cy="53" r="27" fill="#ffe79b"/>
-      <path d="M0 172Q100 139 190 174T370 166T520 173V300H0Z" fill="#9dc786"/>
-      <path d="M0 215Q113 180 246 219T520 211V300H0Z" fill="#89c8db"/>
-      <path d="M0 256Q104 235 205 256T420 250T520 254V300H0Z" fill="#72b5cb"/>
-      <g fill="#f5f1cf"><ellipse cx="79" cy="226" rx="31" ry="8"/><ellipse cx="441" cy="245" rx="36" ry="9"/></g>
-      <g fill="#559978">
-        <path d="M77 220Q83 193 101 207Q112 218 102 227Z"/><path d="M408 239Q417 211 437 225Q448 238 436 247Z"/>
-      </g>
-      ${storyCharacter('o patinho', `
-        <ellipse cx="190" cy="223" rx="47" ry="30" fill="#f4d276" stroke="#76604b" stroke-width="4"/>
-        <circle cx="213" cy="187" r="26" fill="#f5dc8c" stroke="#76604b" stroke-width="4"/>
-        <path d="M232 190L260 199L232 207Z" fill="#e7964f" stroke="#76604b" stroke-width="3" stroke-linejoin="round"/>
-        <circle cx="220" cy="183" r="3.5" fill="#433d45"/>
-        <circle cx="207" cy="194" r="4" fill="#f39aa4" opacity=".72"/><circle cx="229" cy="194" r="4" fill="#f39aa4" opacity=".72"/>
-        <path d="M157 220Q180 194 205 219Q180 240 157 220Z" fill="#e9c865" stroke="#76604b" stroke-width="3"/>
-        <path d="M172 250L168 261M202 250L205 261" stroke="#d88a4e" stroke-width="4" stroke-linecap="round"/>
-      `)}
-      ${storyCharacter('um cisne', `
-        <ellipse cx="365" cy="222" rx="51" ry="23" fill="#fffaf0" stroke="#76604b" stroke-width="4"/>
-        <path d="M333 222Q334 181 360 172Q378 166 383 180Q385 194 368 199L365 220" fill="none" stroke="#fffaf0" stroke-width="16" stroke-linecap="round"/>
-        <path d="M377 176L400 181L379 187Z" fill="#e6a14e" stroke="#76604b" stroke-width="2"/>
-        <circle cx="370" cy="175" r="2.5" fill="#433d45"/>
-        <circle cx="363" cy="182" r="3" fill="#f3a5a8" opacity=".72"/>
-        <path d="M344 217Q365 198 390 218Q368 236 344 217Z" fill="#eef0ef" stroke="#c4c4bf" stroke-width="2"/>
-      `)}
-      <path d="M115 189Q132 180 147 189M288 257Q308 248 329 257" fill="none" stroke="#d7f0e2" stroke-width="4" stroke-linecap="round"/>
-    </svg>
-  `,
-  lebreTartaruga: `
-    <svg class="storybook-illustration" viewBox="0 0 520 300" role="group" aria-label="Desenho da corrida entre a lebre e a tartaruga">
-      <rect width="520" height="300" rx="20" fill="#e8f2de"/>
-      <circle cx="91" cy="54" r="25" fill="#ffe79c"/>
-      <path d="M0 184Q130 140 257 184T520 173V300H0Z" fill="#a8cc8d"/>
-      <path d="M0 232Q140 211 272 237T520 225V300H0Z" fill="#83b672"/>
-      <path d="M35 263Q178 227 326 254T520 243" fill="none" stroke="#e6cf9e" stroke-width="22" stroke-linecap="round"/>
-      <path d="M444 91V245" stroke="#8a6547" stroke-width="6"/>
-      <path d="M449 94H493L481 117H449Z" fill="#e87b78" stroke="#765843" stroke-width="3"/>
-      <g fill="#67945e"><circle cx="40" cy="133" r="32"/><circle cx="78" cy="116" r="30"/><circle cx="488" cy="159" r="33"/></g>
-      ${storyCharacter('a lebre', `
-        <ellipse cx="186" cy="217" rx="38" ry="23" fill="#d8b59b" stroke="#71594e" stroke-width="4"/>
-        <circle cx="217" cy="188" r="23" fill="#e6c5a9" stroke="#71594e" stroke-width="4"/>
-        <path d="M207 169Q192 118 202 124Q218 136 221 166M222 167Q222 119 231 127Q243 141 234 171" fill="#d8b59b" stroke="#71594e" stroke-width="4" stroke-linejoin="round"/>
-        <circle cx="224" cy="186" r="3" fill="#423b3c"/><ellipse cx="238" cy="195" rx="6" ry="4" fill="#ce8f88"/>
-        <circle cx="211" cy="197" r="3.5" fill="#f39aa4" opacity=".72"/><circle cx="230" cy="199" r="3.5" fill="#f39aa4" opacity=".72"/>
-        <path d="M159 224L145 242M187 233L183 247M206 226L219 242" stroke="#71594e" stroke-width="5" stroke-linecap="round"/>
-        <path d="M154 209Q140 200 150 191" fill="none" stroke="#e6c5a9" stroke-width="8" stroke-linecap="round"/>
-      `)}
-      ${storyCharacter('a tartaruga', `
-        <ellipse cx="337" cy="241" rx="39" ry="20" fill="#77aa68" stroke="#536f4c" stroke-width="4"/>
-        <path d="M303 234Q305 204 337 204Q370 205 372 234Z" fill="#8cba78" stroke="#536f4c" stroke-width="4"/>
-        <path d="M309 225L327 211L344 226L361 211" fill="none" stroke="#5e8a58" stroke-width="4"/>
-        <circle cx="373" cy="232" r="17" fill="#9bc985" stroke="#536f4c" stroke-width="4"/>
-        <circle cx="378" cy="228" r="2.5" fill="#344539"/>
-        <circle cx="365" cy="238" r="3" fill="#f39aa4" opacity=".72"/><circle cx="384" cy="238" r="3" fill="#f39aa4" opacity=".72"/>
-        <path d="M313 254L309 266M341 255L344 266M366 250L374 261" stroke="#536f4c" stroke-width="5" stroke-linecap="round"/>
-      `)}
-    </svg>
-  `
-};
-
-function pageCharacter(label, artwork) {
-  return `
-    <g class="storybook-character" tabindex="0" role="button"
-      aria-label="Toque para movimentar ${escapeStoryText(label)}"
-      onclick="animateStoryCharacter(this)"
-      onkeydown="handleStoryCharacterKey(event, this)">
-      ${artwork}
-    </g>
-  `;
-}
-
-const storyIllustrationDefs = `
-  <defs>
-    <linearGradient id="storySkin" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffe4ce"/>
-      <stop offset=".58" stop-color="#e9b897"/>
-      <stop offset="1" stop-color="#c98f71"/>
-    </linearGradient>
-    <linearGradient id="storyRedCloth" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#df675f"/><stop offset="1" stop-color="#8f3035"/>
-    </linearGradient>
-    <linearGradient id="storyBlueCloth" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#8eb8d4"/><stop offset="1" stop-color="#456c91"/>
-    </linearGradient>
-    <linearGradient id="storyGreenCloth" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#a8c9a0"/><stop offset="1" stop-color="#51775e"/>
-    </linearGradient>
-    <linearGradient id="storyLilacCloth" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#d5b9d8"/><stop offset="1" stop-color="#806891"/>
-    </linearGradient>
-    <linearGradient id="storyGoldCloth" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#e9cc83"/><stop offset="1" stop-color="#9d7641"/>
-    </linearGradient>
-    <linearGradient id="storyBrownCloth" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#c59068"/><stop offset="1" stop-color="#765340"/>
-    </linearGradient>
-    <linearGradient id="storyWolfFur" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#b6b5b1"/><stop offset="1" stop-color="#666b70"/>
-    </linearGradient>
-    <linearGradient id="storyPigSkin" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#f8c9bd"/><stop offset="1" stop-color="#c98378"/>
-    </linearGradient>
-    <linearGradient id="storyDuckFeather" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#ffe89a"/><stop offset="1" stop-color="#d59d48"/>
-    </linearGradient>
-    <linearGradient id="storySwanFeather" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#fffefb"/><stop offset="1" stop-color="#cbd6d8"/>
-    </linearGradient>
-    <linearGradient id="storyShell" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#a7b879"/><stop offset="1" stop-color="#566b4a"/>
-    </linearGradient>
-    <linearGradient id="storySky" x1="0" y1="0" x2="0" y2="1">
-      <stop stop-color="#d9e8ef"/><stop offset="1" stop-color="#f2e7d2"/>
-    </linearGradient>
-    <linearGradient id="storyGrass" x1="0" y1="0" x2="0" y2="1">
-      <stop stop-color="#aec69a"/><stop offset="1" stop-color="#6e8d67"/>
-    </linearGradient>
-    <linearGradient id="storyWater" x1="0" y1="0" x2="0" y2="1">
-      <stop stop-color="#b6d6df"/><stop offset="1" stop-color="#6f9eae"/>
-    </linearGradient>
-    <linearGradient id="storyWall" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#f4e5cf"/><stop offset="1" stop-color="#c5a890"/>
-    </linearGradient>
-  </defs>
-`;
-
-const storyIllustrationBackgrounds = {
-  forest: '<rect width="520" height="300" fill="url(#storySky)"/><path d="M0 166Q108 115 205 164T520 147V300H0Z" fill="#9caf91"/><path d="M0 220Q125 181 246 216T520 202V300H0Z" fill="url(#storyGrass)"/><path d="M247 300Q262 246 274 210Q286 176 305 151" fill="none" stroke="#d7c6a5" stroke-width="27"/><g fill="#75876d" stroke="#65785e" stroke-width="4"><path d="M43 198V80M470 202V65" stroke="#785c46" stroke-width="12"/><circle cx="43" cy="72" r="44"/><circle cx="470" cy="57" r="51"/><circle cx="80" cy="95" r="31"/><circle cx="433" cy="90" r="34"/></g><circle cx="343" cy="58" r="19" fill="#eacb87"/>',
-  cottage: '<rect width="520" height="300" fill="url(#storySky)"/><path d="M0 186Q115 143 242 183T520 164V300H0Z" fill="#a9bb95"/><path d="M0 223Q130 197 520 215V300H0Z" fill="url(#storyGrass)"/><g transform="translate(359 149)"><path d="M-5 76V-4L52-54L110-4V76Z" fill="#e5c9a8" stroke="#705544" stroke-width="4"/><path d="M-12-3L52-66L117-3" fill="none" stroke="#9b5b4e" stroke-width="11"/><rect x="38" y="24" width="28" height="52" rx="3" fill="#725343"/><rect x="2" y="9" width="23" height="24" fill="#bfd7de" stroke="#705544" stroke-width="3"/><rect x="79" y="9" width="23" height="24" fill="#bfd7de" stroke="#705544" stroke-width="3"/></g><circle cx="95" cy="70" r="20" fill="#eacb87"/>',
-  garden: '<rect width="520" height="300" fill="url(#storySky)"/><path d="M0 160Q95 104 200 157T392 147T520 132V300H0Z" fill="#aabd9c"/><path d="M0 218Q140 181 270 211T520 196V300H0Z" fill="url(#storyGrass)"/><g fill="#75886c"><circle cx="48" cy="192" r="34"/><circle cx="91" cy="186" r="42"/><circle cx="450" cy="190" r="39"/><circle cx="487" cy="197" r="31"/></g><path d="M196 300Q244 255 290 300" fill="#cdbb9c"/><circle cx="359" cy="58" r="20" fill="#eacb87"/>',
-  meadow: '<rect width="520" height="300" fill="url(#storySky)"/><path d="M0 170Q104 118 211 163T520 145V300H0Z" fill="#9cab87"/><path d="M0 211Q112 183 238 207T520 189V300H0Z" fill="url(#storyGrass)"/><path d="M0 269Q142 241 260 271T520 250" fill="none" stroke="#d2c19e" stroke-width="20"/><g fill="#f3e7d0"><circle cx="57" cy="230" r="4"/><circle cx="116" cy="257" r="4"/><circle cx="455" cy="226" r="4"/><circle cx="398" cy="250" r="4"/></g><circle cx="377" cy="59" r="20" fill="#eacb87"/>',
-  ballroom: '<rect width="520" height="300" fill="url(#storyWall)"/><path d="M0 0H520V35H0Z" fill="#b88773"/><path d="M0 220H520V300H0Z" fill="#9e7664"/><path d="M0 225H520M0 254H520M0 280H520" stroke="#c69a7f" stroke-width="3"/><g fill="#b7cbd0" stroke="#9b7564" stroke-width="7"><path d="M46 156V75Q46 42 79 42T112 75V156Z"/><path d="M203 156V75Q203 42 236 42T269 75V156Z"/><path d="M360 156V75Q360 42 393 42T426 75V156Z"/></g><path d="M0 174H520" stroke="#d5bba0" stroke-width="8"/><circle cx="260" cy="42" r="7" fill="#d0a85e"/><path d="M260 42V67M243 67H277M248 67L240 81M272 67L280 81" stroke="#d0a85e" stroke-width="3"/>',
-  bedroom: '<rect width="520" height="300" fill="url(#storyWall)"/><path d="M0 211H520V300H0Z" fill="#a87e63"/><path d="M0 219H520M0 252H520M0 282H520" stroke="#c39879" stroke-width="3"/><rect x="48" y="48" width="125" height="120" rx="4" fill="#b9d1d2" stroke="#8c6b54" stroke-width="8"/><path d="M111 49V167M49 108H171" stroke="#8c6b54" stroke-width="5"/><path d="M299 197V138Q299 104 337 104H462V220H299Z" fill="#9e7770" stroke="#76584e" stroke-width="4"/><path d="M310 148H450" stroke="#e2c6af" stroke-width="12"/><circle cx="413" cy="64" r="24" fill="#e4bd76"/>',
-  tower: '<rect width="520" height="300" fill="url(#storySky)"/><path d="M0 190Q118 143 238 183T520 165V300H0Z" fill="#a8b994"/><path d="M0 235Q158 202 520 222V300H0Z" fill="url(#storyGrass)"/><g transform="translate(367 72)"><path d="M5 222V24H132V222Z" fill="#c5b39a" stroke="#897b69" stroke-width="5"/><path d="M-7 29L71-33L145 29Z" fill="#8d665a" stroke="#70564d" stroke-width="4"/><path d="M42 87Q71 57 99 87V131H42Z" fill="#8faaa9" stroke="#897b69" stroke-width="5"/><path d="M62 222V163Q70 146 80 163V222Z" fill="#806b59"/></g><circle cx="96" cy="57" r="20" fill="#eacb87"/>',
-  village: '<rect width="520" height="300" fill="url(#storySky)"/><path d="M0 174Q108 128 238 170T520 153V300H0Z" fill="#9daf90"/><path d="M0 223Q170 187 520 207V300H0Z" fill="url(#storyGrass)"/><g transform="translate(52 147)"><path d="M0 52V-7L48-49L96-7V52Z" fill="#dfc29b" stroke="#765b47" stroke-width="3"/><path d="M-6-7L48-58L102-7" fill="none" stroke="#98614f" stroke-width="8"/><rect x="37" y="15" width="22" height="37" fill="#765541"/></g><g transform="translate(349 162)"><path d="M0 45V-3L42-39L83-3V45Z" fill="#d8b995" stroke="#765b47" stroke-width="3"/><path d="M-5-3L42-47L89-3" fill="none" stroke="#84634d" stroke-width="8"/><rect x="31" y="13" width="20" height="32" fill="#765541"/></g>',
-  candywood: '<rect width="520" height="300" fill="#e7dce0"/><path d="M0 167Q126 119 231 162T520 150V300H0Z" fill="#b0b9a2"/><path d="M0 222Q134 183 520 211V300H0Z" fill="#879d82"/><g><path d="M57 206V108M457 206V91" stroke="#8b6a58" stroke-width="12"/><circle cx="57" cy="88" r="42" fill="#c5b5c2"/><circle cx="457" cy="72" r="48" fill="#a6b8ad"/><path d="M159 157V81" stroke="#9e735b" stroke-width="8"/><circle cx="159" cy="72" r="26" fill="#d9b7a3"/><path d="M152 71Q159 45 166 71Q180 80 159 88Q138 80 152 71Z" fill="#f4e3bf"/></g><circle cx="335" cy="57" r="17" fill="#efcf91"/>',
-  lake: '<rect width="520" height="300" fill="url(#storySky)"/><path d="M0 152Q112 106 207 151T520 137V211H0Z" fill="#a8b99a"/><path d="M0 188Q154 174 520 194V300H0Z" fill="url(#storyWater)"/><path d="M0 184Q112 168 224 185T520 180" fill="none" stroke="#d3e2df" stroke-width="8"/><path d="M0 225Q108 211 202 226M277 245Q374 231 520 247M63 275Q159 264 244 278" fill="none" stroke="#c9dfe0" stroke-width="3" opacity=".8"/><g fill="#748a6d"><circle cx="53" cy="161" r="29"/><circle cx="91" cy="158" r="38"/><circle cx="456" cy="157" r="36"/></g><circle cx="348" cy="57" r="19" fill="#eacb87"/>',
-  winter: '<rect width="520" height="300" fill="#d8e5e9"/><circle cx="377" cy="61" r="22" fill="#f0d9a8"/><path d="M0 162Q127 111 247 164T520 143V300H0Z" fill="#a9bbc1"/><path d="M0 219Q142 187 273 215T520 197V300H0Z" fill="#f4f1e8"/><path d="M0 266Q145 236 280 266T520 247V300H0Z" fill="#e1e7e5"/><g stroke="#796b5f" stroke-width="8" fill="none"><path d="M78 227V96M78 137L48 109M78 157L108 120M452 213V72M452 117L420 92M452 140L485 104"/></g><g fill="#d7e3e3"><circle cx="178" cy="69" r="4"/><circle cx="296" cy="94" r="4"/><circle cx="333" cy="132" r="4"/><circle cx="221" cy="151" r="4"/></g>'
-};
-
-const storyHumanLooks = {
-  red: { hair: '#49362d', outfit: 'url(#storyRedCloth)', headwear: 'hood', dress: true },
-  granny: { hair: '#aaa6a0', outfit: 'url(#storyBlueCloth)', headwear: 'bun', dress: true },
-  cinderella: { hair: '#74513b', outfit: 'url(#storyBlueCloth)', headwear: 'tiara', dress: true },
-  fairy: { hair: '#9a6745', outfit: 'url(#storyLilacCloth)', headwear: 'flower', dress: true },
-  prince: { hair: '#49362d', outfit: 'url(#storyGoldCloth)', headwear: 'crown', dress: false },
-  rapunzel: { hair: '#c99543', outfit: 'url(#storyGreenCloth)', headwear: 'long', dress: true },
-  traveler: { hair: '#594236', outfit: 'url(#storyBrownCloth)', headwear: 'none', dress: false },
-  joao: { hair: '#594236', outfit: 'url(#storyBlueCloth)', headwear: 'none', dress: false },
-  maria: { hair: '#76513d', outfit: 'url(#storyRedCloth)', headwear: 'ribbon', dress: true },
-  lady: { hair: '#9a8370', outfit: 'url(#storyLilacCloth)', headwear: 'none', dress: true }
-};
-
-const storyHumanArms = {
-  stand: '<path d="M-14-62Q-24-48-20-32M14-62Q24-48 20-32"/>',
-  walk: '<path d="M-14-62Q-25-49-19-35M14-62Q25-52 22-42"/>',
-  carry: '<path d="M-14-62Q-25-50-14-37M14-62Q27-52 30-39"/>',
-  wave: '<path d="M-14-62Q-25-48-20-32M14-62Q29-78 24-91"/>',
-  point: '<path d="M-14-62Q-25-49-19-35M14-62Q28-55 38-61"/>',
-  dance: '<path d="M-14-62Q-31-75-36-85M14-62Q31-75 36-85"/>',
-  read: '<path d="M-14-62Q-24-50-12-43M14-62Q24-50 12-43"/>'
-};
-
-function storyFigureScale(character) {
-  return (character.scale || 1) * 1.15;
-}
-
-function storyHuman(character) {
-  const look = storyHumanLooks[character.style];
-  if (!look) throw new Error(`Unknown story character style: ${character.style}`);
-  const dress = look.dress
-    ? '<path d="M-15-57Q0-64 15-57L29-16Q0-9-29-16Z" fill="' + look.outfit + '" stroke="#614c43" stroke-width="1.5"/>'
-    : `<path d="M-14-61Q0-67 14-61L20-31H-20Z" fill="${look.outfit}" stroke="#614c43" stroke-width="1.5"/>
-       <path d="M-14-31H14L11-8H2L0-24L-5-8H-14Z" fill="#554a43" stroke="#443c37" stroke-width="1.5"/>`;
-  const longHair = look.headwear === 'long'
-    ? `<path d="M-15-101Q-26-119 0-122Q24-118 17-97L25-48Q12-40 5-57L-9-47L-21-66Z" fill="${look.hair}" stroke="#594438" stroke-width="2"/>`
-    : '';
-  const headwear = {
-    hood: '<path d="M-21-91Q-28-120-3-126Q23-124 22-92L13-101Q0-108-13-99Z" fill="url(#storyRedCloth)" stroke="#743a39" stroke-width="2"/>',
-    bun: '<circle cx="0" cy="-116" r="10" fill="#aaa6a0" stroke="#6b625d" stroke-width="2"/>',
-    tiara: '<path d="M-12-111L-8-121L0-114L8-121L12-110Z" fill="url(#storyGoldCloth)" stroke="#84663d" stroke-width="1.5"/>',
-    flower: '<path d="M-5-113Q0-125 5-113Q17-117 10-108Q16-98 5-102Q0-91-5-102Q-17-98-10-108Q-16-117-5-113Z" fill="#d9a1a8" stroke="#8f6870" stroke-width="1.5"/>',
-    crown: '<path d="M-12-110L-10-120L-2-113L4-122L10-112L13-119L14-107Z" fill="url(#storyGoldCloth)" stroke="#80633e" stroke-width="1.5"/>',
-    ribbon: '<path d="M7-112Q20-120 19-108Q18-99 8-105L14-96L5-101Z" fill="#b34f55" stroke="#713f43" stroke-width="1.5"/>'
-  }[look.headwear] || '';
-  const arms = storyHumanArms[character.pose] || storyHumanArms.stand;
-  const legs = look.dress
-    ? '<path d="M-12-16L-10 0M12-16L10 0" stroke="url(#storySkin)" stroke-width="6"/><path d="M-16 0H-7M7 0H16" stroke="#493d37" stroke-width="5"/>'
-    : '<path d="M-12-9L-13 0M12-9L13 0" stroke="url(#storySkin)" stroke-width="6"/><path d="M-19 0H-8M8 0H19" stroke="#493d37" stroke-width="5"/>';
-  return pageCharacter(character.name, `
-    <g transform="translate(${character.x} ${character.y}) scale(${storyFigureScale(character)})">
-      <ellipse cx="0" cy="0" rx="22" ry="4" fill="#3c4239" opacity=".22"/>
-      ${longHair}
-      ${legs}
-      <path d="M-5-70L-5-61M5-70L5-61" stroke="url(#storySkin)" stroke-width="8"/>
-      ${arms}
-      <path d="M-14-62Q0-69 14-62" stroke="url(#storySkin)" stroke-width="8" fill="none"/>
-      ${dress}
-      <path d="M-8-56L0-48L8-56" fill="none" stroke="#f3e8d6" stroke-width="2"/>
-      <ellipse cx="0" cy="-92" rx="17" ry="21" fill="url(#storySkin)" stroke="#8b6552" stroke-width="1.5"/>
-      <path d="M-16-95Q-18-117 0-119Q19-117 17-94L11-103Q0-108-7-101Z" fill="${look.hair}" stroke="#594438" stroke-width="2"/>
-      ${headwear}
-      <path d="M-10-95Q-7-97-4-95M4-95Q7-97 10-95" fill="none" stroke="#594438" stroke-width="1.4"/>
-      <ellipse cx="-6" cy="-91" rx="2.3" ry="3" fill="#fffdf8"/><ellipse cx="6" cy="-91" rx="2.3" ry="3" fill="#fffdf8"/>
-      <circle cx="-5.5" cy="-91" r="1.15" fill="#342e2b"/><circle cx="6.5" cy="-91" r="1.15" fill="#342e2b"/>
-      <path d="M0-88L-1-83L2-82" fill="none" stroke="#ad795f" stroke-width="1.2"/>
-      <path d="M-5-77Q0-74 5-77" fill="none" stroke="#914f4b" stroke-width="1.6"/>
-      ${look.headwear === 'hood' ? '<path d="M-18-91Q0-103 18-91" fill="none" stroke="#7c3033" stroke-width="3"/>' : ''}
-      ${look.headwear === 'long' ? '<path d="M-15-70Q-18-53-10-42" fill="none" stroke="#edcf87" stroke-width="2"/>' : ''}
-    </g>
-  `);
-}
-
-function storyPig(character) {
-  return pageCharacter(character.name, `
-    <g transform="translate(${character.x} ${character.y}) scale(${storyFigureScale(character)})">
-      <ellipse cx="0" cy="0" rx="28" ry="5" fill="#3c4239" opacity=".2"/>
-      <path d="M-18-28L-20-4M-5-27L-4-3M12-27L13-3M24-25L25-3" stroke="#b87770" stroke-width="7"/>
-      <ellipse cx="0" cy="-31" rx="34" ry="22" fill="url(#storyPigSkin)" stroke="#805751" stroke-width="2"/>
-      <path d="M-15-45Q-22-68-10-70Q-2-67-2-51M12-49Q15-72 26-65Q31-58 21-45" fill="#e7aaa0" stroke="#805751" stroke-width="2"/>
-      <ellipse cx="3" cy="-53" rx="25" ry="23" fill="url(#storyPigSkin)" stroke="#805751" stroke-width="2"/>
-      <ellipse cx="4" cy="-46" rx="14" ry="9" fill="#d99288" stroke="#805751" stroke-width="1.5"/>
-      <ellipse cx="0" cy="-46" rx="2" ry="3" fill="#704640"/><ellipse cx="8" cy="-46" rx="2" ry="3" fill="#704640"/>
-      <ellipse cx="-4" cy="-57" rx="2.4" ry="3" fill="#fffdf8"/><ellipse cx="11" cy="-57" rx="2.4" ry="3" fill="#fffdf8"/>
-      <circle cx="-3.5" cy="-57" r="1.2" fill="#302b28"/><circle cx="11.5" cy="-57" r="1.2" fill="#302b28"/>
-      <path d="M0-37Q5-34 10-38" fill="none" stroke="#805751" stroke-width="1.5"/>
-      <path d="M-31-34Q-44-44-37-52Q-30-56-31-47Q-30-41-24-45" fill="none" stroke="#b87770" stroke-width="3"/>
-      <path d="M-18-21Q0-13 18-21" fill="none" stroke="#f0d7c8" stroke-width="2"/>
-    </g>
-  `);
-}
-
-function storyWolf(character) {
-  return pageCharacter(character.name, `
-    <g transform="translate(${character.x} ${character.y}) scale(${storyFigureScale(character)})">
-      <ellipse cx="0" cy="0" rx="38" ry="5" fill="#3c4239" opacity=".2"/>
-      <path d="M-28-31L-33-4M-7-29L-9-3M18-28L22-3M34-31L38-4" stroke="#777b7e" stroke-width="8"/>
-      <ellipse cx="2" cy="-36" rx="42" ry="23" fill="url(#storyWolfFur)" stroke="#55595d" stroke-width="2"/>
-      <path d="M-35-42Q-49-53-45-64Q-40-72-34-58Q-25-52-18-45" fill="url(#storyWolfFur)" stroke="#55595d" stroke-width="2"/>
-      <path d="M13-51Q13-78 27-80L34-56M38-56Q48-78 57-68L52-48" fill="#898d90" stroke="#55595d" stroke-width="2"/>
-      <ellipse cx="34" cy="-48" rx="25" ry="24" fill="url(#storyWolfFur)" stroke="#55595d" stroke-width="2"/>
-      <path d="M42-40Q62-43 64-32Q59-23 40-30Z" fill="#d6c6b6" stroke="#655d58" stroke-width="1.5"/>
-      <ellipse cx="61" cy="-34" rx="5" ry="3.5" fill="#3d3432"/>
-      <ellipse cx="27" cy="-51" rx="3.5" ry="4" fill="#f3eee5"/><circle cx="28" cy="-51" r="1.8" fill="#28292b"/>
-      <path d="M22-59Q27-62 32-59" fill="none" stroke="#46484b" stroke-width="1.6"/>
-      <path d="M47-29Q53-25 58-29" fill="none" stroke="#5b4b46" stroke-width="1.6"/>
-      <path d="M-10-51Q0-60 12-53" fill="none" stroke="#d0d0ca" stroke-width="3" opacity=".7"/>
-    </g>
-  `);
-}
-
-function storyDuck(character) {
-  return pageCharacter(character.name, `
-    <g transform="translate(${character.x} ${character.y}) scale(${storyFigureScale(character)})">
-      <ellipse cx="0" cy="0" rx="32" ry="5" fill="#3c4239" opacity=".18"/>
-      <path d="M-18-15L-20-2M7-15L10-2" stroke="#c88845" stroke-width="3"/>
-      <path d="M-24-31Q-17-56 12-47Q34-39 28-20Q15-8-11-17Z" fill="url(#storyDuckFeather)" stroke="#8b704b" stroke-width="2"/>
-      <path d="M-14-30Q-3-47 15-30Q4-20-12-22Z" fill="#d4ae63" stroke="#9d814f" stroke-width="1.5"/>
-      <circle cx="14" cy="-51" r="17" fill="url(#storyDuckFeather)" stroke="#8b704b" stroke-width="2"/>
-      <path d="M27-50L43-46L28-40Z" fill="#d78a42" stroke="#8b623e" stroke-width="1.5"/>
-      <ellipse cx="18" cy="-54" rx="3" ry="3.5" fill="#fffdf8"/><circle cx="19" cy="-54" r="1.5" fill="#292b29"/>
-      <path d="M-26-28Q-35-34-37-29" fill="none" stroke="#e6c876" stroke-width="4"/>
-    </g>
-  `);
-}
-
-function storySwan(character) {
-  return pageCharacter(character.name, `
-    <g transform="translate(${character.x} ${character.y}) scale(${storyFigureScale(character)})">
-      <ellipse cx="0" cy="0" rx="38" ry="5" fill="#3c4239" opacity=".18"/>
-      <ellipse cx="0" cy="-23" rx="38" ry="19" fill="url(#storySwanFeather)" stroke="#8a8b86" stroke-width="2"/>
-      <path d="M-18-20Q-11-45 5-42Q20-40 14-30Q10-24 2-23" fill="none" stroke="url(#storySwanFeather)" stroke-width="13" stroke-linecap="round"/>
-      <path d="M3-40Q8-62 24-63Q36-63 35-51Q33-42 23-39" fill="none" stroke="url(#storySwanFeather)" stroke-width="10" stroke-linecap="round"/>
-      <path d="M31-53L47-50L33-45Z" fill="#d99a4e" stroke="#866344" stroke-width="1.2"/>
-      <ellipse cx="28" cy="-57" rx="2.5" ry="3" fill="#fffdf8"/><circle cx="29" cy="-57" r="1.2" fill="#292b29"/>
-      <path d="M-23-23Q-5-39 20-22Q0-10-23-23Z" fill="#eef0ef" stroke="#c5c6c2" stroke-width="1.5"/>
-    </g>
-  `);
-}
-
-function storyHare(character) {
-  return pageCharacter(character.name, `
-    <g transform="translate(${character.x} ${character.y}) scale(${storyFigureScale(character)})">
-      <ellipse cx="0" cy="0" rx="32" ry="5" fill="#3c4239" opacity=".18"/>
-      <path d="M-21-24L-25-3M1-24L0-3M20-22L25-3" stroke="#997a63" stroke-width="7"/>
-      <ellipse cx="-2" cy="-28" rx="33" ry="21" fill="#b49379" stroke="#69564a" stroke-width="2"/>
-      <path d="M-12-45Q-29-75-20-83Q-10-86-3-48M0-48Q-3-82 7-88Q18-82 11-43" fill="#b49379" stroke="#69564a" stroke-width="2"/>
-      <ellipse cx="14" cy="-50" rx="22" ry="21" fill="#c6a58c" stroke="#69564a" stroke-width="2"/>
-      <ellipse cx="33" cy="-43" rx="8" ry="5" fill="#d6b49b" stroke="#69564a" stroke-width="1.5"/>
-      <ellipse cx="17" cy="-54" rx="3" ry="3.5" fill="#fffdf8"/><circle cx="18" cy="-54" r="1.5" fill="#2f2a28"/>
-      <ellipse cx="38" cy="-44" rx="2.5" ry="2" fill="#a96c6c"/>
-      <path d="M-29-31Q-42-40-34-48" fill="none" stroke="#b49379" stroke-width="7"/>
-    </g>
-  `);
-}
-
-function storyTurtle(character) {
-  return pageCharacter(character.name, `
-    <g transform="translate(${character.x} ${character.y}) scale(${storyFigureScale(character)})">
-      <ellipse cx="0" cy="0" rx="36" ry="5" fill="#3c4239" opacity=".18"/>
-      <path d="M-27-17L-31-3M-10-16L-11-2M14-16L15-2M29-16L31-2" stroke="#77936d" stroke-width="8"/>
-      <ellipse cx="0" cy="-25" rx="37" ry="22" fill="url(#storyShell)" stroke="#4e6148" stroke-width="2"/>
-      <path d="M-26-27Q-20-54 2-53Q25-52 28-27Z" fill="url(#storyShell)" stroke="#4e6148" stroke-width="2"/>
-      <path d="M-17-37L-4-48L10-37L22-46M-4-48L-2-29M10-37L15-27" fill="none" stroke="#d1d1a2" stroke-width="1.6"/>
-      <circle cx="39" cy="-26" r="17" fill="#91ab7e" stroke="#4e6148" stroke-width="2"/>
-      <ellipse cx="45" cy="-29" rx="2.6" ry="3" fill="#fffdf8"/><circle cx="46" cy="-29" r="1.3" fill="#292b29"/>
-      <path d="M42-19Q47-16 51-19" fill="none" stroke="#5d6e52" stroke-width="1.4"/>
-    </g>
-  `);
-}
-
-function storyBird(character) {
-  return pageCharacter(character.name, `
-    <g transform="translate(${character.x} ${character.y}) scale(${storyFigureScale(character)})">
-      <ellipse cx="0" cy="0" rx="20" ry="3" fill="#3c4239" opacity=".18"/>
-      <ellipse cx="0" cy="-18" rx="22" ry="14" fill="#b78a5b" stroke="#72583f" stroke-width="1.5"/>
-      <path d="M-7-20Q4-38 17-19Q7-10-7-14Z" fill="#d4ad75" stroke="#72583f" stroke-width="1.2"/>
-      <circle cx="15" cy="-31" r="11" fill="#b78a5b" stroke="#72583f" stroke-width="1.5"/>
-      <path d="M24-31L36-28L25-24Z" fill="#d7964e"/>
-      <circle cx="18" cy="-33" r="2" fill="#302b28"/>
-      <path d="M-8-6L-11 0M6-6L8 0" stroke="#72583f" stroke-width="2"/>
-    </g>
-  `);
-}
-
-function renderStoryCharacter(character) {
-  const renderers = {
-    human: storyHuman,
-    pig: storyPig,
-    wolf: storyWolf,
-    duck: storyDuck,
-    swan: storySwan,
-    hare: storyHare,
-    turtle: storyTurtle,
-    bird: storyBird
-  };
-  const renderer = renderers[character.type];
-  if (!renderer) throw new Error(`Unknown story illustration character: ${character.type}`);
-  return renderer(character);
-}
-
-const storyPageProps = {
-  flowers: '<g fill="#f3e7d0" stroke="#71815b" stroke-width="2"><path d="M75 260V230M96 266V238M462 263V230" fill="none"/><circle cx="75" cy="226" r="7" fill="#d77d79"/><circle cx="96" cy="234" r="7" fill="#e2bb67"/><circle cx="462" cy="226" r="7" fill="#b58caf"/></g>',
-  basket: '<g transform="translate(287 248)" stroke="#76583e" stroke-width="2"><path d="M-20-10H20L16 17H-16Z" fill="#bc8b50"/><path d="M-11-10Q-8-29 0-29Q9-29 12-10" fill="none"/><path d="M-15-2H17M-14 6H16" stroke="#e5c27e"/></g>',
-  footprints: '<g fill="#705b4a" opacity=".55"><ellipse cx="275" cy="257" rx="4" ry="7" transform="rotate(-25 275 257)"/><ellipse cx="298" cy="269" rx="4" ry="7" transform="rotate(20 298 269)"/><ellipse cx="319" cy="260" rx="4" ry="7"/></g>',
-  cottage: '<g transform="translate(426 164)"><path d="M-4 44V-7L42-48L88-7V44Z" fill="#e5c9a8" stroke="#705544" stroke-width="3"/><path d="M-10-6L42-57L94-6" fill="none" stroke="#9b5b4e" stroke-width="8"/><rect x="31" y="12" width="22" height="32" rx="2" fill="#725343"/><rect x="4" y="2" width="16" height="17" fill="#bfd7de" stroke="#705544" stroke-width="2"/></g>',
-  door: '<g transform="translate(436 215)"><path d="M0 42V-22Q22-47 44-22V42" fill="#765541" stroke="#4e3b31" stroke-width="3"/><circle cx="35" cy="10" r="2.5" fill="#e1c384"/></g>',
-  picnic: '<g transform="translate(330 258)"><path d="M-57-22H58V-14H-57Z" fill="#a8794e"/><path d="M-45-14L-51 26M46-14L52 26" stroke="#75543c" stroke-width="5"/><path d="M-48-24Q-36-42-24-24M-3-24Q10-44 23-24" fill="#d57b54" stroke="#7c5544" stroke-width="2"/></g>',
-  strawHouse: '<g transform="translate(420 185)"><path d="M-2 48V-7L42-45L87-7V48Z" fill="#d8bf82" stroke="#765c43" stroke-width="3"/><path d="M-8-6L42-54L94-6" fill="none" stroke="#b79a5e" stroke-width="10" stroke-linecap="round"/><path d="M12 2L22 12M35-8L48 7M59 3L69 14" stroke="#f0dda8" stroke-width="3"/></g>',
-  woodHouse: '<g transform="translate(420 185)"><path d="M-2 48V-7L42-45L87-7V48Z" fill="#b8855f" stroke="#684e3b" stroke-width="3"/><path d="M-8-6L42-54L94-6" fill="none" stroke="#83593e" stroke-width="9"/><path d="M3 9H80M5 26H80M20-25V45M51-25V45" stroke="#d4a47b" stroke-width="3"/></g>',
-  brickHouse: '<g transform="translate(420 185)"><path d="M-2 48V-7L42-45L87-7V48Z" fill="#c5806f" stroke="#704b43" stroke-width="3"/><path d="M-8-6L42-54L94-6" fill="#9d5149" stroke="#704b43" stroke-width="4"/><path d="M2 5H83M2 22H83M21-16V5M54-16V5M40 22V47" stroke="#e8c4a4" stroke-width="2.5"/></g>',
-  tools: '<g transform="translate(426 257)" stroke="#73563f" stroke-width="4" stroke-linecap="round"><path d="M-20-24L10 12M-27-28L-17-36L-10-29L-18-21M18-30L18 15M10-30H26"/></g>',
-  fairyLight: '<g fill="#f4d781" stroke="#c18c48" stroke-width="1.2"><path d="M432 83L437 96L450 101L437 106L432 119L427 106L414 101L427 96Z"/><circle cx="395" cy="112" r="4"/><circle cx="460" cy="137" r="3"/></g>',
-  slipper: '<g transform="translate(305 255) rotate(-12)"><path d="M-28 0Q-12-2-4-18Q5-26 13-9Q22 1 36 2Q42 8 34 13H-24Q-34 11-28 0Z" fill="#b8d5e4" stroke="#637d8b" stroke-width="2.5"/><path d="M-12 1Q4 5 22 2" fill="none" stroke="#eff9fb" stroke-width="3"/></g>',
-  towerWindow: '<g transform="translate(405 140)"><path d="M-32 40V-28Q0-68 32-28V40Z" fill="#8da8b4" stroke="#594b52" stroke-width="3"/><path d="M0-54V38M-28 0H28" stroke="#e8d8c4" stroke-width="4"/></g>',
-  braid: '<path d="M275 105Q292 127 278 151Q302 174 282 198Q306 222 293 249" fill="none" stroke="#c58b3a" stroke-width="12" stroke-linecap="round"/><path d="M275 111L288 122M279 156L293 168M284 202L298 215" stroke="#efd59b" stroke-width="3"/>',
-  book: '<g transform="translate(410 236)"><path d="M-34-22Q-10-31 0-18Q10-31 34-22V20Q10 10 0 23Q-10 10-34 20Z" fill="#eee2c9" stroke="#705d4b" stroke-width="2"/><path d="M0-18V23M-26-12L-7-8M7-8L27-12" stroke="#aa8b65" stroke-width="1.5"/></g>',
-  village: '<g transform="translate(420 194)"><path d="M-74 44V5L-43-23L-12 5V44Z" fill="#d5b58c" stroke="#705544" stroke-width="2.5"/><path d="M-79 5L-43-29L-7 5" fill="none" stroke="#8b554a" stroke-width="6"/><path d="M18 44V-1L48-28L78-1V44Z" fill="#c9d1c0" stroke="#705544" stroke-width="2.5"/><path d="M12-1L48-34L84-1" fill="none" stroke="#6e7667" stroke-width="6"/></g>',
-  candyHouse: '<g transform="translate(423 178)"><path d="M-45 45V-10L0-48L46-10V45Z" fill="#efd5b8" stroke="#785c4d" stroke-width="3"/><path d="M-52-8L0-59L53-8" fill="#bd7772" stroke="#785c4d" stroke-width="3"/><circle cx="-28" cy="-9" r="8" fill="#e8b56e"/><circle cx="-2" cy="-32" r="8" fill="#e8b56e"/><circle cx="26" cy="-9" r="8" fill="#e8b56e"/><path d="M-7 45V12Q0 0 8 12V45" fill="#8e7059"/></g>',
-  map: '<g transform="translate(410 232) rotate(-8)"><path d="M-47-24L-15-33L14-23L47-32V25L15 34L-15 24L-47 34Z" fill="#e9d8ad" stroke="#856d4c" stroke-width="2"/><path d="M-15-33V24M14-23V34M-35 8L-19-4L-4 3L9-13L26-5" fill="none" stroke="#7a9368" stroke-width="2.5"/><circle cx="27" cy="-5" r="4" fill="#c87561"/></g>',
-  picnicBasket: '<g transform="translate(405 257)" stroke="#76583e" stroke-width="2"><path d="M-23-10H23L18 18H-18Z" fill="#bc8b50"/><path d="M-12-10Q-9-31 0-31Q10-31 13-10" fill="none"/><path d="M-19 0H20M-18 8H19" stroke="#e5c27e"/></g>',
-  nest: '<g transform="translate(152 263)"><path d="M-45 0Q-29-24-12-7Q5-26 19-5Q33-22 46 0Q28 22 0 20Q-29 18-45 0Z" fill="#a7764e" stroke="#6b503d" stroke-width="3"/><ellipse cx="0" cy="-9" rx="27" ry="15" fill="#ead7b4" stroke="#96724f" stroke-width="2"/></g>',
-  snow: '<g fill="#fffdf7" stroke="#b9d1dc" stroke-width="1"><path d="M82 84V102M74 93H90M76 87L88 99M88 87L76 99"/><path d="M458 114V132M450 123H466M452 117L464 129M464 117L452 129"/><circle cx="355" cy="82" r="3"/></g>',
-  waterRipples: '<g fill="none" stroke="#f1fbff" stroke-width="2" opacity=".8"><path d="M58 254Q81 245 104 254T150 254"/><path d="M363 269Q386 260 409 269T455 269"/><path d="M237 243Q254 237 271 243"/></g>',
-  startLine: '<g transform="translate(100 242)"><path d="M0 0V-102" stroke="#665142" stroke-width="4"/><path d="M3-100H72V-65H3Z" fill="#fffdf7" stroke="#665142" stroke-width="2"/><path d="M3-100H38V-82H3ZM38-82H72V-65H38Z" fill="#45413d"/></g>',
-  sleepingTree: '<g transform="translate(398 154)"><path d="M-4 101V-4" stroke="#765b43" stroke-width="17"/><path d="M-48 14Q-58-5-36-13Q-30-40 0-26Q20-50 40-27Q64-21 52 4Q64 25 36 31H-31Q-54 29-48 14Z" fill="#78926b" stroke="#52684d" stroke-width="3"/><path d="M-16-38Q-8-45 0-38M13-37Q20-44 27-36" fill="none" stroke="#f1e7d0" stroke-width="2"/></g>',
-  finishFlag: '<g transform="translate(458 176)"><path d="M0 98V-80" stroke="#705542" stroke-width="5"/><path d="M4-78H63L47-53H4Z" fill="#b95851" stroke="#704c40" stroke-width="2"/><path d="M4-78H33L19-53H4Z" fill="#f8e9d2"/></g>',
-  trophy: '<g transform="translate(420 234)" fill="#d4ae64" stroke="#80623e" stroke-width="2.5"><path d="M-20-31H20V-12Q20 9 0 12Q-20 9-20-12Z"/><path d="M-20-24H-34Q-34-4-18-3M20-24H34Q34-4 18-3M0 12V29M-14 30H14" fill="none"/></g>'
-};
-
-const storyIllustrationPages = {
-  chapeuzinho: [
-    { label: 'Chapeuzinho caminha pela floresta com a cesta', setting: 'forest', props: ['basket', 'flowers'], characters: [{ type: 'human', name: 'Chapeuzinho', style: 'red', pose: 'walk', x: 208, y: 282, scale: .92 }] },
-    { label: 'Chapeuzinho encontra o lobo na trilha', setting: 'forest', props: ['footprints'], characters: [{ type: 'human', name: 'Chapeuzinho', style: 'red', pose: 'carry', x: 183, y: 282, scale: .9 }, { type: 'wolf', name: 'o lobo', x: 385, y: 282, scale: .83 }] },
-    { label: 'O lobo chega primeiro à casa da vovó', setting: 'cottage', props: ['basket'], characters: [{ type: 'wolf', name: 'o lobo', x: 341, y: 282, scale: .88 }, { type: 'human', name: 'Chapeuzinho', style: 'red', pose: 'walk', x: 180, y: 282, scale: .86 }] },
-    { label: 'A vovó conversa com o lobo à porta', setting: 'cottage', props: ['door'], characters: [{ type: 'human', name: 'a vovó', style: 'granny', pose: 'wave', x: 365, y: 282, scale: .9 }, { type: 'wolf', name: 'o lobo', x: 255, y: 282, scale: .78 }] },
-    { label: 'Todos compartilham um lanche no jardim', setting: 'garden', props: ['picnic', 'picnicBasket'], characters: [{ type: 'human', name: 'Chapeuzinho', style: 'red', pose: 'carry', x: 160, y: 282, scale: .8 }, { type: 'human', name: 'a vovó', style: 'granny', pose: 'stand', x: 300, y: 282, scale: .8 }, { type: 'wolf', name: 'o lobo', x: 436, y: 282, scale: .7 }] }
-  ],
-  porquinhos: [
-    { label: 'Os três porquinhos planejam suas casas', setting: 'meadow', props: ['tools'], characters: [{ type: 'pig', name: 'primeiro porquinho', x: 125, y: 281, scale: .75 }, { type: 'pig', name: 'segundo porquinho', x: 260, y: 281, scale: .75 }, { type: 'pig', name: 'terceiro porquinho', x: 395, y: 281, scale: .75 }] },
-    { label: 'O primeiro porquinho constrói uma casa de palha', setting: 'meadow', props: ['strawHouse'], characters: [{ type: 'pig', name: 'primeiro porquinho', x: 235, y: 281, scale: .85 }] },
-    { label: 'O segundo porquinho trabalha na casa de madeira', setting: 'meadow', props: ['woodHouse', 'tools'], characters: [{ type: 'pig', name: 'segundo porquinho', x: 231, y: 281, scale: .85 }] },
-    { label: 'O lobo sopra enquanto os porquinhos correm', setting: 'meadow', props: ['brickHouse'], characters: [{ type: 'pig', name: 'primeiro porquinho', x: 105, y: 281, scale: .67 }, { type: 'pig', name: 'segundo porquinho', x: 198, y: 281, scale: .67 }, { type: 'pig', name: 'terceiro porquinho', x: 286, y: 281, scale: .67 }, { type: 'wolf', name: 'o lobo', x: 448, y: 281, scale: .75 }] },
-    { label: 'Os amigos constroem juntos uma nova cabana', setting: 'meadow', props: ['brickHouse', 'tools'], characters: [{ type: 'pig', name: 'primeiro porquinho', x: 125, y: 281, scale: .67 }, { type: 'pig', name: 'segundo porquinho', x: 240, y: 281, scale: .67 }, { type: 'pig', name: 'terceiro porquinho', x: 354, y: 281, scale: .67 }, { type: 'wolf', name: 'o lobo', x: 464, y: 281, scale: .68 }] }
-  ],
-  cinderela: [
-    { label: 'Cinderela cuida das flores do jardim', setting: 'garden', props: ['flowers'], characters: [{ type: 'human', name: 'Cinderela', style: 'cinderella', pose: 'read', x: 245, y: 282, scale: .95 }] },
-    { label: 'A fada madrinha chega com sua varinha', setting: 'bedroom', props: ['fairyLight'], characters: [{ type: 'human', name: 'Cinderela', style: 'cinderella', pose: 'wave', x: 197, y: 282, scale: .88 }, { type: 'human', name: 'a fada madrinha', style: 'fairy', pose: 'wave', x: 376, y: 282, scale: .86 }] },
-    { label: 'Cinderela dança no baile do castelo', setting: 'ballroom', props: ['fairyLight'], characters: [{ type: 'human', name: 'Cinderela', style: 'cinderella', pose: 'dance', x: 225, y: 282, scale: .92 }, { type: 'human', name: 'o príncipe', style: 'prince', pose: 'dance', x: 380, y: 282, scale: .92 }] },
-    { label: 'O sapatinho de Cinderela fica na escadaria', setting: 'ballroom', props: ['slipper'], characters: [{ type: 'human', name: 'Cinderela', style: 'cinderella', pose: 'walk', x: 211, y: 282, scale: .9 }, { type: 'human', name: 'o príncipe', style: 'prince', pose: 'point', x: 402, y: 282, scale: .86 }] },
-    { label: 'Cinderela e o príncipe celebram com os amigos', setting: 'ballroom', props: ['fairyLight', 'flowers'], characters: [{ type: 'human', name: 'Cinderela', style: 'cinderella', pose: 'dance', x: 226, y: 282, scale: .9 }, { type: 'human', name: 'o príncipe', style: 'prince', pose: 'dance', x: 378, y: 282, scale: .9 }] }
-  ],
-  rapunzel: [
-    { label: 'Rapunzel canta na torre entre as árvores', setting: 'tower', props: ['towerWindow'], characters: [{ type: 'human', name: 'Rapunzel', style: 'rapunzel', pose: 'wave', x: 256, y: 282, scale: .9 }] },
-    { label: 'Um passarinho visita Rapunzel na janela', setting: 'tower', props: ['towerWindow'], characters: [{ type: 'human', name: 'Rapunzel', style: 'rapunzel', pose: 'wave', x: 250, y: 282, scale: .85 }, { type: 'bird', name: 'um passarinho', x: 411, y: 235, scale: 1 }] },
-    { label: 'Um viajante escuta a canção da torre', setting: 'forest', props: ['towerWindow'], characters: [{ type: 'human', name: 'Rapunzel', style: 'rapunzel', pose: 'wave', x: 286, y: 282, scale: .82 }, { type: 'human', name: 'um viajante', style: 'traveler', pose: 'point', x: 125, y: 282, scale: .87 }] },
-    { label: 'A longa trança de Rapunzel desce da torre', setting: 'tower', props: ['braid'], characters: [{ type: 'human', name: 'Rapunzel', style: 'rapunzel', pose: 'carry', x: 244, y: 282, scale: .88 }, { type: 'bird', name: 'um passarinho', x: 419, y: 241, scale: .9 }] },
-    { label: 'Rapunzel visita a vila e escolhe novos caminhos', setting: 'village', props: ['flowers'], characters: [{ type: 'human', name: 'Rapunzel', style: 'rapunzel', pose: 'walk', x: 226, y: 282, scale: .88 }, { type: 'human', name: 'um viajante', style: 'traveler', pose: 'wave', x: 380, y: 282, scale: .84 }] }
-  ],
-  joaoMaria: [
-    { label: 'João e Maria caminham juntos pela floresta', setting: 'forest', props: ['footprints'], characters: [{ type: 'human', name: 'João', style: 'joao', pose: 'walk', x: 205, y: 282, scale: .84 }, { type: 'human', name: 'Maria', style: 'maria', pose: 'walk', x: 330, y: 282, scale: .84 }] },
-    { label: 'As crianças encontram a casa de doces', setting: 'candywood', props: ['candyHouse'], characters: [{ type: 'human', name: 'João', style: 'joao', pose: 'point', x: 175, y: 282, scale: .82 }, { type: 'human', name: 'Maria', style: 'maria', pose: 'point', x: 292, y: 282, scale: .82 }] },
-    { label: 'Uma senhora simpática recebe as crianças', setting: 'bedroom', props: ['candyHouse'], characters: [{ type: 'human', name: 'João', style: 'joao', pose: 'stand', x: 135, y: 282, scale: .76 }, { type: 'human', name: 'Maria', style: 'maria', pose: 'stand', x: 245, y: 282, scale: .76 }, { type: 'human', name: 'a senhora', style: 'lady', pose: 'wave', x: 390, y: 282, scale: .84 }] },
-    { label: 'João e Maria procuram um mapa entre os livros', setting: 'bedroom', props: ['book', 'map'], characters: [{ type: 'human', name: 'João', style: 'joao', pose: 'read', x: 193, y: 282, scale: .82 }, { type: 'human', name: 'Maria', style: 'maria', pose: 'read', x: 347, y: 282, scale: .82 }] },
-    { label: 'As crianças voltam para casa e fazem um piquenique', setting: 'garden', props: ['picnic', 'picnicBasket'], characters: [{ type: 'human', name: 'João', style: 'joao', pose: 'wave', x: 150, y: 282, scale: .76 }, { type: 'human', name: 'Maria', style: 'maria', pose: 'wave', x: 280, y: 282, scale: .76 }, { type: 'human', name: 'a senhora', style: 'lady', pose: 'stand', x: 420, y: 282, scale: .76 }] }
-  ],
-  patinho: [
-    { label: 'Um patinho nasce perto do ninho', setting: 'lake', props: ['nest'], characters: [{ type: 'duck', name: 'o patinho', x: 194, y: 277, scale: 1.05 }] },
-    { label: 'O patinho nada sozinho pelo lago', setting: 'lake', props: ['waterRipples'], characters: [{ type: 'duck', name: 'o patinho', x: 272, y: 277, scale: 1.15 }] },
-    { label: 'O patinho atravessa o inverno com coragem', setting: 'winter', props: ['snow'], characters: [{ type: 'duck', name: 'o patinho', x: 278, y: 277, scale: 1.08 }] },
-    { label: 'O patinho encontra cisnes na primavera', setting: 'lake', props: ['waterRipples', 'flowers'], characters: [{ type: 'duck', name: 'o patinho', x: 180, y: 277, scale: 1 }, { type: 'swan', name: 'um cisne', x: 385, y: 277, scale: .86 }] },
-    { label: 'O patinho cresceu e encontrou sua família de cisnes', setting: 'lake', props: ['waterRipples'], characters: [{ type: 'swan', name: 'o jovem cisne', x: 180, y: 277, scale: .92 }, { type: 'swan', name: 'sua família de cisnes', x: 360, y: 277, scale: .78 }] }
-  ],
-  lebreTartaruga: [
-    { label: 'A lebre se gaba diante da tartaruga', setting: 'meadow', props: ['flowers'], characters: [{ type: 'hare', name: 'a lebre', x: 190, y: 279, scale: 1 }, { type: 'turtle', name: 'a tartaruga', x: 377, y: 279, scale: .9 }] },
-    { label: 'A lebre e a tartaruga se preparam para a corrida', setting: 'meadow', props: ['startLine'], characters: [{ type: 'hare', name: 'a lebre', x: 174, y: 279, scale: .95 }, { type: 'turtle', name: 'a tartaruga', x: 323, y: 279, scale: .9 }] },
-    { label: 'A lebre descansa enquanto a tartaruga continua', setting: 'meadow', props: ['sleepingTree'], characters: [{ type: 'hare', name: 'a lebre descansando', x: 387, y: 276, scale: .88 }, { type: 'turtle', name: 'a tartaruga', x: 195, y: 279, scale: .88 }] },
-    { label: 'A tartaruga se aproxima da linha de chegada', setting: 'meadow', props: ['finishFlag'], characters: [{ type: 'turtle', name: 'a tartaruga', x: 368, y: 279, scale: .92 }, { type: 'hare', name: 'a lebre', x: 164, y: 279, scale: .82 }] },
-    { label: 'A tartaruga vence e recebe os parabéns da lebre', setting: 'garden', props: ['finishFlag', 'trophy'], characters: [{ type: 'turtle', name: 'a tartaruga', x: 275, y: 279, scale: .95 }, { type: 'hare', name: 'a lebre', x: 390, y: 279, scale: .88 }] }
-  ]
-};
-
-const storyLocalImagePages = {
-  chapeuzinho: [
-    'chapeuzinho vermelho.jfif',
-    'chapeuzinho vermelho.jfif',
-    'lobo.jfif',
-    'vovozinha.jfif',
-    'vovozinha.jfif'
-  ],
-  porquinhos: [
-    'os 3 porquinhos.jfif',
-    'os 3 porquinhos.jfif',
-    'os 3 porquinhos.jfif',
-    'os 3 porquinhos.jfif',
-    'os 3 porquinhos.jfif'
-  ],
-  cinderela: [
-    'cinderela.jfif',
-    'fada madrinha.jfif',
-    'cinderela.jfif',
-    'cinderela.jfif',
-    'cinderela.jfif'
-  ],
-  rapunzel: [
-    'torre.jfif',
-    'rapunzel.jfif',
-    'rapunzel.jfif',
-    'torre.jfif',
-    'rapunzel.jfif'
-  ],
-  joaoMaria: [
-    'joa e maria.jfif',
-    'joa e maria.jfif',
-    'bruxa.jfif',
-    'joa e maria.jfif',
-    'joa e maria.jfif'
-  ],
-  patinho: [
-    'patinho feio.jfif',
-    'patinho feio.jfif',
-    'patinho feio.jfif',
-    'cisne.jfif',
-    'cisne.jfif'
-  ],
-  lebreTartaruga: [
-    'a tartaruga e a lebre.jfif',
-    'a tartaruga e a lebre.jfif',
-    'a tartaruga e a lebre.jfif',
-    'a tartaruga e a lebre.jfif',
-    'a tartaruga e a lebre.jfif'
-  ]
-};
-
-function renderStoryIllustration(storyId, pageIndex) {
-  const scenes = storyIllustrationPages[storyId];
-  const scene = scenes && scenes[pageIndex];
-  if (!scene) throw new Error(`Missing illustration for story ${storyId}, page ${pageIndex + 1}`);
-  const imageFile = storyLocalImagePages[storyId] && storyLocalImagePages[storyId][pageIndex];
-  if (!imageFile) throw new Error(`Missing local image for story ${storyId}, page ${pageIndex + 1}`);
-  const characterNames = scene.characters.map(character => character.name).join(' e ');
-  return `
-    <button
-      type="button"
-      class="storybook-character storybook-image-control"
-      aria-label="Toque para movimentar ${escapeStoryText(characterNames)}"
-      onclick="animateStoryCharacter(this)"
-      onkeydown="handleStoryCharacterKey(event, this)"
-    >
-      <img
-        class="storybook-illustration"
-        src="imagens%20maya/${encodeURIComponent(imageFile)}"
-        alt="${escapeStoryText(scene.label)}"
-        decoding="async"
-      >
-    </button>
-  `;
-}
-
-const storyBooks = [
-  {
-    id: 'chapeuzinho',
-    title: 'Chapeuzinho Vermelho',
-    icon: '🧺',
-    pages: [
-      { heading: 'O capuz vermelho', text: 'Chapeuzinho colocou o capuz e arrumou uma cesta de frutas. Mamãe explicou o caminho até a casa da vovó.', dialogue: [{ speaker: 'Mamãe', text: 'Vovó vai adorar as frutas!' }, { speaker: 'Chapeuzinho', text: 'Vou pelo caminho seguro!' }] },
-      { heading: 'Pela floresta', text: 'Na trilha, Chapeuzinho ouviu os passarinhos. Um lobo apareceu e caminhou ao lado dela por um instante.', dialogue: [{ speaker: 'Lobo', text: 'Que cesta bonita!' }, { speaker: 'Chapeuzinho', text: 'Obrigada! Agora vou seguir meu caminho.' }] },
-      { heading: 'Um encontro curioso', text: 'O lobo chegou à casa primeiro. A vovó notou que aquela voz era diferente e chamou a vizinha para ajudar.', dialogue: [{ speaker: 'Vovó', text: 'Essa voz não parece a do lobo?' }, { speaker: 'Vizinha', text: 'Vou ficar pertinho para ajudar.' }] },
-      { heading: 'Na casa da vovó', text: 'A vizinha chegou, e todos conversaram com calma. O lobo percebeu que tinha assustado a vovó.', dialogue: [{ speaker: 'Lobo', text: 'Desculpe por assustar você.' }, { speaker: 'Vovó', text: 'Vamos conversar com respeito.' }] },
-      { heading: 'Um lanche feliz', text: 'Chapeuzinho dividiu as frutas com a vovó e a vizinha. O lobo aprendeu a bater antes de entrar.', dialogue: [{ speaker: 'Chapeuzinho', text: 'Vamos lanchar juntos?' }, { speaker: 'Lobo', text: 'Sim! Vou pedir licença.' }] }
-    ]
-  },
-  {
-    id: 'porquinhos',
-    title: 'Os três porquinhos',
-    icon: '🐷',
-    pages: [
-      { heading: 'Três irmãos', text: 'Três porquinhos queriam morar pertinho uns dos outros. Cada um escolheu o que usar para fazer sua casinha.', dialogue: [{ speaker: 'Primeiro porquinho', text: 'Vamos construir juntinhos?' }, { speaker: 'Irmãos', text: 'E depois vamos brincar!' }] },
-      { heading: 'Casa de palha', text: 'O primeiro porquinho fez uma casa de palha. Ela ficou pronta rapidinho, e ele foi cantar.', dialogue: [{ speaker: 'Primeiro porquinho', text: 'Minha casinha está pronta!' }, { speaker: 'Segundo porquinho', text: 'Que bom! Vamos brincar?' }] },
-      { heading: 'Madeira e tijolos', text: 'O segundo escolheu madeira. O terceiro usou tijolos, trabalhando com cuidado e paciência.', dialogue: [{ speaker: 'Segundo porquinho', text: 'Minha casa está quase pronta!' }, { speaker: 'Terceiro porquinho', text: 'Vamos ajudar uns aos outros.' }] },
-      { heading: 'Um sopro forte', text: 'Um vento soprou bem forte. A casa de palha balançou, e os irmãos correram para a casa firme.', dialogue: [{ speaker: 'Lobo', text: 'Fuuuu! Que ventania!' }, { speaker: 'Terceiro porquinho', text: 'Entrem aqui, irmãos!' }] },
-      { heading: 'Juntos é melhor', text: 'Todos ficaram seguros. O lobo pediu desculpas, e os amigos construíram uma cabana juntinhos.', dialogue: [{ speaker: 'Lobo', text: 'Posso ajudar na cabana?' }, { speaker: 'Porquinhos', text: 'Pode! Em equipe é mais fácil.' }] }
-    ]
-  },
-  {
-    id: 'cinderela',
-    title: 'Cinderela',
-    icon: '👠',
-    pages: [
-      { heading: 'Um grande convite', text: 'Cinderela cuidava das flores quando chegou um convite para o baile. Seus olhos brilharam de alegria.', dialogue: [{ speaker: 'Cinderela', text: 'Eu queria muito ir!' }, { speaker: 'Passarinhos', text: 'Vamos ajudar você!' }] },
-      { heading: 'A fada madrinha', text: 'A fada madrinha chegou com um sorriso. Com um toque de magia, fez um vestido e uma carruagem.', dialogue: [{ speaker: 'Fada madrinha', text: 'Pronta para o baile?' }, { speaker: 'Cinderela', text: 'Obrigada, madrinha!' }] },
-      { heading: 'No castelo', text: 'No castelo, Cinderela conheceu novas crianças e dançou ao som da música.', dialogue: [{ speaker: 'Cinderela', text: 'Quer dançar comigo?' }, { speaker: 'Príncipe', text: 'Quero! Vai ser divertido!' }] },
-      { heading: 'O sapatinho', text: 'Quando o relógio tocou, Cinderela voltou para casa. Um sapatinho ficou na escada.', dialogue: [{ speaker: 'Cinderela', text: 'Está na hora de ir!' }, { speaker: 'Príncipe', text: 'Boa noite, Cinderela!' }] },
-      { heading: 'Uma nova amizade', text: 'No dia seguinte, o príncipe encontrou Cinderela. Eles sorriram e combinaram de brincar no jardim.', dialogue: [{ speaker: 'Príncipe', text: 'Este sapatinho é seu?' }, { speaker: 'Cinderela', text: 'Sim! Vamos ser amigos?' }] }
-    ]
-  },
-  {
-    id: 'rapunzel',
-    title: 'Rapunzel',
-    icon: '🏰',
-    pages: [
-      { heading: 'A torre florida', text: 'Rapunzel morava numa torre florida e gostava de cantar para os passarinhos.', dialogue: [{ speaker: 'Rapunzel', text: 'Bom dia, passarinhos!' }, { speaker: 'Passarinhos', text: 'Sua canção é linda!' }] },
-      { heading: 'Uma visita', text: 'Um viajante ouviu a canção do jardim. Ele acenou, e Rapunzel respondeu pela janela.', dialogue: [{ speaker: 'Viajante', text: 'Que música bonita!' }, { speaker: 'Rapunzel', text: 'Obrigada! Gosto de cantar.' }] },
-      { heading: 'Cabelos dourados', text: 'A longa trança dourada brilhou ao sol. Rapunzel penteou os cabelos com bastante cuidado.', dialogue: [{ speaker: 'Passarinho', text: 'Seu cabelo brilha como ouro!' }, { speaker: 'Rapunzel', text: 'Vou trançá-lo devagar.' }] },
-      { heading: 'Uma ideia segura', text: 'Os passarinhos mostraram uma escada segura. Rapunzel desceu devagar, com uma amiga ao lado.', dialogue: [{ speaker: 'Rapunzel', text: 'Um degrau de cada vez.' }, { speaker: 'Amiga', text: 'Estamos aqui com você!' }] },
-      { heading: 'Novos caminhos', text: 'Rapunzel chegou à vila, conheceu lugares novos e escolheu uma aventura para cada dia.', dialogue: [{ speaker: 'Rapunzel', text: 'Vamos conhecer a praça?' }, { speaker: 'Amiga', text: 'Sim! Vamos juntas!' }] }
-    ]
-  },
-  {
-    id: 'joaoMaria',
-    title: 'João e Maria',
-    icon: '🍬',
-    pages: [
-      { heading: 'Na floresta', text: 'João e Maria caminhavam juntinhos pela trilha. Logo viram uma casinha colorida entre as árvores.', dialogue: [{ speaker: 'João', text: 'Olha aquela casinha!' }, { speaker: 'Maria', text: 'Vamos chamar alguém primeiro.' }] },
-      { heading: 'Uma casa doce', text: 'A casa tinha janelas de biscoito e um telhado de balas. As crianças bateram à porta.', dialogue: [{ speaker: 'Maria', text: 'Tem alguém em casa?' }, { speaker: 'João', text: 'Que cheirinho gostoso!' }] },
-      { heading: 'Uma nova amiga', text: 'Uma senhora simpática abriu a porta e ofereceu um lugar quentinho para descansar.', dialogue: [{ speaker: 'Senhora', text: 'Entrem, queridos. Está tudo bem.' }, { speaker: 'João e Maria', text: 'Obrigada! Vamos ficar juntos.' }] },
-      { heading: 'Um mapa secreto', text: 'A senhora gostava de histórias. Entre os livros, todos acharam um mapa para voltar pelo caminho seguro.', dialogue: [{ speaker: 'Maria', text: 'Este é o caminho de casa!' }, { speaker: 'Senhora', text: 'Vamos mostrar para sua família.' }] },
-      { heading: 'De volta ao lar', text: 'João e Maria chegaram em casa com a nova amiga. Depois, prepararam um piquenique para agradecer.', dialogue: [{ speaker: 'João', text: 'Quer vir ao piquenique?' }, { speaker: 'Senhora', text: 'Adoro piqueniques!' }] }
-    ]
-  },
-  {
-    id: 'patinho',
-    title: 'O patinho feio',
-    icon: '🦆',
-    pages: [
-      { heading: 'Um patinho diferente', text: 'Um patinho nasceu perto do lago e era diferente dos irmãos. Mamãe pata deu um abraço carinhoso.', dialogue: [{ speaker: 'Mamãe pata', text: 'Você é especial!' }, { speaker: 'Patinho', text: 'Quac! Obrigado, mamãe.' }] },
-      { heading: 'Um dia difícil', text: 'Os outros patinhos brincavam de outro jeito. O patinho ficou triste e procurou um lugar tranquilo.', dialogue: [{ speaker: 'Patinho', text: 'Será que vou fazer amigos?' }, { speaker: 'Coruja', text: 'Com calma, você vai encontrar.' }] },
-      { heading: 'Coragem no inverno', text: 'Chegou o frio. O patinho encontrou um abrigo quentinho e esperou a primavera passar.', dialogue: [{ speaker: 'Coruja', text: 'Aqui você pode descansar.' }, { speaker: 'Patinho', text: 'Obrigado por cuidar de mim!' }] },
-      { heading: 'A primavera chegou', text: 'Na primavera, o patinho viu cisnes nadando. Eles sorriram e abriram espaço para ele.', dialogue: [{ speaker: 'Cisne', text: 'Venha nadar conosco!' }, { speaker: 'Patinho', text: 'Que bom! Adoro novos amigos!' }] },
-      { heading: 'Um lindo cisne', text: 'Ao olhar a água, o patinho descobriu que também era um cisne. Agora, nadava feliz com sua família.', dialogue: [{ speaker: 'Cisnes', text: 'Você é um cisne como nós!' }, { speaker: 'Patinho', text: 'E podemos brincar juntos!' }] }
-    ]
-  },
-  {
-    id: 'lebreTartaruga',
-    title: 'A lebre e a tartaruga',
-    icon: '🐢',
-    pages: [
-      { heading: 'Quem é mais veloz?', text: 'A lebre adorava correr e dizia que era muito veloz. A tartaruga sorriu, tranquila.', dialogue: [{ speaker: 'Lebre', text: 'Ninguém corre mais do que eu!' }, { speaker: 'Tartaruga', text: 'Cada um tem seu jeitinho.' }] },
-      { heading: 'Uma corrida', text: 'A tartaruga convidou a lebre para uma corrida até a árvore. Todos se prepararam.', dialogue: [{ speaker: 'Tartaruga', text: 'Vamos começar?' }, { speaker: 'Lebre', text: 'Prontinha! Um, dois, já!' }] },
-      { heading: 'Uma pausa', text: 'A lebre correu muito e resolveu descansar à sombra. A tartaruga continuou, passo a passo.', dialogue: [{ speaker: 'Lebre', text: 'Vou fechar os olhos só um pouquinho.' }, { speaker: 'Tartaruga', text: 'Eu sigo devagarinho!' }] },
-      { heading: 'Passo a passo', text: 'A tartaruga chegou pertinho da linha. A lebre acordou e correu para alcançar a amiga.', dialogue: [{ speaker: 'Tartaruga', text: 'Estou quase chegando!' }, { speaker: 'Lebre', text: 'Vamos, tartaruga!' }] },
-      { heading: 'Uma vencedora gentil', text: 'A tartaruga venceu. A lebre deu os parabéns, e as duas comemoraram juntas.', dialogue: [{ speaker: 'Lebre', text: 'Você não desistiu!' }, { speaker: 'Tartaruga', text: 'E você corre muito! Vamos brincar?' }] }
-    ]
-  }
-];
-
-function storiesGame() {
+async function storiesGame() {
+  activeStoryCategoryIndex = 0;
   activeStoryIndex = 0;
   activeStoryPage = 0;
-  showGame('📚 Histórias infantis', `
-    <section class="storybook-library" aria-label="Livrinhos de histórias infantis">
-      <p class="storybook-intro">Escolha um livrinho para lerem juntos. As histórias avançam pelas setas.</p>
-      <div class="storybook-tabs" role="tablist" aria-label="Escolha uma história">
-        ${storyBooks.map((story, index) => `
+  showGame('📚 Acervo da Maya', '<p class="storybook-intro">Carregando os livrinhos...</p>', false);
+
+  try {
+    const response = await fetch('/acervo-maya.json');
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const catalog = await response.json();
+    if (!Array.isArray(catalog.categories) || catalog.categories.length === 0) {
+      throw new Error('O arquivo não contém categorias de materiais.');
+    }
+    acervoMaya = catalog;
+    renderStoryLibrary();
+  } catch (error) {
+    console.error('Não foi possível carregar o acervo da Maya:', error);
+    document.getElementById('game-content').innerHTML =
+      '<p class="storybook-intro" role="alert">Não foi possível carregar os livrinhos. Tente novamente mais tarde.</p>';
+  }
+}
+
+function renderStoryLibrary() {
+  const category = acervoMaya.categories[activeStoryCategoryIndex];
+  if (!category || !Array.isArray(category.items) || category.items.length === 0) {
+    throw new Error('A categoria selecionada não contém materiais.');
+  }
+  const gameContent = document.getElementById('game-content');
+  document.getElementById('game-title').textContent = `📚 ${category.name}`;
+  gameContent.innerHTML = `
+    <section class="storybook-library" aria-label="Acervo de materiais da Maya">
+      <p class="storybook-intro">Escolha uma categoria e um material para lerem juntos. Avance pelas páginas usando as setas.</p>
+      <div class="storybook-tabs" role="tablist" aria-label="Categorias do acervo">
+        ${acervoMaya.categories.map((entry, index) => `
+          <button
+            id="story-category-tab-${index}"
+            class="storybook-tab"
+            role="tab"
+            aria-selected="${index === activeStoryCategoryIndex}"
+            aria-controls="storybook-reader"
+            tabindex="${index === activeStoryCategoryIndex ? 0 : -1}"
+            onclick="selectStoryCategory(${index})"
+            onkeydown="handleStoryCategoryKey(event, ${index})"
+          >${escapeStoryText(entry.icon || '📖')} ${escapeStoryText(entry.name)}</button>
+        `).join('')}
+      </div>
+      <div class="storybook-tabs" role="tablist" aria-label="Materiais de ${escapeStoryText(category.name)}">
+        ${category.items.map((item, index) => `
           <button
             id="story-tab-${index}"
             class="storybook-tab"
             role="tab"
-            aria-label="${story.title}"
-            aria-selected="${index === 0}"
+            aria-label="${escapeStoryText(item.title)}"
+            aria-selected="${index === activeStoryIndex}"
             aria-controls="storybook-reader"
-            tabindex="${index === 0 ? 0 : -1}"
+            tabindex="${index === activeStoryIndex ? 0 : -1}"
             onclick="selectStory(${index})"
             onkeydown="handleStoryTabKey(event, ${index})"
-          >${story.icon} ${story.title}</button>
+          >${escapeStoryText(item.title)}</button>
         `).join('')}
       </div>
-      <div id="storybook-reader" class="storybook-reader" role="tabpanel" aria-labelledby="story-tab-0"></div>
+      <div id="storybook-reader" class="storybook-reader" role="tabpanel" aria-labelledby="story-tab-${activeStoryIndex}"></div>
       <p class="storybook-hint">Toque na ilustração para vê-la se mexer. O som toca somente ao virar as páginas.</p>
     </section>
-  `, false);
+  `;
   renderStoryPage('open');
+}
+
+function selectStoryCategory(index) {
+  activeStoryCategoryIndex = index;
+  activeStoryIndex = 0;
+  activeStoryPage = 0;
+  renderStoryLibrary();
+}
+
+function handleStoryCategoryKey(event, index) {
+  const categories = acervoMaya.categories;
+  let nextIndex = index;
+  if (event.key === 'ArrowRight') nextIndex = (index + 1) % categories.length;
+  else if (event.key === 'ArrowLeft') nextIndex = (index - 1 + categories.length) % categories.length;
+  else if (event.key === 'Home') nextIndex = 0;
+  else if (event.key === 'End') nextIndex = categories.length - 1;
+  else return;
+  event.preventDefault();
+  selectStoryCategory(nextIndex);
+  document.getElementById(`story-category-tab-${nextIndex}`).focus();
 }
 
 function selectStory(index) {
   activeStoryIndex = index;
   activeStoryPage = 0;
-  document.querySelectorAll('.storybook-tab').forEach((tab, tabIndex) => {
+  document.querySelectorAll('[id^="story-tab-"]').forEach((tab, tabIndex) => {
     const selected = tabIndex === index;
     tab.setAttribute('aria-selected', String(selected));
     tab.tabIndex = selected ? 0 : -1;
@@ -2554,11 +1800,12 @@ function selectStory(index) {
 }
 
 function handleStoryTabKey(event, index) {
+  const items = acervoMaya.categories[activeStoryCategoryIndex].items;
   let nextIndex = index;
-  if (event.key === 'ArrowRight') nextIndex = (index + 1) % storyBooks.length;
-  else if (event.key === 'ArrowLeft') nextIndex = (index - 1 + storyBooks.length) % storyBooks.length;
+  if (event.key === 'ArrowRight') nextIndex = (index + 1) % items.length;
+  else if (event.key === 'ArrowLeft') nextIndex = (index - 1 + items.length) % items.length;
   else if (event.key === 'Home') nextIndex = 0;
-  else if (event.key === 'End') nextIndex = storyBooks.length - 1;
+  else if (event.key === 'End') nextIndex = items.length - 1;
   else return;
   event.preventDefault();
   selectStory(nextIndex);
@@ -2566,33 +1813,58 @@ function handleStoryTabKey(event, index) {
 }
 
 function renderStoryPage(direction) {
-  const story = storyBooks[activeStoryIndex];
-  const page = story.pages[activeStoryPage];
+  const category = acervoMaya.categories[activeStoryCategoryIndex];
+  const item = category.items[activeStoryIndex];
+  const page = item.pages[activeStoryPage];
+  const itemTitle = typeof item.title === 'string' ? item.title : category.name;
+  const pageTitle = typeof page.title === 'string' ? page.title.trim() : '';
+  const pageNumber = Number.isInteger(page.number) ? page.number : activeStoryPage + 1;
+  const pageText = typeof page.text === 'string' ? page.text.trim() : '';
+  const textLines = pageText ? pageText.split(/\r?\n/) : [];
+  if (
+    pageTitle &&
+    textLines[0] &&
+    textLines[0].trim() === pageTitle &&
+    textLines.filter(line => line.trim() === pageTitle).length > 1
+  ) textLines.shift();
+  const narration = textLines.join('\n').trim();
+  const heading = pageTitle || itemTitle;
+  const showHeading = heading !== itemTitle || !pageTitle;
   const reader = document.getElementById('storybook-reader');
   const previousDisabled = activeStoryPage === 0;
-  const nextDisabled = activeStoryPage === story.pages.length - 1;
+  const nextDisabled = activeStoryPage === item.pages.length - 1;
+  const pageContent = pageText ? `
+    <article class="storybook-copy" aria-live="polite">
+      <p class="storybook-page-label">${escapeStoryText(itemTitle)} · página ${pageNumber}</p>
+      ${showHeading ? `<h3>${escapeStoryText(heading)}</h3>` : ''}
+      ${narration ? `<p class="storybook-narration" aria-label="${escapeStoryText(narration)}">${escapeStoryText(narration).replace(/\n/g, '<br>')}</p>` : ''}
+    </article>
+  ` : '';
   reader.innerHTML = `
-    <div class="storybook-book storybook-turn-${direction}" data-story="${story.id}">
-      <div class="storybook-art">${renderStoryIllustration(story.id, activeStoryPage)}</div>
-      <article class="storybook-copy" aria-live="polite">
-        <p class="storybook-page-label">${escapeStoryText(story.title)} · página ${activeStoryPage + 1}</p>
-        <h3 aria-label="${escapeStoryText(page.heading)}">${renderStoryLetters(page.heading)}</h3>
-        <p class="storybook-narration" aria-label="${escapeStoryText(page.text)}">${renderStoryLetters(page.text)}</p>
-        <div class="storybook-dialogues" aria-label="Diálogos da página">
-          ${page.dialogue.map(line => `
-            <p class="storybook-dialogue-line" aria-label="${escapeStoryText(line.speaker + ': ' + line.text)}">
-              <strong>${escapeStoryText(line.speaker)}:</strong>
-              <span class="storybook-dialogue-text">&ldquo;${renderStoryLetters(line.text)}&rdquo;</span>
-            </p>
-          `).join('')}
-        </div>
-      </article>
+    <div class="storybook-book storybook-turn-${direction}${pageText ? '' : ' storybook-image-only'}" data-story="${escapeStoryText(item.id)}">
+      <div class="storybook-art">
+        <button
+          type="button"
+          class="storybook-character storybook-image-control"
+          aria-label="Toque para movimentar a ilustração de ${escapeStoryText(itemTitle)}, página ${pageNumber}"
+          onclick="animateStoryCharacter(this)"
+          onkeydown="handleStoryCharacterKey(event, this)"
+        >
+          <img
+            class="storybook-illustration"
+            src="${escapeStoryText(page.image)}"
+            alt="${escapeStoryText(itemTitle)} — página ${pageNumber}"
+            decoding="async"
+          >
+        </button>
+      </div>
+      ${pageContent}
     </div>
     <div class="storybook-controls">
       <button id="story-prev-page" class="storybook-arrow" aria-label="Página anterior" onclick="changeStoryPage(-1)" ${previousDisabled ? 'disabled' : ''}>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg>
       </button>
-      <span class="storybook-page-count" id="story-page-count" aria-live="polite" tabindex="-1">Página ${activeStoryPage + 1} de ${story.pages.length}</span>
+      <span class="storybook-page-count" id="story-page-count" aria-live="polite" tabindex="-1">Página ${activeStoryPage + 1} de ${item.pages.length}</span>
       <button id="story-next-page" class="storybook-arrow" aria-label="Próxima página" onclick="changeStoryPage(1)" ${nextDisabled ? 'disabled' : ''}>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
       </button>
@@ -2601,14 +1873,14 @@ function renderStoryPage(direction) {
 }
 
 function changeStoryPage(direction) {
-  const story = storyBooks[activeStoryIndex];
+  const item = acervoMaya.categories[activeStoryCategoryIndex].items[activeStoryIndex];
   const nextPage = activeStoryPage + direction;
-  if (nextPage < 0 || nextPage >= story.pages.length) return;
+  if (nextPage < 0 || nextPage >= item.pages.length) return;
   activeStoryPage = nextPage;
   renderStoryPage(direction > 0 ? 'next' : 'previous');
   playPageFlipSound();
   const focusTarget = activeStoryPage === 0 ? 'story-next-page' :
-    activeStoryPage === story.pages.length - 1 ? 'story-prev-page' :
+    activeStoryPage === item.pages.length - 1 ? 'story-prev-page' :
     direction > 0 ? 'story-next-page' : 'story-prev-page';
   document.getElementById(focusTarget).focus();
 }
@@ -2637,18 +1909,6 @@ function escapeStoryText(text) {
     '"': '&quot;',
     "'": '&#39;'
   })[character]);
-}
-
-function renderStoryLetters(text) {
-  let letterIndex = 0;
-  return text.split(/(\s+)/).map(part => {
-    if (/^\s+$/.test(part)) return escapeStoryText(part);
-    const letters = Array.from(part).map(letter => {
-      const delay = Math.min(letterIndex++, 30) * 12;
-      return `<span class="story-letter" aria-hidden="true" style="--letter-delay:${delay}ms">${escapeStoryText(letter)}</span>`;
-    }).join('');
-    return `<span class="story-word">${letters}</span>`;
-  }).join('');
 }
 
 const reminderMessages = [
