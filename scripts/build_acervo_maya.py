@@ -7,6 +7,7 @@ import argparse
 import json
 import re
 import unicodedata
+from bisect import bisect_left
 from pathlib import Path
 from typing import Any
 
@@ -149,25 +150,83 @@ def remove_repeated_title(text: str, title: str | None) -> str:
 
 
 def illustration_clip(page: pymupdf.Page) -> pymupdf.Rect | None:
-    text_tops = [
-        span["bbox"][1]
-        for block in page.get_text("dict", sort=True)["blocks"]
-        for line in block.get("lines", [])
-        for span in line["spans"]
-        if span["text"].strip()
-    ]
-    if not text_tops:
+    text_boxes = []
+    for block in page.get_text("dict", sort=True)["blocks"]:
+        for line in block.get("lines", []):
+            if not any(span["text"].strip() for span in line["spans"]):
+                continue
+            x0, y0, x1, y1 = line["bbox"]
+            text_boxes.append(
+                (
+                    max(page.rect.x0, x0 - 3),
+                    max(page.rect.y0, y0 - 3),
+                    min(page.rect.x1, x1 + 3),
+                    min(page.rect.y1, y1 + 3),
+                )
+            )
+    if not text_boxes:
         return None
 
-    clip_bottom = min(text_tops) - 3
-    if clip_bottom <= page.rect.y0:
-        raise ValueError("A página não tem área de ilustração antes do texto.")
-    return pymupdf.Rect(
-        page.rect.x0,
-        page.rect.y0,
-        page.rect.x1,
-        clip_bottom,
-    )
+    x_edges = {page.rect.x0, page.rect.x1}
+    y_edges = {page.rect.y0, page.rect.y1}
+    for x0, y0, x1, y1 in text_boxes:
+        x_edges.update((x0, x1))
+        y_edges.update((y0, y1))
+    x_coordinates = sorted(x_edges)
+    y_coordinates = sorted(y_edges)
+    column_count = len(x_coordinates) - 1
+    row_count = len(y_coordinates) - 1
+    coverage = [[0] * (column_count + 1) for _ in range(row_count + 1)]
+
+    for x0, y0, x1, y1 in text_boxes:
+        left = bisect_left(x_coordinates, x0)
+        right = bisect_left(x_coordinates, x1)
+        top = bisect_left(y_coordinates, y0)
+        bottom = bisect_left(y_coordinates, y1)
+        coverage[top][left] += 1
+        coverage[bottom][left] -= 1
+        coverage[top][right] -= 1
+        coverage[bottom][right] += 1
+
+    heights = [0.0] * column_count
+    largest_area = 0.0
+    largest_rectangle = None
+    for row in range(row_count):
+        row_height = y_coordinates[row + 1] - y_coordinates[row]
+        for column in range(column_count):
+            if row:
+                coverage[row][column] += coverage[row - 1][column]
+            if column:
+                coverage[row][column] += coverage[row][column - 1]
+            if row and column:
+                coverage[row][column] -= coverage[row - 1][column - 1]
+            if coverage[row][column] == 0:
+                heights[column] += row_height
+            else:
+                heights[column] = 0.0
+
+        stack = []
+        for column in range(column_count + 1):
+            height = heights[column] if column < column_count else 0.0
+            start = column
+            while stack and stack[-1][1] > height:
+                left, rectangle_height = stack.pop()
+                area = rectangle_height * (x_coordinates[column] - x_coordinates[left])
+                if area > largest_area:
+                    largest_area = area
+                    largest_rectangle = pymupdf.Rect(
+                        x_coordinates[left],
+                        y_coordinates[row + 1] - rectangle_height,
+                        x_coordinates[column],
+                        y_coordinates[row + 1],
+                    )
+                start = left
+            if height and (not stack or stack[-1][1] < height):
+                stack.append((start, height))
+
+    if largest_rectangle is None:
+        raise ValueError("Não foi possível encontrar um recorte sem texto.")
+    return largest_rectangle
 
 
 def display_name(directory_name: str) -> str:
@@ -210,7 +269,7 @@ def item_record(
         )
         image_path.parent.mkdir(parents=True, exist_ok=True)
         page_source = document[page_index]
-        clip = illustration_clip(page_source) if category_id == "parlendas" else None
+        clip = illustration_clip(page_source)
         pixmap = page_source.get_pixmap(
             matrix=pymupdf.Matrix(1.6, 1.6),
             colorspace=pymupdf.csRGB,

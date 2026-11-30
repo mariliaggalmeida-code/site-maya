@@ -443,28 +443,30 @@ footer {
 }
 
 .storybook-tabs {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
   gap: 9px;
-  overflow-x: auto;
   padding: 5px 3px 12px;
-  scroll-snap-type: x mandatory;
-  scrollbar-color: #d7bca0 transparent;
 }
 
 .storybook-tab {
-  display: inline-flex;
-  flex: 0 0 auto;
+  display: flex;
+  width: 100%;
+  min-width: 0;
   align-items: center;
+  justify-content: center;
   gap: 7px;
   min-height: 44px;
-  padding: 9px 15px;
+  padding: 7px 10px;
   border: 2px solid #e3d0b4;
   border-radius: 24px;
   background: #fff9eb;
   color: #6d5542;
   font-size: 14px;
   font-weight: 900;
-  scroll-snap-align: start;
+  line-height: 1.2;
+  text-align: center;
+  white-space: normal;
   transition: background .2s, color .2s, transform .2s;
 }
 
