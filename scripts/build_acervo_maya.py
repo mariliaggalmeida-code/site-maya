@@ -44,6 +44,27 @@ SUPPLEMENTARY_PAGE_MARKERS = re.compile(
     r"atividades diversas|orientacoes|dicas para os pais|"
     r"creditos|todos os direitos reservados",
 )
+WORD_CHARACTER = r"[^\W\d_]"
+WORD = rf"{WORD_CHARACTER}+"
+
+
+def normalize_extracted_text(value: str) -> str:
+    value = unicodedata.normalize("NFKC", value)
+    value = re.sub(rf"({WORD})-\s+({WORD})", r"\1\2", value)
+    value = re.sub(
+        rf"({WORD_CHARACTER}*(?:fi|fl))\s+-\s+({WORD})",
+        r"\1\2",
+        value,
+        flags=re.IGNORECASE,
+    )
+    value = re.sub(
+        rf"({WORD_CHARACTER}*(?:fi|fl))[ \t]+({WORD})",
+        r"\1\2",
+        value,
+        flags=re.IGNORECASE,
+    )
+    value = re.sub(r"\bpalvras\b", "palavras", value)
+    return unicodedata.normalize("NFC", value)
 
 
 def slugify(value: str) -> str:
@@ -56,7 +77,7 @@ def slugify(value: str) -> str:
 def clean_lines(value: str) -> list[str]:
     lines = []
     for line in value.splitlines():
-        line = re.sub(r"\s+", " ", line).strip()
+        line = normalize_extracted_text(re.sub(r"\s+", " ", line).strip())
         if line and not re.fullmatch(r"\d+", line):
             lines.append(line)
     return lines
@@ -69,7 +90,7 @@ def extract_page_text(page: pymupdf.Page, keep_line_breaks: bool) -> str:
             flags=pymupdf.TEXT_DEHYPHENATE,
             sort=True,
         )
-        return "\n".join(clean_lines(raw_text)).strip()
+        return normalize_extracted_text("\n".join(clean_lines(raw_text))).strip()
 
     paragraphs = []
     for block in page.get_text("blocks", flags=pymupdf.TEXT_DEHYPHENATE, sort=True):
@@ -77,7 +98,7 @@ def extract_page_text(page: pymupdf.Page, keep_line_breaks: bool) -> str:
         lines = clean_lines(block_text)
         if lines:
             paragraphs.append(" ".join(lines))
-    return "\n\n".join(paragraphs).strip()
+    return normalize_extracted_text("\n\n".join(paragraphs)).strip()
 
 
 def extract_song_lyrics(page: pymupdf.Page) -> str:
@@ -87,17 +108,21 @@ def extract_song_lyrics(page: pymupdf.Page) -> str:
             text = "".join(
                 span["text"] for span in line["spans"] if span["size"] >= 10
             )
-            text = re.sub(r"\s+", " ", text).strip()
+            text = normalize_extracted_text(re.sub(r"\s+", " ", text).strip())
             if text and not re.fullmatch(r"\d+", text):
                 lines.append((line["bbox"][1], line["bbox"][0], text))
-    return "\n".join(line[2] for line in sorted(lines)).strip()
+    return normalize_extracted_text(
+        "\n".join(line[2] for line in sorted(lines))
+    ).strip()
 
 
 def page_lines_with_positions(page: pymupdf.Page) -> list[tuple[str, float, float]]:
     lines = []
     for block in page.get_text("dict", sort=True)["blocks"]:
         for line in block.get("lines", []):
-            text = "".join(span["text"] for span in line["spans"]).strip()
+            text = normalize_extracted_text(
+                "".join(span["text"] for span in line["spans"]).strip()
+            )
             if text and not re.fullmatch(r"\d+", text):
                 lines.append((text, line["bbox"][1], line["bbox"][3]))
     return sorted(lines, key=lambda line: (line[1], line[0]))
@@ -119,7 +144,9 @@ def page_title(page: pymupdf.Page) -> str | None:
     for block in page.get_text("dict", sort=True)["blocks"]:
         for line in block.get("lines", []):
             spans = [span for span in line["spans"] if span["size"] >= 9]
-            text = re.sub(r"\s+", " ", "".join(span["text"] for span in spans)).strip()
+            text = normalize_extracted_text(
+                re.sub(r"\s+", " ", "".join(span["text"] for span in spans)).strip()
+            )
             if (
                 text
                 and not re.fullmatch(r"\d+", text)

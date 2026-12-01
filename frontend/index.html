@@ -1823,15 +1823,19 @@ function renderStoryPage(direction) {
   const pageNumber = activeStoryPage + 1;
   const pageText = typeof page.text === 'string' ? page.text.trim() : '';
   const textLines = pageText ? pageText.split(/\r?\n/) : [];
-  if (
-    pageTitle &&
-    textLines[0] &&
-    textLines[0].trim() === pageTitle &&
-    textLines.filter(line => line.trim() === pageTitle).length > 1
-  ) textLines.shift();
+  const normalizeTitle = value => value.normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, '');
+  const repeatedTitles = [pageTitle, activeStoryPage === 0 ? itemTitle : '']
+    .filter(Boolean)
+    .map(normalizeTitle);
+  if (textLines[0] && repeatedTitles.includes(normalizeTitle(textLines[0].trim()))) {
+    textLines.shift();
+  }
   const narration = textLines.join('\n').trim();
   const heading = pageTitle || itemTitle;
-  const showHeading = heading !== itemTitle || !pageTitle;
+  const showHeading = Boolean(pageTitle && heading !== itemTitle);
   const reader = document.getElementById('storybook-reader');
   const previousDisabled = activeStoryPage === 0;
   const nextDisabled = activeStoryPage === item.pages.length - 1;
